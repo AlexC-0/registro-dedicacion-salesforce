@@ -136,3 +136,11 @@ P07_ConsultaInforme añade únicamente acceso a P07_InformeService y visibilidad
 Asignado a las tres identidades P07 existentes, tras contrastar identificador, perfil, nombre de acceso y estado activo. Se conservan las seis asignaciones anteriores: nueve explícitas en total, cero de P07_InformesLectura. SetupEntityAccess contiene la clase esperada y sus metadatos no contienen permisos de objetos/campos. Grupos, pertenencias, perfiles, carpetas, permisos P06 y SecuritySettings sin diferencias; Login As=false.
 
 La puerta de clase de Lightning es distinta de una llamada Apex directa en runAs. Las pruebas aisladas verifican P07_Consultar, CRUD/FLS, ámbito propio/coordinación y relación inaccesible. Las asignaciones y UserRecordAccess están comprobados técnicamente; falta ejecutar la nueva consulta y la denegación de informes ajenos en sesiones funcionales. No se concede acceso administrativo para suplir esa falta de sesión. Véase [FASE-4B.md](FASE-4B.md).
+
+## Comprobación funcional de fase 4C
+
+El 30/11/2026 se verificó en sesiones efectivas el acceso a P07_InformeService desde la nueva pestaña: A y B consultan su dedicación; coordinación obtiene A y no B. No hay controles de edición en la consulta; no se repitieron escrituras.
+
+RunReports=false durante los recorridos y al finalizar. Las rutas conocidas de los informes estándar P07, P06 y de orquestación pública terminan para las tres identidades en «sObject type 'Report' is not supported.», sin ejecución ni datos, aunque carga el contenedor de Análisis. La comprobación se limita a esas rutas.
+
+Login As se habilitó durante este recorrido y se restauró a false, con SecuritySettings idéntico al previo y sesión técnica verificada. La excepción está cerrada. Nueve asignaciones explícitas, perfiles, grupos, pertenencias, informes y carpetas sin cambios. No se crearon identidades o credenciales. Detalle en [FASE-4C.md](FASE-4C.md).

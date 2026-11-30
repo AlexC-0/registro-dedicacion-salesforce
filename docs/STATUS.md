@@ -1,5 +1,17 @@
 # Estado del proyecto
 
+## Resultado vigente de fase 4C
+
+Fecha: 30/11/2026. Referencia 24f84c942ee178d3aa87a8489687be157c125a0d, main y árbol inicialmente limpio. Recuperación 09Sg700000cYs89EAC satisfactoria: trece archivos coincidentes con fase 4B. Sin despliegues ni nuevas ejecuciones Jest/Apex.
+
+Sesiones efectivas: A obtiene tres líneas y 105 minutos, incluidos 45 de histórico inactivo; B una línea propia y 60; coordinación las tres de A y 105, sin B ni controles de edición. Semana del 16/11 vacía con cabecera/revisión 2 conservadas; intervalo 16–23 con tres líneas y 105. Filtros inválidos, retirada de datos anteriores, recuperación, teclado real, foco y anchura 800 × 700 comprobados.
+
+Las tres rutas estándar conocidas se intentaron con cada identidad: nueve ejecuciones impedidas con «sObject type 'Report' is not supported.». El contenedor de Análisis carga, pero no se ejecutan informes ni se muestran datos. No equivale a un informe con cero filas ni a una auditoría de todos los informes.
+
+La excepción temporal está cerrada: Login As=false leído de nuevo, SecuritySettings sin diferencias y sesión técnica recuperada/verificada. Nueve asignaciones explícitas, RunReports=false y datos P07 conservados; P06 mantiene 432 registros y cuatro comparticiones manuales sin diferencias.
+
+F4C-01: «1 líneas» con una sola línea; cantidades y aislamiento correctos. Corrección de pluralización pendiente. Fase 4 y V1 abiertas, con concurrencia, resultado desconocido, lectura concurrente, jerarquía y accesibilidad completa pendientes. Véanse [FASE-4C.md](FASE-4C.md) y [evidencia](evidencias/FASE-4C.json).
+
 ## Resultado vigente de fase 4B
 
 Consulta operativa propia instalada sobre 14dc47a8b68a4b1d062ed11a8ac3bc13b07d4edf. Validación 0Afg700000LJDjpCAH y despliegue 0Afg700000LJEUbCAP: Succeeded, 7/7 componentes y 26/26 pruebas Apex en ambos. Jest: 92/92, cuatro suites. Recuperación 09Sg700000bktiXEAQ: trece archivos coincidentes tras normalizaciones identificadas.

@@ -140,3 +140,15 @@ AC-16 conserva su resultado exigido y utiliza ahora P07_InformeService y p07Info
 | AC-11, AC-19 | Las 57 regresiones existentes vuelven a pasar junto a 35 pruebas nuevas | No se repitieron guardados reales ni se modificó la cuadrícula |
 
 Validación y despliegue finalizados con 26/26 pruebas Apex; no equivalen a aceptación funcional. Continúan pendientes concurrencia real, resultado desconocido, lectura simultánea coherente y superior jerárquico sin pertenencia, además de los límites anteriores. Fase 4 y V1 abiertas. Resultados y preservación en [FASE-4B.md](FASE-4B.md) y [FASE-4B.json](evidencias/FASE-4B.json).
+
+## Evidencia funcional de fase 4C
+
+| Criterios | Resultado observado | Límite |
+|---|---|---|
+| AC-13, AC-14, AC-16 | Consulta real A=105, B=60, coordinación=105 de A sin B; clase accesible desde Lightning | No se retiran permisos para repetir denegaciones de clase ni se ejecutan escrituras |
+| AC-06, AC-17, AC-25 | Histórico inactivo: 30+15=45; semana vacía y revisión 2 conservada; detalle y totales conciliados | Sin cambios concurrentes de catálogo |
+| AC-14 | Nueve intentos de los tres informes estándar conocidos impedidos con error de acceso a Report, sin datos | Contenedor visible; no equivale a ejecución ni a auditoría de todos los informes |
+| AC-16 | Filtros pendientes/aplicados coherentes, selecciones inválidas rechazadas y recuperación correcta | Volumen y respuestas fuera de orden conservan la evidencia automatizada previa |
+| AC-20 | Teclado real, foco de error/resumen, salida por Tab, tablas a 800 × 700 y PageDown hasta la última | Sin lector de pantalla ni auditoría completa |
+
+F4C-01: pluralización «1 líneas», sin efecto en minutos o acceso; pendiente de corrección. No se cierran fase 4 ni V1 ni se rebajan criterios de concurrencia, resultado desconocido, lectura concurrente o superior jerárquico sin pertenencia. Login As=false restaurado y sesión técnica recuperada. Véanse [FASE-4C.md](FASE-4C.md) y [FASE-4C.json](evidencias/FASE-4C.json).

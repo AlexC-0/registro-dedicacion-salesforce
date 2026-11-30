@@ -4,7 +4,7 @@ Aplicación de demostración para registrar dedicación propia por proyecto y d�
 
 ## Estado
 
-Fase 4B: consulta propia de solo lectura implementada, validada y desplegada, con 92 pruebas Jest y 26 Apex satisfactorias. Tres asignaciones específicas habilitan clase y pestaña; RunReports y Login As permanecen desactivados. El informe estándar se conserva sin habilitación. Faltan los recorridos de la nueva consulta como A, B y coordinación; fase 4 y V1 siguen abiertas. [FASE-4B.md](docs/FASE-4B.md) distingue resultados técnicos, conservación y límites funcionales.
+Fase 4C: consulta comprobada en sesiones reales de A, B y coordinación, con detalle y totales ajustados a su ámbito. Histórico, semana vacía, filtros y teclado básico verificados. Los tres informes estándar ensayados no se ejecutan con ninguna de las tres identidades. Login As=false restaurado, sesión técnica recuperada y entorno conservado. Queda una incidencia menor de pluralización y los demás criterios abiertos de V1. [FASE-4C.md](docs/FASE-4C.md) detalla resultados y límites.
 
 ## Alcance V1
 

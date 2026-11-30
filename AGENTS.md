@@ -1,10 +1,10 @@
 # P07 — Registro semanal de dedicación
 
-## Alcance vigente: consulta operativa de fase 4B
+## Estado vigente: recorrido funcional de fase 4C
 
-La consulta de solo lectura con LWC y Apex sustituye el mecanismo operativo estándar. Implementar y verificar únicamente los componentes P07 de consulta, navegación y permiso específico, conservando API 65.0, datos, cuadrícula y guardado existentes. Se permiten las tres asignaciones mínimas del nuevo permiso a las identidades P07 verificadas; conservar las seis anteriores.
+Sobre 24f84c942ee178d3aa87a8489687be157c125a0d se comprobó la consulta en sesiones reales: A y coordinación obtienen tres líneas de A y 105 minutos; B una línea propia y 60. Histórico inactivo, semana vacía, intervalo, filtros inválidos, recuperación y teclado básico a 800 × 700 comprobados. Los nueve intentos de los tres informes estándar conocidos terminan sin ejecución ni datos, con error de acceso al objeto Report.
 
-Mantener RunReports=false, el informe y su carpeta sin habilitar, Login As=false y P06 intacto. No modificar políticas, perfiles compartidos, pertenencias, contraseñas o usuarios. Separar pruebas aisladas, validación, despliegue y sesiones funcionales disponibles; la falta de sesión no detiene verificaciones independientes. No cerrar fase 4 ni V1. El diagnóstico previo se conserva como antecedente en docs/INFORME.md.
+Login As está restaurado a false, SecuritySettings coincide con el estado previo y la sesión técnica está recuperada y verificada. La excepción temporal de fase 4C queda cerrada. No reactivarla ni repetir recorridos por continuidad. Se conservan nueve asignaciones explícitas, RunReports=false, datos, revisiones, papelera y P06. Sin despliegues ni nuevas ejecuciones Jest/Apex. La pluralización «1 líneas» queda como incidencia menor pendiente; no iniciar correcciones o ensayos adicionales sin nuevo alcance. Fase 4 y V1 abiertas, con los demás criterios intactos. Véanse docs/FASE-4C.md y docs/evidencias/FASE-4C.json.
 
 ## Contexto
 

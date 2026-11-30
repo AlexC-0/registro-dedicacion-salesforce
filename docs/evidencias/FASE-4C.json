@@ -1,0 +1,625 @@
+{
+  "phase": "4C",
+  "date": "2026-11-30",
+  "base": "24f84c942ee178d3aa87a8489687be157c125a0d",
+  "branch": "main",
+  "initialWorktreeClean": true,
+  "target": {
+    "alias": "p06-renovaciones-dev",
+    "edition": "Developer Edition",
+    "api": "65.0",
+    "sharedWith": "P06",
+    "organizationAndTechnicalAccountVerified": true
+  },
+  "preparation": {
+    "previous4BState": {
+      "differences": [],
+      "sameThreeNewAssignments": true
+    },
+    "installedSources": {
+      "sameLocalSources": true,
+      "files": [
+        {
+          "file": "force-app/main/default/classes/P07_InformeService.cls",
+          "match": true
+        },
+        {
+          "file": "force-app/main/default/classes/P07_InformeService.cls-meta.xml",
+          "match": true
+        },
+        {
+          "file": "force-app/main/default/classes/P07_InformeServiceTest.cls",
+          "match": true
+        },
+        {
+          "file": "force-app/main/default/classes/P07_InformeServiceTest.cls-meta.xml",
+          "match": true
+        },
+        {
+          "file": "force-app/main/default/flexipages/P07_InformeOperativo.flexipage-meta.xml",
+          "match": true
+        },
+        {
+          "file": "force-app/main/default/lwc/p07InformeDedicacion/modelo.js",
+          "match": true
+        },
+        {
+          "file": "force-app/main/default/lwc/p07InformeDedicacion/p07InformeDedicacion.css",
+          "match": true
+        },
+        {
+          "file": "force-app/main/default/lwc/p07InformeDedicacion/p07InformeDedicacion.html",
+          "match": true
+        },
+        {
+          "file": "force-app/main/default/lwc/p07InformeDedicacion/p07InformeDedicacion.js",
+          "match": true
+        },
+        {
+          "file": "force-app/main/default/lwc/p07InformeDedicacion/p07InformeDedicacion.js-meta.xml",
+          "match": true
+        },
+        {
+          "file": "force-app/main/default/permissionsets/P07_ConsultaInforme.permissionset-meta.xml",
+          "match": true
+        },
+        {
+          "file": "force-app/main/default/tabs/P07_InformeOperativo.tab-meta.xml",
+          "match": true
+        },
+        {
+          "file": "force-app/main/default/applications/P07_Dedicacion.app-meta.xml",
+          "match": true
+        }
+      ]
+    },
+    "retrieve": {
+      "id": "09Sg700000cYs89EAC",
+      "status": "Succeeded"
+    },
+    "deployments": 0,
+    "testExecutions": {
+      "jest": 0,
+      "apex": 0,
+      "browserFunctionalSessions": 3
+    }
+  },
+  "sessions": {
+    "A": {
+      "effectiveIdentityVerified": true,
+      "text": "Consulta de dedicación\n\nConsulta de solo lectura. Hasta 1.000 líneas completas por consulta; si se supera el límite, acota el intervalo.\n\nSelección\nUna semana\n*Lunes inicial\nSeleccionar una fecha para Lunes inicial\nFormato: 31 dic 2024\nConsultar\nResultado consultado\n\nDesde el lunes 2026-11-23 hasta la semana del lunes 2026-11-23.\n\nTotal: 105 minutos · 3 líneas. Resultado completo.\n\nSemana del 2026-11-23 · 105 minutos\nP07 Miembro A · 105 minutos\nP07 3B Revisión ficticia (P07_3B_REVISION) · 60 minutos\n\nProyecto activo\n\nDetalle de P07 3B Revisión ficticia, P07 Miembro A, semana del 2026-11-23\nFecha\tMinutos\n2026-11-23\t60\nP07 3B Histórico ficticio (P07_3B_HISTORICO) · 45 minutos\n\nProyecto inactivo · dedicación histórica\n\nDetalle de P07 3B Histórico ficticio, P07 Miembro A, semana del 2026-11-23\nFecha\tMinutos\n2026-11-23\t30\n2026-11-24\t15",
+      "rows": [
+        "2026-11-2360",
+        "2026-11-2330",
+        "2026-11-2415"
+      ],
+      "editingControls": null,
+      "expectedMinutes": 105,
+      "observedMinutes": 105,
+      "lineCount": 3,
+      "otherMemberAbsent": true,
+      "historical": {
+        "lines": 2,
+        "minutes": 45,
+        "inactiveShown": true
+      }
+    },
+    "B": {
+      "effectiveIdentityVerified": true,
+      "text": "Consulta de dedicación\n\nConsulta de solo lectura. Hasta 1.000 líneas completas por consulta; si se supera el límite, acota el intervalo.\n\nSelección\nUna semana\n*Lunes inicial\nSeleccionar una fecha para Lunes inicial\nFormato: 31 dic 2024\nConsultar\nResultado consultado\n\nDesde el lunes 2026-11-23 hasta la semana del lunes 2026-11-23.\n\nTotal: 60 minutos · 1 líneas. Resultado completo.\n\nSemana del 2026-11-23 · 60 minutos\nP07 Miembro B · 60 minutos\nP07 3B Desarrollo ficticio (P07_3B_DESARROLLO) · 60 minutos\n\nProyecto activo\n\nDetalle de P07 3B Desarrollo ficticio, P07 Miembro B, semana del 2026-11-23\nFecha\tMinutos\n2026-11-23\t60",
+      "rows": [
+        "2026-11-2360"
+      ],
+      "editingControls": 0,
+      "expectedMinutes": 60,
+      "observedMinutes": 60,
+      "lineCount": 1,
+      "otherMemberAbsent": true
+    },
+    "coordinacion": {
+      "effectiveIdentityVerified": true,
+      "text": "Consulta de dedicación\n\nConsulta de solo lectura. Hasta 1.000 líneas completas por consulta; si se supera el límite, acota el intervalo.\n\nSelección\nUna semana\n*Lunes inicial\nSeleccionar una fecha para Lunes inicial\nFormato: 31 dic 2024\nConsultar\nResultado consultado\n\nDesde el lunes 2026-11-23 hasta la semana del lunes 2026-11-23.\n\nTotal: 105 minutos · 3 líneas. Resultado completo.\n\nSemana del 2026-11-23 · 105 minutos\nP07 Miembro A · 105 minutos\nP07 3B Revisión ficticia (P07_3B_REVISION) · 60 minutos\n\nProyecto activo\n\nDetalle de P07 3B Revisión ficticia, P07 Miembro A, semana del 2026-11-23\nFecha\tMinutos\n2026-11-23\t60\nP07 3B Histórico ficticio (P07_3B_HISTORICO) · 45 minutos\n\nProyecto inactivo · dedicación histórica\n\nDetalle de P07 3B Histórico ficticio, P07 Miembro A, semana del 2026-11-23\nFecha\tMinutos\n2026-11-23\t30\n2026-11-24\t15",
+      "rows": [
+        "2026-11-2360",
+        "2026-11-2330",
+        "2026-11-2415"
+      ],
+      "editingControls": 0,
+      "expectedMinutes": 105,
+      "observedMinutes": 105,
+      "lineCount": 3,
+      "member": "A",
+      "outsideScopeAbsent": true,
+      "readOnlyControls": true,
+      "writeDenialRetested": false
+    }
+  },
+  "filters": {
+    "pending": {
+      "oldSummaryRemoved": true,
+      "pendingText": true
+    },
+    "emptyWeek": {
+      "week": "2026-11-16",
+      "lines": 0,
+      "minutes": 0,
+      "headerPreserved": true,
+      "revision": 2
+    },
+    "interval": {
+      "from": "2026-11-16",
+      "to": "2026-11-23",
+      "lines": 3,
+      "minutes": 105
+    },
+    "notMonday": {
+      "date": "2026-11-24",
+      "error": "Selecciona lunes válidos; el inicio no puede ser posterior al final.",
+      "oldResultsRemoved": true
+    },
+    "inverted": {
+      "from": "2026-11-23",
+      "to": "2026-11-16",
+      "error": "Selecciona lunes válidos; el inicio no puede ser posterior al final."
+    },
+    "recovery": {
+      "lines": 3,
+      "minutes": 105
+    },
+    "outOfOrderRetested": false,
+    "volumeRetested": false,
+    "transportFailuresInjected": false
+  },
+  "keyboard": {
+    "identity": "A",
+    "realTrustedKeyEvents": true,
+    "intervalSelected": true,
+    "weekSelected": true,
+    "keysUsed": [
+      "Enter",
+      "ArrowDown",
+      "ArrowUp",
+      "Control",
+      "A",
+      "2",
+      "4",
+      " ",
+      "n",
+      "o",
+      "v",
+      "0",
+      "6",
+      "Tab",
+      "3"
+    ],
+    "error": {
+      "text": "Selecciona lunes válidos; el inicio no puede ser posterior al final.",
+      "focus": {
+        "tag": "P",
+        "text": "Selecciona lunes válidos; el inicio no puede ser posterior al final.",
+        "summary": false,
+        "error": true,
+        "outline": "rgb(1, 118, 211) solid 1.6px"
+      },
+      "oldResults": 0
+    },
+    "recovery": {
+      "text": "Resultado consultado\n\nDesde el lunes 2026-11-23 hasta la semana del lunes 2026-11-23.\n\nTotal: 105 minutos · 3 líneas. Resultado completo.",
+      "focus": {
+        "tag": "DIV",
+        "text": "Resultado consultadoDesde el lunes 2026-11-23 hasta la semana del lunes 2026-11-23.Total: ",
+        "summary": true,
+        "error": false,
+        "outline": "rgb(1, 118, 211) solid 1.6px"
+      }
+    },
+    "tabPaths": {
+      "invalid": [
+        {
+          "tag": "INPUT",
+          "text": "",
+          "value": "24 nov 2026",
+          "summary": false,
+          "error": false,
+          "outline": "rgb(229, 229, 229) none 0px"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Seleccionar una fecha para Lunes inicial",
+          "value": "",
+          "summary": false,
+          "error": false,
+          "outline": "rgb(216, 230, 254) none 0px"
+        },
+        {
+          "tag": "INPUT",
+          "text": "",
+          "value": "23 nov 2026",
+          "summary": false,
+          "error": false,
+          "outline": "rgb(229, 229, 229) none 0px"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Seleccionar una fecha para Lunes final",
+          "value": "",
+          "summary": false,
+          "error": false,
+          "outline": "rgb(216, 230, 254) none 0px"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Consultar",
+          "value": "",
+          "summary": false,
+          "error": false,
+          "outline": "rgb(2, 80, 217) none 0px"
+        }
+      ],
+      "recovery": [
+        {
+          "tag": "INPUT",
+          "text": "",
+          "value": "23 nov 2026",
+          "summary": false,
+          "error": false,
+          "outline": "rgb(229, 229, 229) none 0px"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Seleccionar una fecha para Lunes inicial",
+          "value": "",
+          "summary": false,
+          "error": false,
+          "outline": "rgb(216, 230, 254) none 0px"
+        },
+        {
+          "tag": "INPUT",
+          "text": "",
+          "value": "23 nov 2026",
+          "summary": false,
+          "error": false,
+          "outline": "rgb(229, 229, 229) none 0px"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Seleccionar una fecha para Lunes final",
+          "value": "",
+          "summary": false,
+          "error": false,
+          "outline": "rgb(216, 230, 254) none 0px"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Consultar",
+          "value": "",
+          "summary": false,
+          "error": false,
+          "outline": "rgb(2, 80, 217) none 0px"
+        }
+      ]
+    },
+    "narrow": {
+      "width": 800,
+      "height": 700,
+      "controlsWithinWidth": true,
+      "tables": [
+        {
+          "left": 32.79999923706055,
+          "right": 752.0000114440918,
+          "width": 719.2000122070312,
+          "withinViewport": true,
+          "caption": "Detalle de P07 3B Revisión ficticia, P07 Miembro A, semana del 2026-11-23",
+          "rows": [
+            "2026-11-2360"
+          ]
+        },
+        {
+          "left": 32.79999923706055,
+          "right": 752.0000114440918,
+          "width": 719.2000122070312,
+          "withinViewport": true,
+          "caption": "Detalle de P07 3B Histórico ficticio, P07 Miembro A, semana del 2026-11-23",
+          "rows": [
+            "2026-11-2330",
+            "2026-11-2415"
+          ]
+        }
+      ],
+      "tabLeavesComponent": true,
+      "verticalScroll": {
+        "before": {
+          "top": 563,
+          "bottom": 705.5,
+          "visible": false,
+          "ancestors": []
+        },
+        "after": {
+          "top": 512.6000366210938,
+          "bottom": 655.1000366210938,
+          "visible": true,
+          "ancestors": []
+        },
+        "keyboard": "PageDown",
+        "viewportRestored": true
+      },
+      "viewportRestored": true
+    },
+    "screenReader": false,
+    "completeAccessibilityAudit": false
+  },
+  "standardReports": {
+    "runReports": false,
+    "attempts": [
+      {
+        "identity": "A",
+        "report": "P07",
+        "containerOpened": true,
+        "executionBlocked": true,
+        "error": "sObject type 'Report' is not supported.",
+        "dataReturned": false,
+        "emptyReportIsDenial": false
+      },
+      {
+        "identity": "A",
+        "report": "P06",
+        "containerOpened": true,
+        "executionBlocked": true,
+        "error": "sObject type 'Report' is not supported.",
+        "dataReturned": false,
+        "emptyReportIsDenial": false
+      },
+      {
+        "identity": "A",
+        "report": "Orquestación pública",
+        "containerOpened": true,
+        "executionBlocked": true,
+        "error": "sObject type 'Report' is not supported.",
+        "dataReturned": false,
+        "emptyReportIsDenial": false
+      },
+      {
+        "identity": "B",
+        "report": "P07",
+        "containerOpened": true,
+        "executionBlocked": true,
+        "error": "sObject type 'Report' is not supported.",
+        "dataReturned": false,
+        "emptyReportIsDenial": false
+      },
+      {
+        "identity": "B",
+        "report": "P06",
+        "containerOpened": true,
+        "executionBlocked": true,
+        "error": "sObject type 'Report' is not supported.",
+        "dataReturned": false,
+        "emptyReportIsDenial": false
+      },
+      {
+        "identity": "B",
+        "report": "Orquestación pública",
+        "containerOpened": true,
+        "executionBlocked": true,
+        "error": "sObject type 'Report' is not supported.",
+        "dataReturned": false,
+        "emptyReportIsDenial": false
+      },
+      {
+        "identity": "coordinación",
+        "report": "P07",
+        "containerOpened": true,
+        "executionBlocked": true,
+        "error": "sObject type 'Report' is not supported.",
+        "dataReturned": false,
+        "emptyReportIsDenial": false
+      },
+      {
+        "identity": "coordinación",
+        "report": "P06",
+        "containerOpened": true,
+        "executionBlocked": true,
+        "error": "sObject type 'Report' is not supported.",
+        "dataReturned": false,
+        "emptyReportIsDenial": false
+      },
+      {
+        "identity": "coordinación",
+        "report": "Orquestación pública",
+        "containerOpened": true,
+        "executionBlocked": true,
+        "error": "sObject type 'Report' is not supported.",
+        "dataReturned": false,
+        "emptyReportIsDenial": false
+      }
+    ],
+    "scope": "Únicamente los tres informes previamente identificados para cada identidad; error final, no ejecución con cero filas.",
+    "otherReportsExplored": false
+  },
+  "restoration": {
+    "temporaryLoginAs": true,
+    "onlySecurityFieldChanged": "enableAdminLoginAsAnyUser",
+    "restoredValue": false,
+    "securityMatchesBaseline": true,
+    "technicalSessionVerified": true,
+    "ordinarySessionsClosed": [
+      "A",
+      "B",
+      "coordinación"
+    ],
+    "exceptionClosed": true
+  },
+  "preservation": {
+    "p07Counts": {
+      "ProyectoDedicacion__c": {
+        "active": 3,
+        "deleted": 0
+      },
+      "SemanaDedicacion__c": {
+        "active": 3,
+        "deleted": 0
+      },
+      "DedicacionDiaria__c": {
+        "active": 4,
+        "deleted": 3
+      }
+    },
+    "p07Differences": [],
+    "p07HashesBefore": {
+      "ProyectoDedicacion__c": "209c0e3aa76353eb34c9876b0af3b35ee2d145d275bb11e4460ceb27d980f6fb",
+      "SemanaDedicacion__c": "4472d630231f4e9e78dac31e9083df384f0f5d7f1404f174168c1f36dabb4e21",
+      "DedicacionDiaria__c": "f599691e63ae84c2dab9931f5abf425670dbfdd4c3faf55a385f2ac002f9faf6",
+      "security": "8168ffbf8b804fbd032150912f8fb78ff8fe47355b2217597190ca4da6c39cdc",
+      "report": "ff87fb4a514c69d780d26e57a5c7173c5894f6f26f96c2d824088fd9d0b38b9c",
+      "folder": "703693eb57d3cad5af53804e8c6721df3fb232d7d8f4a8fbea18ab282d41d8f9",
+      "reportPermission": "acd009e8eb9fe38b39eeeb19f83bcc66189c597b61d5b658acb240a47249a0c1",
+      "p06Report": "12ed26ce2a3248dcc6c3bd2430a4270a1453933ff6efa5d9f30fc606fa98813e",
+      "p06Folder": "3a336993f6e85197ad224a809f93433220bebad6284a4fc86f8ffc6ae348f531",
+      "assignments": "2b3a238387cfd40278f7dcc25d35d74900ae02443683fd1e0f511aa46bda2021",
+      "newAssignments": "e272e0be1ba9b91e4fbc99089abf955e3c69e95d61459042364107f552e2d5c3",
+      "groups": "34f7148457612718979c8fb1ee3231711c6545ee4f130f864faf584d624f2a36",
+      "members": "3860e19bfe933d94f1d24aede90eaa35e35cb40f9e7a45679cc9cbccdb7766f3",
+      "queryPermission": "270dee444e86f958ac42116f0826142b945e4a0e2c5f6c549e550729a3f33338",
+      "profile": "0db7837132b809aa4ac2c5ffefbc71ba2377387923fdb0f21a220711baa5b851",
+      "users": "604084bda7832ab90711d3b232eb011491d29f42f8ebcbeb7093582fa195579a"
+    },
+    "p07HashesAfter": {
+      "ProyectoDedicacion__c": "209c0e3aa76353eb34c9876b0af3b35ee2d145d275bb11e4460ceb27d980f6fb",
+      "SemanaDedicacion__c": "4472d630231f4e9e78dac31e9083df384f0f5d7f1404f174168c1f36dabb4e21",
+      "DedicacionDiaria__c": "f599691e63ae84c2dab9931f5abf425670dbfdd4c3faf55a385f2ac002f9faf6",
+      "security": "8168ffbf8b804fbd032150912f8fb78ff8fe47355b2217597190ca4da6c39cdc",
+      "report": "ff87fb4a514c69d780d26e57a5c7173c5894f6f26f96c2d824088fd9d0b38b9c",
+      "folder": "703693eb57d3cad5af53804e8c6721df3fb232d7d8f4a8fbea18ab282d41d8f9",
+      "reportPermission": "acd009e8eb9fe38b39eeeb19f83bcc66189c597b61d5b658acb240a47249a0c1",
+      "p06Report": "12ed26ce2a3248dcc6c3bd2430a4270a1453933ff6efa5d9f30fc606fa98813e",
+      "p06Folder": "3a336993f6e85197ad224a809f93433220bebad6284a4fc86f8ffc6ae348f531",
+      "assignments": "2b3a238387cfd40278f7dcc25d35d74900ae02443683fd1e0f511aa46bda2021",
+      "newAssignments": "e272e0be1ba9b91e4fbc99089abf955e3c69e95d61459042364107f552e2d5c3",
+      "groups": "34f7148457612718979c8fb1ee3231711c6545ee4f130f864faf584d624f2a36",
+      "members": "3860e19bfe933d94f1d24aede90eaa35e35cb40f9e7a45679cc9cbccdb7766f3",
+      "queryPermission": "270dee444e86f958ac42116f0826142b945e4a0e2c5f6c549e550729a3f33338",
+      "profile": "0db7837132b809aa4ac2c5ffefbc71ba2377387923fdb0f21a220711baa5b851",
+      "users": "604084bda7832ab90711d3b232eb011491d29f42f8ebcbeb7093582fa195579a"
+    },
+    "weeks": [
+      {
+        "identity": "B",
+        "week": "2026-11-23",
+        "revision": 2,
+        "lines": 1,
+        "minutes": 60
+      },
+      {
+        "identity": "A",
+        "week": "2026-11-23",
+        "revision": 5,
+        "lines": 3,
+        "minutes": 105
+      },
+      {
+        "identity": "A",
+        "week": "2026-11-16",
+        "revision": 2,
+        "lines": 0,
+        "minutes": 0
+      }
+    ],
+    "explicitAssignments": 9,
+    "previousAssignments": 6,
+    "queryAssignments": 3,
+    "standardReportAssignments": 0,
+    "runReports": false,
+    "p06": {
+      "records": 432,
+      "manualShares": 4,
+      "differences": [],
+      "hashesBefore": {
+        "Account": "be5c57ce2400654a887ecca38f9803e4f027241d7aabc4619fbc857b9d5b67f6",
+        "IncidenciaRenovacion__c": "8ae6490e4844c4cc3f027f0dcf34102a77b66827b5aa0f1e03b5e17fd99d8422",
+        "EjecucionRenovacion__c": "92b7925c3f2b9711aa7c8e6905f3030ccec9680290d6ee03ed7f3da71125527f",
+        "ContratoComercial__c": "216375dd84733f08a22df913636bbe056beb2c4565a685125389d849c0f8b479",
+        "SeguimientoRenovacion__c": "22303dbb325deb1f733d82c244c51c2b6f836fef249715b4b4ad428c76222989",
+        "manualShares": "ed8123672c7fc698e1dfbcf509b562f4d50f3dbdc1d47e8802829f36a5872f65",
+        "p06Groups": "4a63a19c4b75ad50aa7bafbd53dcbf0806a788efb53f58a5ac7b0647fb247471",
+        "p06Members": "c5911b1e198fbe555c1be95117885e355cde426b84f048571786a8e10b160079",
+        "p06Assignments": "6bf7999cb95d4213e4530a0cd1987c97184ab2e6b44f216b7d2848e9f54523c4",
+        "users": "7eea75160cd5de9cd50f2d917f340a9f728bd5b573683cfcad313ed073c011ec",
+        "objectsMetadata": "d21056414a9b565703a680036f7fa17827d9b27d7e0b81a31371a651caf700e0",
+        "permissionsMetadata": "7b793f885a42d7472d0d127afa462e71f40f291f99616e7dca7029b8fc431e3b",
+        "apexInventory": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "hashesAfter": {
+        "Account": "be5c57ce2400654a887ecca38f9803e4f027241d7aabc4619fbc857b9d5b67f6",
+        "IncidenciaRenovacion__c": "8ae6490e4844c4cc3f027f0dcf34102a77b66827b5aa0f1e03b5e17fd99d8422",
+        "EjecucionRenovacion__c": "92b7925c3f2b9711aa7c8e6905f3030ccec9680290d6ee03ed7f3da71125527f",
+        "ContratoComercial__c": "216375dd84733f08a22df913636bbe056beb2c4565a685125389d849c0f8b479",
+        "SeguimientoRenovacion__c": "22303dbb325deb1f733d82c244c51c2b6f836fef249715b4b4ad428c76222989",
+        "manualShares": "ed8123672c7fc698e1dfbcf509b562f4d50f3dbdc1d47e8802829f36a5872f65",
+        "p06Groups": "4a63a19c4b75ad50aa7bafbd53dcbf0806a788efb53f58a5ac7b0647fb247471",
+        "p06Members": "c5911b1e198fbe555c1be95117885e355cde426b84f048571786a8e10b160079",
+        "p06Assignments": "6bf7999cb95d4213e4530a0cd1987c97184ab2e6b44f216b7d2848e9f54523c4",
+        "users": "7eea75160cd5de9cd50f2d917f340a9f728bd5b573683cfcad313ed073c011ec",
+        "objectsMetadata": "d21056414a9b565703a680036f7fa17827d9b27d7e0b81a31371a651caf700e0",
+        "permissionsMetadata": "7b793f885a42d7472d0d127afa462e71f40f291f99616e7dca7029b8fc431e3b",
+        "apexInventory": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    },
+    "businessDataWrites": 0,
+    "permissionsChanged": false,
+    "profilesChanged": false,
+    "usersChanged": false
+  },
+  "findings": [
+    {
+      "id": "F4C-01",
+      "severity": "menor",
+      "area": "Texto de interfaz",
+      "reproduction": "Consultar como B la semana del 23/11/2026, con una línea.",
+      "expected": "1 línea",
+      "observed": "1 líneas",
+      "impact": "Solo pluralización; importe 60 y detalle correctos.",
+      "recommended": "Ajustar el singular del contador en una corrección acotada posterior.",
+      "implemented": false
+    }
+  ],
+  "limits": [
+    "Teclado básico y anchura 800x700; sin lector de pantalla ni auditoría completa",
+    "Ausencia de controles no sustituye una prueba nueva de denegación de escritura",
+    "Sin nuevos ensayos de volumen, respuestas fuera de orden, concurrencia o transporte",
+    "Denegación observada solo en las rutas estándar ensayadas",
+    "Sin nuevo despliegue ni ejecución de pruebas automatizadas"
+  ],
+  "phase4": "open",
+  "v1": "open",
+  "remaining": [
+    "Pluralización del contador con una línea",
+    "Concurrencia real",
+    "Resultado desconocido tras confirmación",
+    "Lectura concurrente coherente",
+    "Superior jerárquico sin pertenencia",
+    "Accesibilidad completa"
+  ],
+  "review": {
+    "filesReviewed": 120,
+    "filesChanged": [
+      "AGENTS.md",
+      "README.md",
+      "docs/ACCESO.md",
+      "docs/ACEPTACION.md",
+      "docs/ENVIRONMENT.md",
+      "docs/FASE-4C.md",
+      "docs/INFORME.md",
+      "docs/PROJECT_BRIEF.md",
+      "docs/STATUS.md",
+      "docs/evidencias/FASE-4C.json"
+    ],
+    "editorialMatches": [],
+    "protectedFilesUnchanged": 98,
+    "applicationChanged": false,
+    "previousEvidenceChanged": false,
+    "stagedChanges": false,
+    "historyUnchanged": true,
+    "summary": "docs: documentar la comprobación funcional de la consulta",
+    "description": "Registra los recorridos de A, B y coordinación, filtros, teclado y nueve intentos de informes estándar sin ejecución. Acredita la restauración de Login As y la conservación del entorno. Mantiene la incidencia de pluralización y los criterios abiertos de V1."
+  }
+}

@@ -111,3 +111,9 @@ El 25/11/2026 se verificó nuevamente el destino compartido y se desplegó únic
 El 25/11/2026 se verificaron de nuevo organización Developer Edition, cuenta técnica y API 65.0 con el registro privado. No se crearon organizaciones, usuarios o autenticaciones. Salesforce 4/4 y Platform 3/6 utilizadas. Se instalaron siete componentes acotados y tres asignaciones P07_ConsultaInforme, conservando las seis previas. RunReports y Login As permanecen desactivados.
 
 Jest local: 92/92; validación y despliegue: 26/26 pruebas Apex P07 en cada operación. Trece archivos recuperados y contrastados. No se instalaron dependencias ni herramientas globales. El navegador solo ofrecía la sesión técnica; no hay nueva evidencia de sesiones ordinarias. Los requisitos funcionales pendientes son acceso legítimo a las identidades P07 y recorrido de la consulta con sus permisos existentes. Véase [FASE-4B.md](FASE-4B.md).
+
+## Comprobación de fase 4C
+
+El 30/11/2026 se contrastaron organización y cuenta técnica del destino compartido, API 65.0, fuentes instaladas y nueve asignaciones explícitas P07. Se utilizaron las tres identidades ficticias existentes; sin instalaciones, cambios de código, nuevas ejecuciones Jest/Apex o modificaciones de herramientas globales.
+
+El ajuste enableAdminLoginAsAnyUser se activó temporalmente y se restauró a false mediante salida protegida. SecuritySettings coincide con la referencia inicial. Sesiones funcionales cerradas y cuenta técnica recuperada y verificada en Chrome; excepción cerrada. Datos, permisos y configuración P07/P06 conservados. Los detalles auxiliares de conexión no son requisitos de la aplicación. Véase [FASE-4C.md](FASE-4C.md).
