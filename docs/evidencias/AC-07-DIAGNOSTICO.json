@@ -1,0 +1,442 @@
+{
+  "date": "2026-11-30",
+  "base": "865cfba26be517278be289370ae144f0e8d9c97d",
+  "scope": "Análisis local de artefactos conservados; sin operaciones Salesforce ni navegador",
+  "originalEvidenceSha256": "e3d95e670293eb5cae672287e489aad869fde37039546766ef1352df784962cd",
+  "originalControllerSha256": "d1cdb2b0499999f2e1d185c63f1c6caaa3610f58351dc58df7f14676c081e386",
+  "logs": [
+    {
+      "logId": "07Lg700000F9ilyEAB",
+      "requestIdentifier": "TID:5700290000e9491b66",
+      "startTime": "2026-11-30T16:31:26.000+0000",
+      "durationMilliseconds": 190,
+      "bytes": 24018,
+      "declaredBytes": 24018,
+      "sha256": "1e154cdd234fb52304be99eaaf88793399bcfbee6c32872143cab1ade7952cd4",
+      "prefixes": [
+        "17:31:26.4"
+      ],
+      "startEvents": [
+        {
+          "line": 3,
+          "prefixLocal": "17:31:26.4",
+          "elapsedNs": 4166198,
+          "event": "EXECUTION_STARTED"
+        }
+      ],
+      "finishEvents": [
+        {
+          "line": 446,
+          "prefixLocal": "17:31:26.4",
+          "elapsedNs": 131869734,
+          "event": "EXECUTION_FINISHED"
+        }
+      ],
+      "headerRows": [
+        0
+      ],
+      "relativeCounterReversals": 0,
+      "possibleTruncationMarkers": 0,
+      "sanitizedEventsCompared": 0,
+      "sanitizedEventsMissing": 0,
+      "additionalSavepointEvents": [],
+      "rawLogActorMatches": true,
+      "httpCorrelationVerified": null,
+      "mainActorMatches": true,
+      "method": "P07_DedicacionService/ACTION$leerSemana"
+    },
+    {
+      "logId": "07Lg700000FA7XREA1",
+      "requestIdentifier": "TID:12490190000570dff3",
+      "startTime": "2026-11-30T16:31:33.000+0000",
+      "durationMilliseconds": 121,
+      "bytes": 23847,
+      "declaredBytes": 23847,
+      "sha256": "88c37a1e06e18074c261653f8dbf6cfc4545ce04ab7d710dc564ac2bcf2d71f6",
+      "prefixes": [
+        "17:31:33.2"
+      ],
+      "startEvents": [
+        {
+          "line": 3,
+          "prefixLocal": "17:31:33.2",
+          "elapsedNs": 2614475,
+          "event": "EXECUTION_STARTED"
+        }
+      ],
+      "finishEvents": [
+        {
+          "line": 446,
+          "prefixLocal": "17:31:33.2",
+          "elapsedNs": 72222261,
+          "event": "EXECUTION_FINISHED"
+        }
+      ],
+      "headerRows": [
+        0
+      ],
+      "relativeCounterReversals": 0,
+      "possibleTruncationMarkers": 0,
+      "sanitizedEventsCompared": 0,
+      "sanitizedEventsMissing": 0,
+      "additionalSavepointEvents": [],
+      "rawLogActorMatches": true,
+      "httpCorrelationVerified": null,
+      "mainActorMatches": true,
+      "method": "P07_DedicacionService/ACTION$leerSemana"
+    },
+    {
+      "logId": "07Lg700000FA7VpEAL",
+      "requestIdentifier": "TID:4117700000ae2ca030",
+      "startTime": "2026-11-30T16:31:33.000+0000",
+      "durationMilliseconds": 1284,
+      "bytes": 24419,
+      "declaredBytes": 24419,
+      "sha256": "636c6542354dc0603eb1ea26c7915e031366846c118fdd512dd17ebba0612cf1",
+      "prefixes": [
+        "17:31:33.1",
+        "17:31:34.209"
+      ],
+      "startEvents": [
+        {
+          "line": 3,
+          "prefixLocal": "17:31:33.1",
+          "elapsedNs": 1332691,
+          "event": "EXECUTION_STARTED"
+        }
+      ],
+      "finishEvents": [
+        {
+          "line": 446,
+          "prefixLocal": "17:31:34.209",
+          "elapsedNs": 1222042011,
+          "event": "EXECUTION_FINISHED"
+        }
+      ],
+      "headerRows": [
+        0
+      ],
+      "relativeCounterReversals": 0,
+      "possibleTruncationMarkers": 0,
+      "sanitizedEventsCompared": 0,
+      "sanitizedEventsMissing": 0,
+      "additionalSavepointEvents": [],
+      "rawLogActorMatches": true,
+      "httpCorrelationVerified": null,
+      "mainActorMatches": true,
+      "method": "P07_DedicacionService/ACTION$leerSemana"
+    },
+    {
+      "logId": "07Lg700000FA7MAEA1",
+      "requestIdentifier": "TID:14322409000091e7dd",
+      "startTime": "2026-11-30T16:33:44.000+0000",
+      "durationMilliseconds": 248,
+      "bytes": 24536,
+      "declaredBytes": 24536,
+      "sha256": "678a030e599eec0bb393db7c119422382d10f40eae40e144d3666bd272e37b28",
+      "prefixes": [
+        "17:33:44.27"
+      ],
+      "startEvents": [
+        {
+          "line": 3,
+          "prefixLocal": "17:33:44.27",
+          "elapsedNs": 28018793,
+          "event": "EXECUTION_STARTED"
+        }
+      ],
+      "finishEvents": [
+        {
+          "line": 446,
+          "prefixLocal": "17:33:44.27",
+          "elapsedNs": 165817634,
+          "event": "EXECUTION_FINISHED"
+        }
+      ],
+      "headerRows": [
+        0
+      ],
+      "relativeCounterReversals": 0,
+      "possibleTruncationMarkers": 0,
+      "sanitizedEventsCompared": 0,
+      "sanitizedEventsMissing": 0,
+      "additionalSavepointEvents": [],
+      "rawLogActorMatches": true,
+      "httpCorrelationVerified": null,
+      "mainActorMatches": true,
+      "method": "P07_DedicacionService/ACTION$leerSemana"
+    },
+    {
+      "logId": "07Lg700000FA86vEAD",
+      "requestIdentifier": "TID:135829300000ca5215",
+      "startTime": "2026-11-30T16:33:45.000+0000",
+      "durationMilliseconds": 160,
+      "bytes": 24510,
+      "declaredBytes": 24510,
+      "sha256": "39fbf8920a54adfe1014c7efe042dbb64f229c5b0837a512f539b8b993a62f82",
+      "prefixes": [
+        "17:33:45.21"
+      ],
+      "startEvents": [
+        {
+          "line": 3,
+          "prefixLocal": "17:33:45.21",
+          "elapsedNs": 21426231,
+          "event": "EXECUTION_STARTED"
+        }
+      ],
+      "finishEvents": [
+        {
+          "line": 446,
+          "prefixLocal": "17:33:45.21",
+          "elapsedNs": 107608334,
+          "event": "EXECUTION_FINISHED"
+        }
+      ],
+      "headerRows": [
+        0
+      ],
+      "relativeCounterReversals": 0,
+      "possibleTruncationMarkers": 0,
+      "sanitizedEventsCompared": 0,
+      "sanitizedEventsMissing": 0,
+      "additionalSavepointEvents": [],
+      "rawLogActorMatches": true,
+      "httpCorrelationVerified": null,
+      "mainActorMatches": true,
+      "method": "P07_DedicacionService/ACTION$leerSemana"
+    },
+    {
+      "logId": "07Lg700000FA8IDEA1",
+      "requestIdentifier": "TID:17914650000025970b",
+      "startTime": "2026-11-30T16:34:28.000+0000",
+      "durationMilliseconds": 578,
+      "bytes": 58839,
+      "declaredBytes": 58839,
+      "sha256": "2c9f68bd9bebaca08ab178b7f37d5eefc71be9cf6ad55f059a843beecd76ea24",
+      "prefixes": [
+        "17:34:28.2",
+        "17:34:28.470"
+      ],
+      "startEvents": [
+        {
+          "line": 3,
+          "prefixLocal": "17:34:28.2",
+          "elapsedNs": 2151749,
+          "event": "EXECUTION_STARTED"
+        }
+      ],
+      "finishEvents": [
+        {
+          "line": 1043,
+          "prefixLocal": "17:34:28.2",
+          "elapsedNs": 506063694,
+          "event": "EXECUTION_FINISHED"
+        }
+      ],
+      "headerRows": [
+        0
+      ],
+      "relativeCounterReversals": 0,
+      "possibleTruncationMarkers": 0,
+      "sanitizedEventsCompared": 10,
+      "sanitizedEventsMissing": 0,
+      "additionalSavepointEvents": [
+        {
+          "line": 403,
+          "prefixLocal": "17:34:28.2",
+          "elapsedNs": 46480604,
+          "event": "SAVEPOINT_SET|[58]|SavepointValue0"
+        },
+        {
+          "line": 1040,
+          "prefixLocal": "17:34:28.470",
+          "elapsedNs": 470393067,
+          "event": "SAVEPOINT_RELEASE|SavepointValue0"
+        }
+      ],
+      "rawLogActorMatches": true,
+      "httpCorrelationVerified": true,
+      "mainActorMatches": true,
+      "method": "P07_DedicacionService/ACTION$guardarSemana"
+    },
+    {
+      "logId": "07Lg700000F9lIQEAZ",
+      "requestIdentifier": "TID:187247000000264e7d",
+      "startTime": "2026-11-30T16:34:29.000+0000",
+      "durationMilliseconds": 232,
+      "bytes": 31746,
+      "declaredBytes": 31746,
+      "sha256": "ed019d85b66ef0717f599b08cb4f4e433d6670be92df0459ac3bac5cae290fc4",
+      "prefixes": [
+        "17:34:29.1",
+        "17:34:29.106"
+      ],
+      "startEvents": [
+        {
+          "line": 3,
+          "prefixLocal": "17:34:29.1",
+          "elapsedNs": 1949840,
+          "event": "EXECUTION_STARTED"
+        }
+      ],
+      "finishEvents": [
+        {
+          "line": 573,
+          "prefixLocal": "17:34:29.1",
+          "elapsedNs": 107883879,
+          "event": "EXECUTION_FINISHED"
+        }
+      ],
+      "headerRows": [
+        1
+      ],
+      "relativeCounterReversals": 0,
+      "possibleTruncationMarkers": 0,
+      "sanitizedEventsCompared": 6,
+      "sanitizedEventsMissing": 0,
+      "additionalSavepointEvents": [
+        {
+          "line": 403,
+          "prefixLocal": "17:34:29.1",
+          "elapsedNs": 48593827,
+          "event": "SAVEPOINT_SET|[58]|SavepointValue0"
+        },
+        {
+          "line": 570,
+          "prefixLocal": "17:34:29.106",
+          "elapsedNs": 106972940,
+          "event": "SAVEPOINT_RELEASE|SavepointValue0"
+        }
+      ],
+      "rawLogActorMatches": true,
+      "httpCorrelationVerified": true,
+      "mainActorMatches": true,
+      "method": "P07_DedicacionService/ACTION$guardarSemana"
+    },
+    {
+      "logId": "07Lg700000FA8JpEAL",
+      "requestIdentifier": "TID:181544700000bc7e2f",
+      "startTime": "2026-11-30T16:34:30.000+0000",
+      "durationMilliseconds": 101,
+      "bytes": 26841,
+      "declaredBytes": 26841,
+      "sha256": "7ca1c878440bcd0fa20a76a3c561d85ebae5418250a93a4102b06ee36fdcbbcf",
+      "prefixes": [
+        "17:34:30.0"
+      ],
+      "startEvents": [
+        {
+          "line": 3,
+          "prefixLocal": "17:34:30.0",
+          "elapsedNs": 480034,
+          "event": "EXECUTION_STARTED"
+        }
+      ],
+      "finishEvents": [
+        {
+          "line": 501,
+          "prefixLocal": "17:34:30.0",
+          "elapsedNs": 74052001,
+          "event": "EXECUTION_FINISHED"
+        }
+      ],
+      "headerRows": [
+        1
+      ],
+      "relativeCounterReversals": 0,
+      "possibleTruncationMarkers": 0,
+      "sanitizedEventsCompared": 0,
+      "sanitizedEventsMissing": 0,
+      "additionalSavepointEvents": [],
+      "rawLogActorMatches": true,
+      "httpCorrelationVerified": null,
+      "mainActorMatches": true,
+      "method": "P07_DedicacionService/ACTION$leerSemana"
+    }
+  ],
+  "availableTemporalMetadata": [
+    {
+      "name": "LogLength",
+      "type": "int"
+    },
+    {
+      "name": "Request",
+      "type": "string"
+    },
+    {
+      "name": "DurationMilliseconds",
+      "type": "int"
+    },
+    {
+      "name": "StartTime",
+      "type": "datetime"
+    },
+    {
+      "name": "RequestIdentifier",
+      "type": "string"
+    }
+  ],
+  "dispatch": {
+    "barrierLocation": "Peticiones interceptadas antes de route.continue",
+    "release": "Promise.all invoca route.continue para las dos rutas; no espera una respuesta para invocar la otra",
+    "captureOrder": [
+      2,
+      1
+    ],
+    "captureDifferenceMs": 21,
+    "saveActionsPerTab": [
+      1,
+      1
+    ],
+    "automaticResends": 0,
+    "perContinueCallTimestampsRecorded": false,
+    "networkTimingsRecorded": false,
+    "decodedResponseDelaysAfterBarrierMs": [
+      {
+        "tab": 1,
+        "milliseconds": 1550
+      },
+      {
+        "tab": 2,
+        "milliseconds": 923
+      }
+    ],
+    "clientDelaysAreNotServerDurations": true,
+    "serializationCause": "No determinada"
+  },
+  "temporalConclusion": {
+    "newCommonSubsecondAnchor": false,
+    "prefixesAreNotConstantAcrossWholeLogs": true,
+    "backwardWallPrefixesAtEnd": true,
+    "oneSecondUncertaintyWasUncalibratedConservativeAssumption": true,
+    "absolutePrecisionGuaranteedByObservedZeros": false,
+    "oldAttemptStillInconclusive": true,
+    "reason": "Consultas iniciales del guardado: cero y una filas; sin anclaje común fiable"
+  },
+  "continuation": {
+    "proposal": "Observador pasivo de transporte y comprobación previa con dos lecturas, sin guardados",
+    "executionPerformed": false,
+    "canDiagnoseClientDispatch": true,
+    "canCurrentlyProveServerRace": false,
+    "prerequisite": "Acceso legítimo de A, instrumentación local acotada y trazas propias autorizadas para correlación; anclaje temporal común validado antes de cualquier guardado posterior",
+    "attemptsAlreadyConsumed": 1,
+    "attemptLimitTotal": 3,
+    "maximumRemaining": 2,
+    "noCounterReset": true
+  },
+  "state": {
+    "ac07": "INCONCLUSO",
+    "ac23": "PENDIENTE",
+    "ac24Hierarchy": "PENDIENTE",
+    "phase4": "ABIERTA",
+    "v1": "ABIERTA",
+    "remoteStateRechecked": false,
+    "documentedBaseline": {
+      "projects": 3,
+      "headers": 5,
+      "activeLines": 6,
+      "deletedLines": 3
+    }
+  }
+}

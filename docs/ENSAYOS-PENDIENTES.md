@@ -39,7 +39,7 @@ Referencia del formato: [Debug Logs, Apex Developer Guide](https://resources.doc
 
 ## A. AC-07 — Creación concurrente de una semana
 
-Intento del 30/11/2026 inconcluso: una consulta inicial encontró cabecera y no se obtuvo un anclaje temporal común con precisión suficiente. La [evidencia](AC-07.md) conserva el resultado y la restauración. Antes de una nueva ejecución debe resolverse la observabilidad; no reutilizar el 02/11 ni reactivar la excepción cerrada por continuidad. El procedimiento siguiente conserva sus criterios de éxito.
+Intento del 30/11/2026 inconcluso: una consulta inicial encontró cabecera y no se obtuvo un anclaje temporal común con precisión suficiente. La [evidencia](AC-07.md) conserva el resultado y la restauración. Antes de una nueva ejecución debe resolverse la observabilidad; no reutilizar el 02/11 ni reactivar la excepción cerrada por continuidad. El procedimiento siguiente conserva sus criterios de éxito. El [diagnóstico local posterior](AC-07-DIAGNOSTICO.md) precisa la evidencia y propone únicamente una comprobación de observación con lecturas, aún sin ejecutar. No hay método temporal común validado. El contador permanece en uno de tres intentos consumidos; una continuación no lo reinicia.
 
 1. Con acceso autorizado a A y trazas acotadas, reservar un lunes nuevo S. Leerlo desde ambas páginas: revisión "0", inexistente. Conservar solicitudes y respuestas sanitizadas.
 2. Preparar página 1 con 0,25 h en proyecto activo P1 el lunes S y página 2 con 0,50 h en proyecto activo P2 el mismo día. P1 y P2 deben ser distintos y accesibles para evitar que el mismo bloqueo de proyecto serialice innecesariamente el caso; si falta un segundo proyecto, parar, no crear catálogo por iniciativa propia.

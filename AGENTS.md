@@ -8,6 +8,10 @@ Se conservan SEM-000004 y DED-000008: cinco cabeceras, seis líneas activas, tre
 
 Once fuentes instaladas coincidentes; sin cambios de producto, despliegues ni nuevas pruebas Jest/Apex. AC-22 sigue demostrado; AC-07, AC-23 y la parte jerárquica de AC-24 siguen abiertos, al igual que fase 4 y V1. Véanse [AC-07.md](docs/AC-07.md), [evidencia](docs/evidencias/AC-07.json) y [matriz](docs/ACEPTACION.md).
 
+### Diagnóstico local posterior
+
+Sobre 865cfba26be517278be289370ae144f0e8d9c97d se contrastaron controlador, recibos y ocho logs existentes, sin operaciones remotas. No se encontró una espera del primer resultado antes de invocar la segunda continuación; la causa de la diferencia de ejecución sigue sin determinarse. Se precisan prefijos omitidos y el carácter no calibrado de la incertidumbre anterior. No hay anclaje común fiable ni carrera acreditada. La única propuesta es comprobar un observador local mejorado mediante lecturas, sin guardados; no se ejecutó y no garantiza resolver el tiempo de servidor. Consumido un intento de tres, quedan como máximo dos. Véase el [diagnóstico](docs/AC-07-DIAGNOSTICO.md). Las excepciones temporales siguen cerradas.
+
 ## Antecedente — AC-22 demostrado
 
 El 30/11/2026, sobre 81e91ce43674a947cef25ec72753ca22bc394497, se ejecutó un único guardado como A para la semana del 09/11: 0,25 h, revisión "1", 15 minutos. Una lectura independiente confirmó la persistencia mientras la respuesta estaba retenida. Tras impedir su entrega, la interfaz conservó texto/borrador, mostró incertidumbre y bloqueó Guardar. Comparación 0/15/15 y adopción con confirmación, sin segundo guardado.
