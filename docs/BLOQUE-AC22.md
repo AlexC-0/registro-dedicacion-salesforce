@@ -1,6 +1,6 @@
 # Primer bloque de ejecución — AC-22
 
-Ficha preparada el 30/11/2026. **Pendiente de autorización de ejecución y acceso; no ejecutada.** Objetivo: demostrar una respuesta de guardado perdida después de commit, con borrador conservado y reconciliación sin otro guardado. Se selecciona primero por ser un recorrido acotado de una celda, sin roles ni necesidad de lograr solapamiento.
+Ficha de preparación histórica del 30/11/2026. **Ejecutada con resultado demostrado:** [AC-22.md](AC-22.md) y [evidencia](evidencias/AC-22.json). Se conservan SEM-000003 y DED-000007; la excepción temporal está cerrada y no se autoriza repetir el recorrido. Las necesidades de autorización y los pasos siguientes describen la preparación anterior a esa ejecución. Objetivo: demostrar una respuesta de guardado perdida después de commit, con borrador conservado y reconciliación sin otro guardado. Se selecciona primero por ser un recorrido acotado de una celda, sin roles ni necesidad de lograr solapamiento.
 
 ## Alcance listo para iniciar
 

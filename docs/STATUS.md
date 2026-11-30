@@ -1,6 +1,14 @@
 # Estado del proyecto
 
-## Estado vigente — corrección F4C-01 y aceptación
+## Estado vigente — AC-22 demostrado
+
+El 30/11/2026, sobre 81e91ce43674a947cef25ec72753ca22bc394497, se ejecutó un único guardado como A para la semana del 09/11: 0,25 h, revisión "1", 15 minutos. Una lectura independiente confirmó la persistencia mientras la respuesta estaba retenida. Tras impedir su entrega, la interfaz conservó texto/borrador, mostró incertidumbre y bloqueó Guardar. Comparación 0/15/15 y adopción con confirmación, sin segundo guardado.
+
+Se conservan SEM-000003 y DED-000007: cuatro cabeceras y cinco líneas activas en total, además de tres eliminadas y tres proyectos. Los registros históricos, permisos y P06 no presentan diferencias en el inventario. Interceptores retirados, sesión A cerrada, Login As=false, SecuritySettings original y sesión técnica recuperada/verificada. Excepción temporal cerrada; no reactivarla ni repetir el ensayo por continuidad.
+
+Once fuentes instaladas contrastadas; sin cambios de producto, despliegues, Jest, Apex o trazas nuevos. Quedan AC-07, AC-23 y parte jerárquica de AC-24; fase 4 y V1 abiertas. Véanse AC-22.md, evidencias/AC-22.json y ACEPTACION.md. Los procedimientos anteriores son preparación histórica, no autorización para otros bloques.
+
+## Antecedente — corrección F4C-01 y aceptación
 
 El 30/11/2026, sobre c454daa9418f69e4e46b47546ea9d98a4ea43709, se corrigió únicamente la etiqueta singular/plural de p07InformeDedicacion. Comprobados 0/1/3 en casos existentes; 35/35 Jest de la consulta. Validación 0Afg700000LqmdxCAB y despliegue 0Afg700000LqmpFCAR: Succeeded, 1/1 bundle, NoTestRun. Recuperación 09Sg700000cZVavEAG: cinco archivos coincidentes, mismas huellas aceptadas.
 

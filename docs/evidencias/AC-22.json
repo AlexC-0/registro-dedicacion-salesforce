@@ -1,0 +1,437 @@
+{
+  "date": "2026-11-30",
+  "base": "81e91ce43674a947cef25ec72753ca22bc394497",
+  "criterion": "AC-22",
+  "result": "demostrado",
+  "target": {
+    "alias": "p06-renovaciones-dev",
+    "edition": "Developer Edition",
+    "api": "65.0",
+    "organizationAndTechnicalAccountVerified": true
+  },
+  "installed": {
+    "retrieve": "09Sg700000cZwG9EAK",
+    "status": "Succeeded",
+    "files": [
+      {
+        "path": "force-app/main/default/classes/P07_DedicacionService.cls",
+        "sha256": "e9edb148f771a0016c115852d1c17b698327ec62950a836cf7dc0708e81a6640",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/classes/P07_DedicacionService.cls-meta.xml",
+        "sha256": "356db61093648679fc9b3a801e41d51c94fa51e993380eac65b0bb076a20b6b0",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/lwc/p07DedicacionSemanal/modelo.js",
+        "sha256": "8b2241a9af6adb5c1f0acbfb431760adb1f1402598a84234e0fdc48a09d9f3d6",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/lwc/p07DedicacionSemanal/p07DedicacionSemanal.css",
+        "sha256": "f9b7dcc6684749c23506aa48d5a60b3f11cfecf3fb5349cf9ac98f2f92c2c44f",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/lwc/p07DedicacionSemanal/p07DedicacionSemanal.html",
+        "sha256": "b46bf7e3f662accd248b17ec25e58dd4c74fe115944b32396d29011e91eba178",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/lwc/p07DedicacionSemanal/p07DedicacionSemanal.js",
+        "sha256": "09ebe84dd93acaa1e496c9a6e2646ea578867d5c5f9674562eab002786d5deba",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/lwc/p07DedicacionSemanal/p07DedicacionSemanal.js-meta.xml",
+        "sha256": "f58cff096bc8f9a7367c4a799a1e22ea3e3ce01fa93897f5d83eda1af1ead2c0",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/triggers/P07_DedicacionGuard.trigger",
+        "sha256": "9373ad897a4c82137b5fee59f8c4c52845c8e46794a219daa1b689b21c5c3e46",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/triggers/P07_DedicacionGuard.trigger-meta.xml",
+        "sha256": "adf36b535e9f1311b8362b5c35b9f62f0eee3e7511296d1e14bbf5a637255132",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/triggers/P07_SemanaGuard.trigger",
+        "sha256": "5b8fb8b4dcc73298a7356d75ff16ec87ee2a7c6d683cf34c3570a1bf846850c3",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/triggers/P07_SemanaGuard.trigger-meta.xml",
+        "sha256": "adf36b535e9f1311b8362b5c35b9f62f0eee3e7511296d1e14bbf5a637255132",
+        "equal": true
+      }
+    ],
+    "normalization": "CRLF/LF y salto final"
+  },
+  "functionalIdentity": {
+    "role": "A",
+    "bothTabsVerified": true,
+    "existingAccount": true
+  },
+  "preflight": {
+    "intercepted": 1,
+    "fetchCalls": 1,
+    "fulfilled": 1,
+    "aborted": 0,
+    "transportStatus": 200,
+    "actionState": "SUCCESS",
+    "contract": {
+      "ok": true,
+      "semana": "2026-11-30",
+      "revision": "0",
+      "totalMinutos": 0
+    },
+    "originalReadActions": 1,
+    "unchangedResponseDelivered": true
+  },
+  "initialState": {
+    "ok": true,
+    "semana": "2026-11-09",
+    "hoy": "2026-11-30",
+    "existe": false,
+    "revision": "0",
+    "totalMinutos": 0,
+    "entradas": []
+  },
+  "draftBefore": {
+    "text": "0,25",
+    "state": "1 celdas con cambios pendientes. Aún no están guardadas.",
+    "saveDisabled": false
+  },
+  "save": {
+    "lightningDescriptor": "aura://ApexActionController/ACTION$execute",
+    "class": "P07_DedicacionService",
+    "method": "guardarSemana",
+    "actionsInBatch": 1,
+    "payload": {
+      "semana": "2026-11-09",
+      "revisionEsperada": "0",
+      "cambios": [
+        {
+          "proyectoId": "a05g700000IGL4XAAX",
+          "fecha": "2026-11-09",
+          "horas": "0.25"
+        }
+      ]
+    },
+    "observedSaveActions": 1,
+    "outboundFetches": 1,
+    "maxRetries": 0,
+    "maxRedirects": 0,
+    "httpStatus": 200,
+    "actionState": "SUCCESS",
+    "heldResponse": {
+      "ok": true,
+      "semana": "2026-11-09",
+      "hoy": "2026-11-30",
+      "existe": true,
+      "revision": "1",
+      "totalMinutos": 15,
+      "entradas": [
+        {
+          "editable": true,
+          "minutos": 15,
+          "fecha": "2026-11-09",
+          "proyectoId": "a05g700000IGL4XAAX"
+        }
+      ]
+    },
+    "independentReadWhileHeld": {
+      "ok": true,
+      "semana": "2026-11-09",
+      "hoy": "2026-11-30",
+      "existe": true,
+      "revision": "1",
+      "totalMinutos": 15,
+      "entradas": [
+        {
+          "editable": true,
+          "minutos": 15,
+          "fecha": "2026-11-09",
+          "proyectoId": "a05g700000IGL4XAAX"
+        }
+      ]
+    },
+    "delivery": "aborted after independent confirmation",
+    "milestones": [
+      {
+        "sequence": 1,
+        "event": "requestSent",
+        "atUTC": "2026-11-30T15:39:37.869Z"
+      },
+      {
+        "sequence": 2,
+        "event": "responseHeld",
+        "atUTC": "2026-11-30T15:39:38.696Z"
+      },
+      {
+        "sequence": 3,
+        "event": "independentReadStarted",
+        "atUTC": "2026-11-30T15:39:38.700Z"
+      },
+      {
+        "sequence": 4,
+        "event": "independentReadCompleted",
+        "atUTC": "2026-11-30T15:39:39.191Z"
+      },
+      {
+        "sequence": 5,
+        "event": "deliveryAborted",
+        "atUTC": "2026-11-30T15:39:39.191Z"
+      },
+      {
+        "sequence": 6,
+        "event": "uncertaintyObserved",
+        "atUTC": "2026-11-30T15:39:39.254Z"
+      },
+      {
+        "sequence": 7,
+        "event": "stateAdopted",
+        "atUTC": "2026-11-30T15:40:41.133Z"
+      }
+    ],
+    "timestampPrecision": "Milisegundos del observador; los eventos con igual marca mantienen el orden de ejecución secuencial registrado."
+  },
+  "uncertainty": {
+    "observedAt": 1796053179254,
+    "state": "Resultado desconocido: el guardado pudo completarse. Consulta el estado actual antes de continuar.",
+    "recovery": "Revisar antes de continuar\n\nEl borrador original sigue conservado. Consulta los valores actuales para decidir qué cambios mantener.\n\nConsultar estado actual",
+    "text": "0,25",
+    "saveDisabled": true,
+    "falseSuccess": false
+  },
+  "reconciliation": {
+    "response": {
+      "ok": true,
+      "semana": "2026-11-09",
+      "hoy": "2026-11-30",
+      "existe": true,
+      "revision": "1",
+      "totalMinutos": 15,
+      "entradas": [
+        {
+          "editable": true,
+          "minutos": 15,
+          "fecha": "2026-11-09",
+          "proyectoId": "a05g700000IGL4XAAX"
+        }
+      ]
+    },
+    "comparison": "Los valores solicitados ya aparecen guardados. Esto no confirma qué petición los guardó.\n\nSelecciona únicamente los cambios que quieras reaplicar. Los demás se descartarán al incorporar la selección. Esta acción no guarda.\n\nP07 3B Desarrollo ficticio · lun, 9 nov 2026\n\nAntes: 0 h · Tu cambio: 0,25 h · Ahora: 0,25 h\n\nEl valor solicitado ya aparece guardado.\n\nIncorporar selección al borrador\nUsar estado actual y descartar borrador",
+    "beforeMinutes": 0,
+    "requestedMinutes": 15,
+    "currentMinutes": 15,
+    "originalText": "0,25",
+    "saveDisabled": true,
+    "reapplyDisabled": true,
+    "confirmation": "Cambios pendientes\n\nSe descartarán los cambios sin guardar de esta semana. ¿Quieres continuar?\n\nCancelarAceptar"
+  },
+  "adoption": {
+    "state": "Se muestra el estado actual. No se ha enviado otro guardado.",
+    "text": "0,25",
+    "total": "0,25 h",
+    "saveDisabled": true,
+    "recoveryGone": true,
+    "draftCleared": true
+  },
+  "finalRead": {
+    "ok": true,
+    "semana": "2026-11-09",
+    "hoy": "2026-11-30",
+    "existe": true,
+    "revision": "1",
+    "totalMinutos": 15,
+    "entradas": [
+      {
+        "editable": true,
+        "minutos": 15,
+        "fecha": "2026-11-09",
+        "proyectoId": "a05g700000IGL4XAAX"
+      }
+    ]
+  },
+  "newRecords": {
+    "header": {
+      "id": "a06g700000PUo0zAAD",
+      "name": "SEM-000003",
+      "week": "2026-11-09",
+      "revision": 1
+    },
+    "line": {
+      "id": "a04g7000005LEQ5AAO",
+      "name": "DED-000007",
+      "headerId": "a06g700000PUo0zAAD",
+      "projectId": "a05g700000IGL4XAAX",
+      "date": "2026-11-09",
+      "minutes": 15
+    },
+    "createdByRole": "A",
+    "preserved": true
+  },
+  "restoration": {
+    "ownInterceptorsRemoved": true,
+    "loginAs": false,
+    "securityMatchesBaseline": true,
+    "technicalSessionVerified": true,
+    "secondTabClosed": true,
+    "delegatedSessionClosed": true,
+    "pendingResponseResolved": true,
+    "exceptionClosed": true
+  },
+  "preservation": {
+    "p07ActualCounts": {
+      "ProyectoDedicacion__c": {
+        "active": 3,
+        "deleted": 0
+      },
+      "SemanaDedicacion__c": {
+        "active": 4,
+        "deleted": 0
+      },
+      "DedicacionDiaria__c": {
+        "active": 5,
+        "deleted": 3
+      }
+    },
+    "oldP07HashesBefore": {
+      "ProyectoDedicacion__c": "209c0e3aa76353eb34c9876b0af3b35ee2d145d275bb11e4460ceb27d980f6fb",
+      "SemanaDedicacion__c": "4472d630231f4e9e78dac31e9083df384f0f5d7f1404f174168c1f36dabb4e21",
+      "DedicacionDiaria__c": "f599691e63ae84c2dab9931f5abf425670dbfdd4c3faf55a385f2ac002f9faf6",
+      "security": "8168ffbf8b804fbd032150912f8fb78ff8fe47355b2217597190ca4da6c39cdc",
+      "report": "ff87fb4a514c69d780d26e57a5c7173c5894f6f26f96c2d824088fd9d0b38b9c",
+      "folder": "703693eb57d3cad5af53804e8c6721df3fb232d7d8f4a8fbea18ab282d41d8f9",
+      "reportPermission": "acd009e8eb9fe38b39eeeb19f83bcc66189c597b61d5b658acb240a47249a0c1",
+      "p06Report": "12ed26ce2a3248dcc6c3bd2430a4270a1453933ff6efa5d9f30fc606fa98813e",
+      "p06Folder": "3a336993f6e85197ad224a809f93433220bebad6284a4fc86f8ffc6ae348f531",
+      "assignments": "2b3a238387cfd40278f7dcc25d35d74900ae02443683fd1e0f511aa46bda2021",
+      "newAssignments": "e272e0be1ba9b91e4fbc99089abf955e3c69e95d61459042364107f552e2d5c3",
+      "groups": "34f7148457612718979c8fb1ee3231711c6545ee4f130f864faf584d624f2a36",
+      "members": "3860e19bfe933d94f1d24aede90eaa35e35cb40f9e7a45679cc9cbccdb7766f3",
+      "queryPermission": "270dee444e86f958ac42116f0826142b945e4a0e2c5f6c549e550729a3f33338",
+      "profile": "0db7837132b809aa4ac2c5ffefbc71ba2377387923fdb0f21a220711baa5b851",
+      "users": "604084bda7832ab90711d3b232eb011491d29f42f8ebcbeb7093582fa195579a"
+    },
+    "oldP07HashesAfter": {
+      "ProyectoDedicacion__c": "209c0e3aa76353eb34c9876b0af3b35ee2d145d275bb11e4460ceb27d980f6fb",
+      "SemanaDedicacion__c": "4472d630231f4e9e78dac31e9083df384f0f5d7f1404f174168c1f36dabb4e21",
+      "DedicacionDiaria__c": "f599691e63ae84c2dab9931f5abf425670dbfdd4c3faf55a385f2ac002f9faf6",
+      "security": "8168ffbf8b804fbd032150912f8fb78ff8fe47355b2217597190ca4da6c39cdc",
+      "report": "ff87fb4a514c69d780d26e57a5c7173c5894f6f26f96c2d824088fd9d0b38b9c",
+      "folder": "703693eb57d3cad5af53804e8c6721df3fb232d7d8f4a8fbea18ab282d41d8f9",
+      "reportPermission": "acd009e8eb9fe38b39eeeb19f83bcc66189c597b61d5b658acb240a47249a0c1",
+      "p06Report": "12ed26ce2a3248dcc6c3bd2430a4270a1453933ff6efa5d9f30fc606fa98813e",
+      "p06Folder": "3a336993f6e85197ad224a809f93433220bebad6284a4fc86f8ffc6ae348f531",
+      "assignments": "2b3a238387cfd40278f7dcc25d35d74900ae02443683fd1e0f511aa46bda2021",
+      "newAssignments": "e272e0be1ba9b91e4fbc99089abf955e3c69e95d61459042364107f552e2d5c3",
+      "groups": "34f7148457612718979c8fb1ee3231711c6545ee4f130f864faf584d624f2a36",
+      "members": "3860e19bfe933d94f1d24aede90eaa35e35cb40f9e7a45679cc9cbccdb7766f3",
+      "queryPermission": "270dee444e86f958ac42116f0826142b945e4a0e2c5f6c549e550729a3f33338",
+      "profile": "0db7837132b809aa4ac2c5ffefbc71ba2377387923fdb0f21a220711baa5b851",
+      "users": "604084bda7832ab90711d3b232eb011491d29f42f8ebcbeb7093582fa195579a"
+    },
+    "oldP07Differences": [],
+    "p06Counts": {
+      "Account": 11,
+      "IncidenciaRenovacion__c": 7,
+      "EjecucionRenovacion__c": 20,
+      "ContratoComercial__c": 198,
+      "SeguimientoRenovacion__c": 196
+    },
+    "p06ManualShares": 4,
+    "p06HashesBefore": {
+      "Account": "be5c57ce2400654a887ecca38f9803e4f027241d7aabc4619fbc857b9d5b67f6",
+      "IncidenciaRenovacion__c": "8ae6490e4844c4cc3f027f0dcf34102a77b66827b5aa0f1e03b5e17fd99d8422",
+      "EjecucionRenovacion__c": "92b7925c3f2b9711aa7c8e6905f3030ccec9680290d6ee03ed7f3da71125527f",
+      "ContratoComercial__c": "216375dd84733f08a22df913636bbe056beb2c4565a685125389d849c0f8b479",
+      "SeguimientoRenovacion__c": "22303dbb325deb1f733d82c244c51c2b6f836fef249715b4b4ad428c76222989",
+      "manualShares": "ed8123672c7fc698e1dfbcf509b562f4d50f3dbdc1d47e8802829f36a5872f65",
+      "p06Groups": "4a63a19c4b75ad50aa7bafbd53dcbf0806a788efb53f58a5ac7b0647fb247471",
+      "p06Members": "c5911b1e198fbe555c1be95117885e355cde426b84f048571786a8e10b160079",
+      "p06Assignments": "6bf7999cb95d4213e4530a0cd1987c97184ab2e6b44f216b7d2848e9f54523c4",
+      "users": "7eea75160cd5de9cd50f2d917f340a9f728bd5b573683cfcad313ed073c011ec",
+      "objectsMetadata": "d21056414a9b565703a680036f7fa17827d9b27d7e0b81a31371a651caf700e0",
+      "permissionsMetadata": "7b793f885a42d7472d0d127afa462e71f40f291f99616e7dca7029b8fc431e3b",
+      "apexInventory": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "p06HashesAfter": {
+      "Account": "be5c57ce2400654a887ecca38f9803e4f027241d7aabc4619fbc857b9d5b67f6",
+      "IncidenciaRenovacion__c": "8ae6490e4844c4cc3f027f0dcf34102a77b66827b5aa0f1e03b5e17fd99d8422",
+      "EjecucionRenovacion__c": "92b7925c3f2b9711aa7c8e6905f3030ccec9680290d6ee03ed7f3da71125527f",
+      "ContratoComercial__c": "216375dd84733f08a22df913636bbe056beb2c4565a685125389d849c0f8b479",
+      "SeguimientoRenovacion__c": "22303dbb325deb1f733d82c244c51c2b6f836fef249715b4b4ad428c76222989",
+      "manualShares": "ed8123672c7fc698e1dfbcf509b562f4d50f3dbdc1d47e8802829f36a5872f65",
+      "p06Groups": "4a63a19c4b75ad50aa7bafbd53dcbf0806a788efb53f58a5ac7b0647fb247471",
+      "p06Members": "c5911b1e198fbe555c1be95117885e355cde426b84f048571786a8e10b160079",
+      "p06Assignments": "6bf7999cb95d4213e4530a0cd1987c97184ab2e6b44f216b7d2848e9f54523c4",
+      "users": "7eea75160cd5de9cd50f2d917f340a9f728bd5b573683cfcad313ed073c011ec",
+      "objectsMetadata": "d21056414a9b565703a680036f7fa17827d9b27d7e0b81a31371a651caf700e0",
+      "permissionsMetadata": "7b793f885a42d7472d0d127afa462e71f40f291f99616e7dca7029b8fc431e3b",
+      "apexInventory": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "p06Differences": [],
+    "explicitAssignments": 9,
+    "runReports": false
+  },
+  "incidents": [
+    {
+      "type": "selector",
+      "detail": "La celda y la casilla de comparación comparten data-key; se precisó data-id=celda. La lectura ya obtenida se conservó sin repetir el guardado."
+    },
+    {
+      "type": "selector",
+      "detail": "Dos nodos anidados con role=alertdialog; se identificó la sección y el único botón Aceptar. Se continuó el diálogo ya abierto."
+    }
+  ],
+  "limits": {
+    "productModified": false,
+    "newDeployments": 0,
+    "newJestExecutions": 0,
+    "newApexTests": 0,
+    "newApexTraces": 0,
+    "otherBlocksExecuted": false,
+    "keyboardAudit": false,
+    "wholeNetworkFailure": false,
+    "phase4Closed": false,
+    "v1Closed": false
+  },
+  "pendingCriteria": [
+    "AC-07",
+    "AC-23",
+    "AC-24"
+  ],
+  "review": {
+    "base": "81e91ce43674a947cef25ec72753ca22bc394497",
+    "trackedFiles": 125,
+    "reviewedFiles": 127,
+    "changedFiles": [
+      "AGENTS.md",
+      "README.md",
+      "docs/ACEPTACION.md",
+      "docs/ARQUITECTURA.md",
+      "docs/BLOQUE-AC22.md",
+      "docs/ENSAYOS-PENDIENTES.md",
+      "docs/ENVIRONMENT.md",
+      "docs/PROJECT_BRIEF.md",
+      "docs/STATUS.md",
+      "docs/AC-22.md",
+      "docs/evidencias/AC-22.json"
+    ],
+    "editorialFindings": [],
+    "encodingFindings": [],
+    "brokenLinks": [],
+    "secretPatternFindings": [],
+    "historicalFilesIntact": 11,
+    "sourceHashesUnchanged": 11,
+    "matrixCriteria": 25,
+    "applicationChanges": 0,
+    "stagedChanges": false
+  }
+}

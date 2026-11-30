@@ -163,3 +163,7 @@ La clase requiere P07_Consultar y acceso de plataforma a Apex. with sharing, com
 El cliente distingue filtros pendientes y consultados. Cambiar un filtro invalida la petición previa y retira sus resultados; un fallo no mantiene datos anteriores como si pertenecieran al filtro nuevo. Las respuestas fuera de orden se ignoran. La consulta no crea semanas vacías ni incluye líneas eliminadas; conserva el histórico inactivo. No altera el contrato de lectura o guardado de la cuadrícula existente.
 
 Los límites no capturables de plataforma pueden abortar la llamada: el cliente debe mostrar un error sin resultados previos. No se promete instantánea global ante cambios concurrentes del catálogo; detalle y totales siempre derivan de las mismas líneas recuperadas.
+
+## Evidencia integrada de resultado desconocido
+
+AC-22 se demostró el 30/11/2026 sin modificar el protocolo: un guardado real confirmado, lectura independiente mientras su respuesta seguía retenida, pérdida de esa entrega, borrador e incertidumbre conservados y adopción reconciliada sin segunda escritura. La simulación previa de Jest se conserva como evidencia de otro nivel. [AC-22.md](AC-22.md) documenta el recorrido y sus límites; no acredita todavía creación o lectura concurrentes.

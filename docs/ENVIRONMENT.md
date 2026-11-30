@@ -123,3 +123,9 @@ El ajuste enableAdminLoginAsAnyUser se activó temporalmente y se restauró a fa
 El 30/11/2026 se contrastaron de nuevo organización y cuenta técnica, API 65.0 y bundle instalado. Se validó y desplegó exclusivamente p07InformeDedicacion con NoTestRun; cinco archivos recuperados iguales tras normalizar finales de línea. Las dos suites Jest pertinentes pasaron 35/35; sin Apex nuevo ni sesiones funcionales. Login As=false, RunReports=false, nueve asignaciones y entorno conservados.
 
 Lectura actual de capacidad: Salesforce 4/4 usadas y Platform 3/6; A, B y coordinación activos, con licencia Platform y sin rol; cero roles con prefijo P07_. No se modifican herramientas, usuarios o autenticación. Esta capacidad no autoriza ni garantiza los accesos necesarios para los ensayos futuros. Véanse [REVISION-F4C-01.md](REVISION-F4C-01.md) y [necesidades agrupadas](ENSAYOS-PENDIENTES.md#necesidades-de-acceso-y-autorizaciones-futuras-agrupadas).
+
+## Resultado de AC-22
+
+El 30/11/2026 se verificaron destino compartido, API 65.0 y cuenta técnica; once fuentes del servicio, defensas y cuadrícula recuperadas sin diferencias. La interceptación real de lectura y la pérdida de una respuesta de guardado tras confirmación funcionaron sobre dos pestañas de A. Sin nuevas dependencias, credenciales, permisos o herramientas globales.
+
+Login As se habilitó exclusivamente durante este bloque y terminó en false, con SecuritySettings original y sesión técnica verificada. Interceptores retirados y sesión A cerrada. Se conservan cuatro cabeceras, cinco líneas activas y tres eliminadas, tres proyectos y nueve asignaciones; RunReports=false. [AC-22.md](AC-22.md) identifica los dos registros nuevos y la conservación de P06. La excepción temporal está cerrada.
