@@ -129,3 +129,9 @@ Lectura actual de capacidad: Salesforce 4/4 usadas y Platform 3/6; A, B y coordi
 El 30/11/2026 se verificaron destino compartido, API 65.0 y cuenta técnica; once fuentes del servicio, defensas y cuadrícula recuperadas sin diferencias. La interceptación real de lectura y la pérdida de una respuesta de guardado tras confirmación funcionaron sobre dos pestañas de A. Sin nuevas dependencias, credenciales, permisos o herramientas globales.
 
 Login As se habilitó exclusivamente durante este bloque y terminó en false, con SecuritySettings original y sesión técnica verificada. Interceptores retirados y sesión A cerrada. Se conservan cuatro cabeceras, cinco líneas activas y tres eliminadas, tres proyectos y nueve asignaciones; RunReports=false. [AC-22.md](AC-22.md) identifica los dos registros nuevos y la conservación de P06. La excepción temporal está cerrada.
+
+## Intento AC-07
+
+El 30/11/2026 se contrastaron organización/cuenta técnica, API 65.0 y once archivos instalados sobre 3c96fc2f49538b2ece5e94f570df9499988e79cc. Dos pestañas de A enviaron una acción cada una; la segunda consulta encontró la cabecera. AC-07 inconcluso, sin cambios de producto o herramientas. StartTime solo aportó segundos y los contadores relativos de los logs tienen orígenes independientes: no se acreditó solapamiento con margen superior a la incertidumbre.
+
+TraceFlag USER_DEBUG de A y DebugLevel propios retirados; traza y nivel anteriores conservados. Login As=false, SecuritySettings original, sesión técnica recuperada y auxiliares retirados. Nueve asignaciones, RunReports=false, grupos, roles y P06 sin diferencias. Estado P07: tres proyectos, cinco cabeceras, seis líneas activas y tres eliminadas; se conservan los dos registros nuevos del ensayo. Véase [AC-07.md](AC-07.md). La excepción temporal está cerrada.

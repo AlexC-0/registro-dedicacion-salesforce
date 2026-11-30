@@ -1,6 +1,6 @@
 # Ensayos pendientes de aceptación
 
-Preparación del 30/11/2026 sobre c454daa9418f69e4e46b47546ea9d98a4ea43709 y la corrección F4C-01. **Procedimiento B ejecutado posteriormente y AC-22 demostrado:** [resultado](AC-22.md) y [evidencia](evidencias/AC-22.json). Los procedimientos A, C y D siguen sin ejecutar. La autorización temporal de B está cerrada; sus pasos se conservan como preparación histórica, sin habilitar una repetición. No autorizan por sí mismos datos nuevos, accesos temporales, trazas ni cambios de roles. La [matriz vigente](ACEPTACION.md) identifica los tres resultados todavía sin demostración real; no se añade una batería de funcionalidades.
+Preparación del 30/11/2026 sobre c454daa9418f69e4e46b47546ea9d98a4ea43709 y la corrección F4C-01. **Procedimiento B ejecutado posteriormente y AC-22 demostrado:** [resultado](AC-22.md) y [evidencia](evidencias/AC-22.json). El procedimiento A tiene un intento real inconcluso, con acceso y trazas restaurados: [AC-07](AC-07.md). C y D siguen sin ejecutar. La autorización temporal de B está cerrada; sus pasos se conservan como preparación histórica, sin habilitar una repetición. No autorizan por sí mismos datos nuevos, accesos temporales, trazas ni cambios de roles. La [matriz vigente](ACEPTACION.md) identifica los tres resultados todavía sin demostración real; no se añade una batería de funcionalidades.
 
 ## Mecanismos revisados y precondiciones comunes
 
@@ -8,7 +8,7 @@ P07_DedicacionService.leerSemana y guardarSemana son llamadas imperativas existe
 
 En el cliente, guardar captura fallos de transporte y pasa a recuperación desconocida conservando borrador. consultarActual lee y compara; aceptarActual requiere confirmación y adopta sin guardar. No se cambiará este código para instrumentar los ensayos. Los métodos públicos existentes se invocarán desde Lightning con la identidad ordinaria, nunca mediante runAs administrativo presentado como sesión real.
 
-Antes de cada bloque: verificar raíz/rama/diff, fuentes instaladas, organización y cuenta técnica contra el registro privado; destino explícito p06-renovaciones-dev, API 65.0. Inventariar P07 con papelera, revisiones y SystemModstamp; inventario de conservación P06, permisos, pertenencias, roles, SecuritySettings y sesiones. Separar baseline histórico de registros nuevos identificados por sus IDs. El baseline posterior a AC-22 contiene cuatro cabeceras, cinco líneas activas y tres eliminadas. Conservar tanto las tres cabeceras y cuatro líneas activas anteriores como SEM-000003/DED-000007 del 09/11; no alterar ninguna para preparar otros casos.
+Antes de cada bloque: verificar raíz/rama/diff, fuentes instaladas, organización y cuenta técnica contra el registro privado; destino explícito p06-renovaciones-dev, API 65.0. Inventariar P07 con papelera, revisiones y SystemModstamp; inventario de conservación P06, permisos, pertenencias, roles, SecuritySettings y sesiones. Separar baseline histórico de registros nuevos identificados por sus IDs. El baseline posterior a AC-22 contenía cuatro cabeceras, cinco líneas activas y tres eliminadas. Tras el intento AC-07 son cinco cabeceras, seis líneas activas y tres eliminadas; conservar también SEM-000004/DED-000008 del 02/11, revisión 1 y 30 minutos. Conservar tanto las tres cabeceras y cuatro líneas activas anteriores como SEM-000003/DED-000007 del 09/11; no alterar ninguna para preparar otros casos.
 
 La lectura técnica del 30/11 confirma tres identidades P07 activas, sin rol, con Salesforce Platform; licencias Salesforce 4/4 y Platform 3/6. No existen roles con prefijo P07_. Es una observación fechada, no una reserva de capacidad. A está en P07_MiembrosAmbito; B está fuera de ese grupo y del receptor P07_CoordinacionAmbito; ambos acceden al catálogo por P07_Participantes. Coordinación mantiene su función actual.
 
@@ -38,6 +38,8 @@ Exigir intersección estricta de los intervalos, mayor que la incertidumbre de r
 Referencia del formato: [Debug Logs, Apex Developer Guide](https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/salesforce_apex_developer_guide.pdf). La obtención de logs y la precisión de sus marcas deben verificarse en la ejecución; hoy solo se ha revisado el mecanismo.
 
 ## A. AC-07 — Creación concurrente de una semana
+
+Intento del 30/11/2026 inconcluso: una consulta inicial encontró cabecera y no se obtuvo un anclaje temporal común con precisión suficiente. La [evidencia](AC-07.md) conserva el resultado y la restauración. Antes de una nueva ejecución debe resolverse la observabilidad; no reutilizar el 02/11 ni reactivar la excepción cerrada por continuidad. El procedimiento siguiente conserva sus criterios de éxito.
 
 1. Con acceso autorizado a A y trazas acotadas, reservar un lunes nuevo S. Leerlo desde ambas páginas: revisión "0", inexistente. Conservar solicitudes y respuestas sanitizadas.
 2. Preparar página 1 con 0,25 h en proyecto activo P1 el lunes S y página 2 con 0,50 h en proyecto activo P2 el mismo día. P1 y P2 deben ser distintos y accesibles para evitar que el mismo bloqueo de proyecto serialice innecesariamente el caso; si falta un segundo proyecto, parar, no crear catálogo por iniciativa propia.

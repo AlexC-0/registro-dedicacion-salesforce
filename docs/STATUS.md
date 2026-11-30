@@ -1,6 +1,14 @@
 # Estado del proyecto
 
-## Estado vigente — AC-22 demostrado
+## Estado vigente — AC-07 inconcluso
+
+El 30/11/2026, sobre 3c96fc2f49538b2ece5e94f570df9499988e79cc, se ejecutó un intento con dos pestañas reales de A para el 02/11: un guardado por pestaña, 15 y 30 minutos en proyectos distintos. La pestaña 2 confirmó revisión "1" y 30 minutos; la pestaña 1 encontró una cabecera, recibió REVISION_DESACTUALIZADA y conservó texto/borrador sin reenvío. No se acreditan las dos consultas vacías ni el solapamiento requerido. Parada tras un intento por falta de evidencia temporal fiable; sin defecto observado de producto.
+
+Se conservan SEM-000004 y DED-000008: cinco cabeceras, seis líneas activas, tres eliminadas y tres proyectos. Histórico P07, incluidas las semanas del 09, 16 y 23/11, y P06 sin diferencias. Nueve asignaciones y RunReports=false conservados. Interceptores retirados, sesión delegada cerrada, Login As=false, SecuritySettings original y sesión técnica verificada. Traza y nivel propios retirados; diagnóstico anterior intacto. La excepción temporal queda cerrada y no habilita una repetición.
+
+Once fuentes instaladas coincidentes; sin cambios de producto, despliegues ni nuevas pruebas Jest/Apex. AC-22 sigue demostrado; AC-07, AC-23 y la parte jerárquica de AC-24 siguen abiertos, al igual que fase 4 y V1. Véanse [AC-07.md](AC-07.md), [evidencia](evidencias/AC-07.json) y [matriz](ACEPTACION.md).
+
+## Antecedente — AC-22 demostrado
 
 El 30/11/2026, sobre 81e91ce43674a947cef25ec72753ca22bc394497, se ejecutó un único guardado como A para la semana del 09/11: 0,25 h, revisión "1", 15 minutos. Una lectura independiente confirmó la persistencia mientras la respuesta estaba retenida. Tras impedir su entrega, la interfaz conservó texto/borrador, mostró incertidumbre y bloqueó Guardar. Comparación 0/15/15 y adopción con confirmación, sin segundo guardado.
 
