@@ -1,14 +1,20 @@
-# Entrega V1 para revisión
+# Entrega y cierre V1
 
 ## Estado y contenido
 
-Entrega revisable del 30/11/2026 sobre ebe9a62d8342f797fd249fb22dff5777632f2a05. **Aceptación abierta: AC-07 y AC-23 siguen sin demostración concurrente. Fase 4 no está completada y V1 no está cerrada.** Los demás criterios conservan el nivel y los límites indicados en la [matriz de 25 criterios](ACEPTACION.md); AC-24 incorpora ahora evidencia real de superior jerárquico. [Evidencia conjunta](evidencias/VALIDACION-FINAL.json).
+**V1 aceptada y cerrada como proyecto de demostración con excepciones documentadas de validación en AC-07 y AC-23. Las evidencias existentes se conservan y ambos escenarios siguen pendientes de demostración concurrente. No se declara aptitud productiva.**
+
+Decisión del 30/11/2026 sobre la referencia revisada **4ce2c9e87fe85c6bdb49d1306a9879b82c9422af**. Esta referencia identifica la entrega técnica revisada, no el posterior commit documental de cierre. Las dos excepciones dejan de bloquear la aceptación de V1; no son pruebas superadas, funcionalidades eliminadas ni garantías verificadas. El cierre de versión no completa los ensayos pendientes de fase 4. Los demás criterios mantienen sus evidencias y límites en la [matriz de 25 criterios](ACEPTACION.md).
+
+Este cierre es exclusivamente documental: sin conexión a Salesforce, nuevos ensayos, despliegues ni modificaciones de producto. Los resultados de la validación previa se conservan a continuación y en el [JSON histórico](evidencias/VALIDACION-FINAL.json), cuyo estado de aceptación abierta corresponde a aquel corte.
 
 La aplicación instalada incluye modelo privado, minutos enteros, cuadrícula semanal con borrador, guardado transaccional, revisión optimista, defensas de identidad/unicidad y consulta operativa por ámbito. La consulta propia sustituye la habilitación del informe estándar, que permanece instalado sin asignaciones de ejecución y con RunReports=false.
 
-La preparación de la entrega incluye instrucciones actuales de [instalación](INSTALACION.md), este recorrido de demostración, evidencia enlazada y material técnico para presentar el proyecto. No equivale a aceptación final ni a una instalación productiva.
+La entrega incluye instrucciones de [instalación](INSTALACION.md), guion de demostración, evidencia enlazada y material técnico para presentar la versión terminada dentro del alcance aceptado. La instalación limpia no se ha ejecutado y la aceptación no equivale a habilitación productiva.
 
-## Validación ejecutada en esta entrega
+## Antecedente: validación ejecutada antes del cierre
+
+La validación siguiente se realizó el 30/11/2026 sobre ebe9a62d8342f797fd249fb22dff5777632f2a05 y quedó documentada en la referencia revisada para la aceptación. Los apartados hasta Conservación y restauración describen esas operaciones anteriores; no se repitieron durante el cierre documental.
 
 Se verificaron carpeta, main, remoto, árbol limpio y referencia. Organización y cuenta técnica se contrastaron con el registro privado: Developer Edition compartida con P06, destino explícito p06-renovaciones-dev, API 65.0.
 
@@ -64,20 +70,35 @@ P06 conserva 432 registros y cuatro comparticiones manuales, sus permisos y conf
 
 Login As=false, SecuritySettings original, sesión técnica recuperada y verificada. Traza y nivel propios retirados, diagnóstico anterior conservado. Interceptores, observadores y pestaña auxiliar retirados; sesiones delegadas cerradas. Las excepciones temporales de este bloque están cerradas. Capacidad final: Salesforce 4/4 utilizadas y Platform 3/6; no se crearon identidades o licencias.
 
+## Continuidad futura
+
+Se mantiene prevista una evolución posterior de V1, sin fecha ni autorización para iniciarla. Los límites aceptados no constituyen tareas automáticas ni reactivan accesos o excepciones temporales.
+
+La prioridad inicial será encontrar y ejecutar un método válido de comprobación concurrente para AC-07 y AC-23. Antes de nuevos ensayos, contrastar el método con las limitaciones ya identificadas, conservar el historial de intentos y corregir defectos únicamente si aparecen, verificando las correcciones. Cada limitación se retirará solo cuando exista evidencia suficiente del resultado exigido; el cierre documental no proporciona esa evidencia.
+
+Punto de partida para el futuro alcance:
+
+- [Procedimientos A y C y sus precondiciones](ENSAYOS-PENDIENTES.md): AC-07 conserva un intento consumido de tres, con máximo dos restantes del límite anterior; AC-23, cero de tres. Estos contadores no autorizan nuevas ejecuciones.
+- [Primer intento AC-07](AC-07.md), [diagnóstico acotado](AC-07-DIAGNOSTICO.md) y [evidencia de diagnóstico](evidencias/AC-07-DIAGNOSTICO.json): resultados, correlación y límites del anclaje temporal.
+- [Comprobación posterior del observador](#puerta-de-concurrencia-y-bloqueos-restantes) y [evidencia final](evidencias/VALIDACION-FINAL.json): el par de lecturas ya se ejecutó sin conseguir prueba temporal suficiente. No volver a tratar esa propuesta como pendiente de su primera ejecución ni repetir diagnósticos equivalentes sin un método nuevo justificado.
+- [Matriz vigente](ACEPTACION.md), [inventario y restauración](#conservación-y-restauración) y [entorno](ENVIRONMENT.md): conservar datos, revisiones, papelera, permisos y evidencias anteriores.
+
+Las ampliaciones posteriores quedan pendientes de definición de necesidades y alcance. No se incorporan ahora funcionalidades, tecnologías ni compromisos adicionales.
+
 ## Demostración breve
 
-Duración orientativa: 8–10 minutos. Requiere sesiones legítimas de miembro y coordinación; una sesión técnica no sustituye sus permisos. Las evidencias de los pasos 3–5 ya existen y pueden presentarse sin repetir ensayos ni alterar el histórico.
+Guion de presentación de V1 terminada como demostración con dos excepciones de validación. Su conservación no autoriza ejecutar una nueva sesión o ensayo. Duración orientativa: 8–10 minutos. Una futura ejecución requiere un alcance autorizado y sesiones legítimas de miembro y coordinación; una sesión técnica no sustituye sus permisos. Las evidencias de los pasos 3–5 ya existen y pueden presentarse sin repetir ensayos ni alterar el histórico.
 
 1. **Registro semanal y borrador.** Mostrar Mi dedicación, seleccionar semana, incorporar un proyecto activo e introducir 0,25 h. Explicar texto de edición, pendiente, total provisional y conversión a 15 minutos. En el entorno conservado, usar una edición sin guardar y descartarla explícitamente. Para demostrar un guardado nuevo, reservar antes otra semana con datos ficticios autorizados; no reutilizar como fixture el histórico protegido.
 2. **Consulta.** Mostrar el 23/11: A y coordinación dentro del ámbito, tres líneas y 105 minutos; B, una línea propia y 60. Señalar los 45 minutos históricos de proyecto inactivo y la ausencia de edición en consulta. Evidencia: [fase 4C](FASE-4C.md); el control de B se repitió en AC-24.
 3. **Permisos.** Contrastar cabecera/detalle propios y ajenos. Mostrar los resultados de AC-24 de esta entrega: ser superior no concede lectura de la semana de A. No volver a activar roles para una presentación ordinaria.
 4. **Conflicto de revisión.** Recorrer la [evidencia AC-07](AC-07.md): una pantalla antigua conserva 0,25 h y requiere revisar el estado actual, sin sobrescribir el guardado confirmado. No presentarlo como carrera de creación demostrada. Explicar selección explícita de cambios que se desea conservar antes de otro guardado.
 5. **Respuesta perdida.** Presentar [AC-22](AC-22.md): un único guardado confirmado, lectura independiente antes de impedir la respuesta, borrador conservado, comparación 0/15/15 y adopción sin repetir la escritura. Es un ensayo real anterior; no simular una desconexión en vivo ni prometer persistencia del borrador al cerrar el navegador.
-6. **Límites.** Terminar mostrando AC-07/23 pendientes y la distinción entre pruebas aisladas, sesiones funcionales, configuración y evidencia concurrente. El guion no afirma que esos pendientes estén resueltos.
+6. **Límites.** Mostrar AC-07/23 pendientes de demostración concurrente y aceptados como excepciones del cierre. Distinguir pruebas aisladas, sesiones funcionales, configuración y evidencia concurrente. El guion no afirma que esos pendientes estén resueltos.
 
 ## Descripción para portfolio
 
-Aplicación Salesforce de demostración para registrar dedicación semanal por proyecto y consultar resultados por ámbito. Combina dos componentes Lightning Web Components, servicios Apex, modelo privado con detalle dependiente y permisos específicos. El guardado valida horas en cuartos, persiste minutos enteros, protege identidad y revisión y conserva el borrador ante errores. Incluye consulta operativa, pruebas automatizadas y evidencias funcionales de aislamiento y recuperación tras pérdida de respuesta. Aceptación abierta por dos ensayos de concurrencia sin demostrar; sin uso productivo ni datos reales.
+Aplicación Salesforce de demostración para registrar dedicación semanal por proyecto y consultar resultados por ámbito. Combina dos componentes Lightning Web Components, servicios Apex, modelo privado con detalle dependiente y permisos específicos. El guardado valida horas en cuartos, persiste minutos enteros, protege identidad y revisión y conserva el borrador ante errores. Incluye consulta operativa, pruebas automatizadas y evidencias funcionales de aislamiento y recuperación tras pérdida de respuesta. V1 terminada y aceptada como demostración con dos excepciones de validación: creación simultánea de una semana (AC-07) y lectura durante un guardado concurrente (AC-23) todavía sin demostración concluyente. Sin uso productivo ni datos reales; no se declara validación concurrente completa ni aptitud productiva.
 
 ## Puntos técnicos para entrevista
 
@@ -88,7 +109,9 @@ Aplicación Salesforce de demostración para registrar dedicación semanal por p
 - **Consulta y permisos:** servicio de solo lectura por ámbito, máximo 1.000 líneas con error explícito al superar el límite. RunReports se retiró por acceso adicional a informes públicos; la consulta propia resuelve ese alcance sin modificar carpetas ajenas.
 - **Evidencia:** diferenciar Jest, Apex aislado, compilación/despliegue, sesiones y concurrencia real. Señalar límites de accesibilidad completa, instalación limpia, rendimiento y los dos criterios abiertos; no afirmar cobertura productiva o escalabilidad medida.
 
-## Decisión de entrega
+## Antecedente: propuesta de entrega anterior
+
+El estado de esta propuesta precede a la decisión aprobada en Estado y contenido. Se conserva como antecedente de la revisión técnica:
 
 El trabajo viable de este bloque está ejecutado y la documentación está preparada para revisión. La validación técnica de fase 4 y la aceptación V1 siguen abiertas exclusivamente por la evidencia concurrente comprometida en AC-07/23, además de los límites de cobertura ya declarados que no son criterios nuevos. No se crean publicaciones, etiquetas ni releases. Una revisión final puede evaluar esta entrega, pero no convertir los dos criterios pendientes en aprobados sin evidencia o una decisión de alcance expresa y separada.
 

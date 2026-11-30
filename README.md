@@ -4,9 +4,9 @@ Aplicación de demostración para registrar dedicación propia por proyecto y d�
 
 ## Estado
 
-Entrega preparada para revisión, con **aceptación abierta**. Modelo, guardado, cuadrícula y consulta están instalados. AC-22 demuestra recuperación tras pérdida de respuesta y AC-24 demuestra aislamiento de un superior jerárquico fuera del ámbito. AC-07 sigue inconcluso y AC-23 bloqueado por falta de evidencia temporal suficiente; fase 4 y V1 no están cerradas.
+**V1 aceptada y cerrada como proyecto de demostración, con excepciones de validación en AC-07 y AC-23.** Modelo, guardado, cuadrícula y consulta están instalados. AC-22 demuestra recuperación tras pérdida de respuesta y AC-24 demuestra aislamiento de un superior jerárquico fuera del ámbito. AC-07 sigue inconcluso y AC-23 sin ensayo concurrente por falta de evidencia temporal suficiente; la aceptación no convierte esas limitaciones en pruebas superadas ni acredita aptitud productiva.
 
-La validación final conservó datos, permisos y P06; roles, trazas y Login As restaurados. Sin cambios de producto ni guardados nuevos. Véanse la [entrega y demostración](docs/ENTREGA-V1.md), la [matriz de 25 criterios](docs/ACEPTACION.md), el [estado](docs/STATUS.md) y la [evidencia final](docs/evidencias/VALIDACION-FINAL.json).
+La validación previa conservó datos, permisos y P06; roles, trazas y Login As restaurados. El cierre es documental. La [continuidad futura](docs/ENTREGA-V1.md#continuidad-futura) queda prevista sin fecha ni autorización de inicio. Véanse la [entrega y demostración](docs/ENTREGA-V1.md), la [matriz de 25 criterios](docs/ACEPTACION.md), el [estado](docs/STATUS.md) y la [evidencia final](docs/evidencias/VALIDACION-FINAL.json).
 
 ## Alcance V1
 
@@ -46,9 +46,10 @@ El borrador no es persistente al cerrar el navegador. No se admite dedicación f
 | `docs/MODELO_DATOS.md` | Modelo exacto y separación de restricciones declarativas y de servidor |
 | `docs/ARQUITECTURA.md` | Guardado, concurrencia y decisiones de implementación |
 | `docs/ACCESO.md` | Matriz de acceso e identidades de prueba |
-| `docs/ACEPTACION.md` | Criterios y evidencia pendiente |
+| `docs/ACEPTACION.md` | Criterios, evidencias y excepciones aceptadas |
 | `docs/ENVIRONMENT.md` | Herramientas y destino compartido verificado |
-| `docs/STATUS.md` | Estado y siguientes entregas |
+| `docs/STATUS.md` | Estado vigente y antecedentes |
+| `docs/ENTREGA-V1.md` | Aceptación, demostración, material de presentación y continuidad |
 | `docs/INSTALACION.md` | Destino, validación remota, instalación y jerarquía |
 
 ## Preparación

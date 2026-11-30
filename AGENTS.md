@@ -1,6 +1,14 @@
 # P07 — Registro semanal de dedicación
 
-## Estado vigente — entrega revisable con aceptación abierta
+## Estado vigente — V1 cerrada con excepciones de validación
+
+Aceptación del 30/11/2026 sobre la referencia revisada 4ce2c9e87fe85c6bdb49d1306a9879b82c9422af como proyecto de demostración. AC-07 y AC-23 conservan su evidencia concurrente pendiente, aceptada como excepción para este cierre; no se consideran superados ni se declara aptitud productiva. Decisión y continuidad en [ENTREGA-V1.md](docs/ENTREGA-V1.md), resultados técnicos en [ACEPTACION.md](docs/ACEPTACION.md).
+
+El alcance vigente es exclusivamente documental. No acceder a Salesforce, ejecutar suites o demostraciones, desplegar ni modificar código, metadatos, datos, permisos o configuración. No ejecutar staging, commits, push, etiquetas, releases ni operaciones equivalentes. Las autorizaciones de fases anteriores son antecedentes cerrados; no habilitan nuevas actuaciones. La evolución requiere un nuevo alcance explícito.
+
+Se conservan datos, papelera, revisiones y evidencias históricas, incluido VALIDACION-FINAL.json con el estado de aceptación anterior. El último inventario y la restauración constan en el antecedente siguiente; no se han vuelto a comprobar remotamente para este cierre. Prevalece este estado sobre las indicaciones históricas de aceptación abierta.
+
+## Antecedente — validación final y entrega revisable
 
 El 30/11/2026, sobre ebe9a62d8342f797fd249fb22dff5777632f2a05, se completó AC-24 con B como superior temporal de A: cabecera y detalle de A denegados por URL, controles propios de B visibles y consulta de 60 minutos; A conservó acceso. UserRecordAccess y comparticiones concordantes. Los roles originales están restaurados y los dos roles temporales retirados.
 
@@ -48,25 +56,25 @@ Login As está restaurado a false, SecuritySettings coincide con el estado previ
 
 Proyecto independiente de demostración con datos ficticios. Consultar README.md, docs/PROJECT_BRIEF.md, docs/STATUS.md y docs/ENVIRONMENT.md antes de trabajar; consultar docs/MODELO_DATOS.md y docs/ACCESO.md antes de modificar modelo o permisos.
 
-Conservar cambios existentes y comprobar raíz, rama, remotos y estado Git antes de editar. No utilizar repositorios, datos ni configuraciones de otros proyectos como material de implementación. El destino de fase 3B es la Developer Edition compartida con P06, alias p06-renovaciones-dev. Se autoriza habilitar tres identidades ficticias P07 de privilegios mínimos, sus permisos y grupos, página y catálogo propios y recorridos funcionales. Conservar el contrato y corregir solo defectos acreditados; no reinstalar fases anteriores. Conservar los componentes, registros, permisos y asignaciones de P06.
+Conservar cambios existentes y comprobar raíz, rama, remotos y estado Git antes de editar. No utilizar repositorios, datos ni configuraciones de otros proyectos como material de implementación. Como antecedente, la fase 3B utilizó la Developer Edition compartida con P06, alias p06-renovaciones-dev, y habilitó tres identidades ficticias P07, permisos, grupos, página, catálogo y recorridos funcionales. Esa autorización está cerrada. Conservar el contrato, los componentes, registros, permisos y asignaciones existentes; no reinstalar fases anteriores.
 
 ## Antecedente: estado de fase 1B
 
 Instalación técnica completada en el destino compartido: esquema contrastado, jerarquía de proyecto y semana desactivada y verificada, grupos vacíos, permisos sin asignar y cero registros P07. Conservar los resultados y errores de docs/evidencias/FASE-1B.json. Los criterios funcionales, el servicio Apex y la cuadrícula LWC siguen pendientes; no repetir la instalación ni iniciar nuevas fases por inercia.
 
-## Resultado y alcance de fase 2A
+## Antecedente: resultado y alcance de fase 2A
 
 Implementar lectura y guardado propios con autorización, claves canónicas, revisión, bloqueo y rollback. Proteger DML directo y operaciones alternativas mediante controles de dominio. Validar y desplegar un manifiesto P07 acotado con pruebas Apex SeeAllData=false y destino explícito. No ejecutar la batería P06 ni crear usuarios o datos funcionales persistentes. Mantener pendientes interfaz LWC, informe, sesiones ordinarias y concurrencia real no demostrada.
 
 Fase 2A completada: validación 0Afg700000L9ei5CAB y despliegue 0Afg700000L9H7ECAV satisfactorios; 18 pruebas aisladas, servicio 276/282 líneas y triggers 100 %. Doce archivos recuperados y contrastados. Conservar los errores previos y la evidencia de docs/evidencias/FASE-2A.json. Grupos vacíos, cuatro permisos sin asignar y cero registros P07; P06 sin diferencias en el inventario acotado. No iniciar LWC, sesiones ordinarias o nuevos ensayos por inercia.
 
-## Resultado y alcance de fase 3A
+## Antecedente: resultado y alcance de fase 3A
 
 Implementar el cliente sobre las llamadas imperativas existentes. Conservar revisión como texto, guardado único, borrador ante errores y decisiones explícitas ante conflictos o incertidumbre. Verificar respuestas fuera de orden y límites del conjunto. No crear datos o identidades funcionales persistentes, asignar permisos, activar páginas globales ni ejecutar pruebas P06. Documentar por separado mocks, validación remota y límites de demostración real.
 
 Fase 3A completada: p07DedicacionSemanal, 48 pruebas Jest, validación 0Afg700000L9eF4CAJ y despliegue 0Afg700000L94MtCAJ satisfactorios con 18 pruebas Apex P07. Cinco archivos recuperados y contrastados. Conservar la versión previa, corrección y evidencias de docs/evidencias/FASE-3A.json. Sin datos persistentes, asignaciones ni páginas activadas; P06 conservado en el inventario acotado. Sesiones funcionales, informe y concurrencia real requieren la siguiente fase autorizada.
 
-## Alcance de fase 3B
+## Antecedente: alcance de fase 3B
 
 Miembro A dentro del ámbito, miembro B fuera y coordinación con lectura de A. Utilizar licencias disponibles y perfil propio si resulta necesario; no modificar perfiles compartidos ni políticas globales. No enviar correos, invitaciones o restablecimientos. Las dedicaciones se crean mediante el flujo autorizado, sin claves manuales. Registrar sesiones efectivas, persistencia, pantalla desactualizada, denegaciones y retirada/restauración del ámbito; distinguirlas de pruebas aisladas. Conservar todos los datos y evidencias, sin cerrar V1 ni iniciar el informe.
 
@@ -90,13 +98,13 @@ Castellano técnico, directo y neutral. Documentar comportamiento, decisiones, c
 
 Los títulos de commit propuestos siguen el formato `tipo: descripción`, sin ámbitos entre paréntesis.
 
-## Resultado de fase 3B
+## Antecedente: resultado de fase 3B
 
 Aplicación y navegación P07 habilitadas, tres identidades funcionales y catálogo ficticio conservados. Validación final 0Afg700000LAPh1CAH y despliegue 0Afg700000L9NhGCAV: 13/13 componentes, NoTestRun; Apex y LWC sin cambios. Guardado propio, revisión antigua, denegaciones y retirada/restauración del ámbito comprobados en sesiones reales. Conservar tres proyectos, tres semanas, cuatro líneas activas y tres eliminadas en papelera; detalles y límites en docs/STATUS.md y docs/evidencias/FASE-3B.json.
 
 Login As restaurado a false, sesión técnica recuperada y permisos temporales de catálogo retirados. No reactivar accesos temporales, repetir ensayos o modificar datos por inercia. P06 conserva 432 registros y cuatro comparticiones manuales en el contraste acotado. V1 abierta; accesibilidad parcial, informe y otros escenarios pendientes no constituyen una autorización automática para ejecutarlos.
 
-## Resultado vigente de fase 4
+## Antecedente: resultado de fase 4
 
 Informe instalado sobre 00d731463fca5567a4ea01cbaebb23895c1e5d11: validación 0Afg700000LHNsACAX y despliegue 0Afg700000LHgI5CAL satisfactorios, cuatro componentes. Continuación del 25/11/2026 sobre 2a647640858f80a8b3c701ecbfb37c6867def0a8.
 
@@ -110,13 +118,13 @@ P07 conserva tres proyectos, tres semanas, cuatro líneas activas y tres elimina
 
 La excepción temporal de Login As está cerrada. No reasignar RunReports, reactivar accesos temporales o alterar carpetas ajenas por continuidad. Las pruebas del informe anteriores a la retirada no representan capacidad disponible al terminar. La fase y V1 siguen abiertas: falta resolver una habilitación compatible con el aislamiento requerido. Mantener los límites de accesibilidad completa, concurrencia, resultado desconocido y jerarquía. No ejecutar staging, commits ni push. Véanse docs/STATUS.md y docs/evidencias/FASE-4.json.
 
-## Revisión vigente: actualización fallida
+## Antecedente: revisión de actualización fallida
 
 Sobre 9f259d665671814964ef9a762f4a4c83c28284e8 se corrigió la limpieza del texto en edición al aceptar descarte para actualizar o cambiar de semana. Cuatro regresiones fallidas antes; 57/57 Jest después, con cancelación y escritura decimal conservadas. Validación 0Afg700000LIvmvCAD y despliegue 0Afg700000LIQcgCAH finalizados, un bundle, NoTestRun; recuperación 09Sg700000bkRuMEAU, cinco archivos coincidentes.
 
 No hubo recorrido funcional nuevo ni reactivación de Login As. Datos, revisiones, papelera, informe sin habilitación, seis asignaciones previas y P06 conservados. Mantener fase 4 y V1 abiertas y las evidencias anteriores. Véase docs/evidencias/FASE-4-ACTUALIZACION-FALLIDA.json.
 
-## Resultado vigente de fase 4B
+## Antecedente: resultado de fase 4B
 
 Consulta P07_InformeService y p07InformeDedicacion instalada: validación 0Afg700000LJDjpCAH y despliegue 0Afg700000LJEUbCAP, 7/7 componentes y 26/26 pruebas Apex en ambos; 92/92 Jest. Recuperación 09Sg700000bktiXEAQ, trece archivos contrastados. P07_ConsultaInforme asignado a las tres identidades verificadas; seis asignaciones anteriores conservadas, RunReports=false y Login As=false.
 

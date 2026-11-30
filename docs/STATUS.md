@@ -1,6 +1,14 @@
 # Estado del proyecto
 
-## Estado vigente — entrega revisable con aceptación abierta
+## Estado vigente — V1 cerrada con excepciones de validación
+
+Aceptación del 30/11/2026 sobre la referencia revisada 4ce2c9e87fe85c6bdb49d1306a9879b82c9422af como proyecto de demostración. AC-07 y AC-23 conservan su evidencia concurrente pendiente, aceptada como excepción para este cierre; no se consideran superados ni se declara aptitud productiva. Decisión y continuidad en [ENTREGA-V1.md](ENTREGA-V1.md), resultados técnicos en [ACEPTACION.md](ACEPTACION.md).
+
+Este cierre solo modifica documentación: no aporta nuevas pruebas, conexiones a Salesforce, despliegues ni cambios de producto. La evolución queda prevista sin fecha ni autorización de inicio.
+
+Se conservan datos, papelera, revisiones y evidencias históricas, incluido VALIDACION-FINAL.json con el estado de aceptación anterior. El último inventario y la restauración constan en el antecedente siguiente; no se han vuelto a comprobar remotamente para este cierre. Prevalece este estado sobre las indicaciones históricas de aceptación abierta.
+
+## Antecedente — validación final y entrega revisable
 
 El 30/11/2026, sobre ebe9a62d8342f797fd249fb22dff5777632f2a05, se completó AC-24 con B como superior temporal de A: cabecera y detalle de A denegados por URL, controles propios de B visibles y consulta de 60 minutos; A conservó acceso. UserRecordAccess y comparticiones concordantes. Los roles originales están restaurados y los dos roles temporales retirados.
 
@@ -50,7 +58,7 @@ La excepción temporal está cerrada: Login As=false leído de nuevo, SecuritySe
 
 F4C-01: «1 líneas» con una sola línea; cantidades y aislamiento correctos. Corrección de pluralización pendiente. Fase 4 y V1 abiertas, con concurrencia, resultado desconocido, lectura concurrente, jerarquía y accesibilidad completa pendientes. Véanse [FASE-4C.md](FASE-4C.md) y [evidencia](evidencias/FASE-4C.json).
 
-## Resultado vigente de fase 4B
+## Antecedente: resultado de fase 4B
 
 Consulta operativa propia instalada sobre 14dc47a8b68a4b1d062ed11a8ac3bc13b07d4edf. Validación 0Afg700000LJDjpCAH y despliegue 0Afg700000LJEUbCAP: Succeeded, 7/7 componentes y 26/26 pruebas Apex en ambos. Jest: 92/92, cuatro suites. Recuperación 09Sg700000bktiXEAQ: trece archivos coincidentes tras normalizaciones identificadas.
 
@@ -62,7 +70,7 @@ La consulta está configurada, pero no demostrada en sesiones ordinarias nuevas.
 
 Fecha: 25/11/2026.
 
-## Diagnóstico de aislamiento del informe
+## Antecedente: diagnóstico de aislamiento del informe
 
 Revisión del 25/11/2026 sobre de9047d228eb22849577b5b8d01802a4d05a51b2, main y árbol limpio. Identidad de la Developer Edition compartida verificada; consultas remotas de lectura, sin despliegues, pruebas ni cambios de datos o permisos.
 
@@ -74,7 +82,7 @@ La documentación oficial y el acceso público demostrado anteriormente confirma
 
 Revisión editorial general sobre los 100 archivos propios versionados, incluidos instrucciones, código, metadatos y evidencias, y sobre los cambios documentales: sin atribuciones impropias detectadas. Se conservan identificadores y dependencias legítimos. No se revisó ni reescribió el historial remoto. Las 57 pruebas Jest y el despliegue anterior siguen siendo evidencia histórica, no pruebas nuevas. Fase 4 y V1 abiertas.
 
-## Corrección de estado tras actualización fallida
+## Antecedente: corrección de estado tras actualización fallida
 
 Revisión del 25/11/2026 sobre 9f259d665671814964ef9a762f4a4c83c28284e8, rama main y árbol inicialmente limpio. El destino compartido p06-renovaciones-dev, Developer Edition y API 65.0, se contrastó con el registro privado antes de operar.
 
@@ -99,7 +107,7 @@ El contraste conserva tres proyectos, tres semanas, cuatro líneas activas y tre
 
 Corrección terminada dentro de este alcance; fase 4 y V1 abiertas. La habilitación del informe y los límites anteriores siguen pendientes. [Evidencia de esta corrección](evidencias/FASE-4-ACTUALIZACION-FALLIDA.json) conserva el fallo previo, las pruebas finales y el contraste; las evidencias anteriores no se reemplazan.
 
-## Fase 4: comprobación realizada; informe sin habilitación
+## Antecedente: fase 4: comprobación realizada; informe sin habilitación
 
 Base de instalación: 00d731463fca5567a4ea01cbaebb23895c1e5d11. Continuación sobre 2a647640858f80a8b3c701ecbfb37c6867def0a8, rama main, remoto registro-dedicacion-salesforce y árbol inicialmente limpio. Se conserva jsconfig.json ya versionado. Destino contrastado: Developer Edition compartida con P06, alias p06-renovaciones-dev, API 65.0.
 
@@ -428,13 +436,13 @@ El modelo incorpora el total semanal mediante resumen de todas las líneas. Cons
 
 Los permisos no habilitan escritura ordinaria. La [solución de acceso](ACCESO.md) concreta un ámbito por propietarios y grupos, catálogo de lectura para participantes y un requisito de instalación pendiente: desactivar y verificar la jerarquía de los objetos antes de habilitar participantes. No se han asignado usuarios ni permisos.
 
-## Continuidad de la base publicada
+## Antecedente: continuidad de la base publicada
 
 Al comenzar esta fase, HEAD y la referencia local origin/main coincidían en fdd1f9e10d20b88c20598c5e367c34b1a3d72936, en rama main y con remoto del proyecto registro-dedicacion-salesforce. No se forzó ninguna referencia ni se consultó el remoto para actualizarla.
 
 Existía una modificación local en .forceignore que añadía exclusiones para jsconfig.json y .eslintrc.json. Se conservó íntegra. El estado histórico sin commits corresponde únicamente a la creación inicial de la base; no describe el punto de partida de esta fase.
 
-## Comprobaciones locales de fase 1A
+## Antecedente: comprobaciones locales de fase 1A
 
 | Comprobación | Resultado y límite |
 |---|---|
@@ -457,13 +465,13 @@ La inspección del convertidor instalado mostró que StandardWriter aplica Force
 
 Durante la preparación se corrigió también la pérdida de acentos causada por la codificación de una tubería de terminal. La revisión posterior confirma textos UTF-8 correctos; el paquete final se generó después de esa corrección.
 
-## Comprobaciones no ejecutadas en fase 1A
+## Antecedente: comprobaciones no ejecutadas en fase 1A
 
 No hubo autenticación, consulta a organizaciones, compilación de Salesforce, despliegue, carga de registros ni sesiones funcionales. No hay Apex o LWC que justifique pruebas Apex o Jest en esta entrega. No se instalaron dependencias ni se modificaron herramientas globales.
 
 La conversión comprueba ensamblado de formato y conservación de contenido; no valida restricciones de plataforma, expresiones de fórmula ni seguridad efectiva. La API, las relaciones, las fórmulas, el resumen y los permisos necesitan aceptación y pruebas en un destino P07 identificado.
 
-## Siguiente paso al terminar fase 1A
+## Antecedente: siguiente paso al terminar fase 1A
 
 Identificar el destino exclusivo P07 y preparar una fase de compilación y verificación del modelo y acceso. Antes de asignar funciones, comprobar edición, API, licencias, identidades, ajuste de jerarquía y pertenencias. No cargar dedicaciones mediante rutas provisionales que suplanten el protocolo pendiente.
 

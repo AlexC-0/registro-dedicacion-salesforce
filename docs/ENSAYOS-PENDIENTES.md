@@ -1,6 +1,8 @@
-# Ensayos pendientes de aceptación
+# Ensayos pendientes de demostración
 
-Preparación del 30/11/2026 sobre c454daa9418f69e4e46b47546ea9d98a4ea43709 y la corrección F4C-01. **Procedimiento B ejecutado posteriormente y AC-22 demostrado:** [resultado](AC-22.md) y [evidencia](evidencias/AC-22.json). El procedimiento A tiene un intento real inconcluso, con acceso y trazas restaurados: [AC-07](AC-07.md). C sigue sin ejecutar por falta de observación suficiente; D se ejecutó y quedó demostrado/restaurado en la [entrega final](ENTREGA-V1.md). La autorización temporal de B está cerrada; sus pasos se conservan como preparación histórica, sin habilitar una repetición. No autorizan por sí mismos datos nuevos, accesos temporales, trazas ni cambios de roles. La [matriz vigente](ACEPTACION.md) identifica los tres resultados todavía sin demostración real; no se añade una batería de funcionalidades.
+V1 está cerrada con las excepciones de validación AC-07 y AC-23 aceptadas. Este documento conserva procedimientos para una [continuidad futura](ENTREGA-V1.md#continuidad-futura) sin fecha ni autorización de inicio. Los ensayos pendientes no bloquean esta aceptación ni se consideran superados.
+
+Preparación del 30/11/2026 sobre c454daa9418f69e4e46b47546ea9d98a4ea43709 y la corrección F4C-01. **Procedimiento B ejecutado posteriormente y AC-22 demostrado:** [resultado](AC-22.md) y [evidencia](evidencias/AC-22.json). El procedimiento A tiene un intento real inconcluso, con acceso y trazas restaurados: [AC-07](AC-07.md). C sigue sin ejecutar por falta de observación suficiente; D se ejecutó y quedó demostrado/restaurado en la [entrega final](ENTREGA-V1.md). La autorización temporal de B está cerrada; sus pasos se conservan como preparación histórica, sin habilitar una repetición. No autorizan por sí mismos datos nuevos, accesos temporales, trazas ni cambios de roles. La [matriz vigente](ACEPTACION.md) identifica los dos resultados todavía sin demostración concurrente; no se añade una batería de funcionalidades.
 
 ## Mecanismos revisados y precondiciones comunes
 
