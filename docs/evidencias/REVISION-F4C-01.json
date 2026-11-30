@@ -1,0 +1,261 @@
+{
+  "date": "2026-11-30",
+  "base": "c454daa9418f69e4e46b47546ea9d98a4ea43709",
+  "target": {
+    "alias": "p06-renovaciones-dev",
+    "edition": "Developer Edition",
+    "api": "65.0",
+    "organizationAndTechnicalAccountVerified": true
+  },
+  "scope": [
+    "LightningComponentBundle:p07InformeDedicacion"
+  ],
+  "change": "Singular para numeroLineas=1; plural para cero y múltiples.",
+  "local": {
+    "cases": [
+      "0 líneas",
+      "1 línea",
+      "3 líneas"
+    ],
+    "existingSuites": 2,
+    "testsPassed": 35,
+    "testsTotal": 35,
+    "success": true,
+    "newTestCases": 0,
+    "newApexExecutions": 0
+  },
+  "operations": {
+    "retrieve-before": {
+      "id": "09Sg700000cYvVqEAK",
+      "status": "Succeeded",
+      "done": true,
+      "success": true
+    },
+    "validate": {
+      "id": "0Afg700000LqmdxCAB",
+      "status": "Succeeded",
+      "done": true,
+      "success": true,
+      "checkOnly": true,
+      "componentsDeployed": 1,
+      "componentsTotal": 1,
+      "componentErrors": 0,
+      "testsCompleted": 0
+    },
+    "deploy": {
+      "id": "0Afg700000LqmpFCAR",
+      "status": "Succeeded",
+      "done": true,
+      "success": true,
+      "checkOnly": false,
+      "componentsDeployed": 1,
+      "componentsTotal": 1,
+      "componentErrors": 0,
+      "testsCompleted": 0
+    },
+    "retrieve-after": {
+      "id": "09Sg700000cZVavEAG",
+      "status": "Succeeded",
+      "done": true,
+      "success": true
+    }
+  },
+  "sources": {
+    "manifest": "manifest/revision-f4c-01.xml",
+    "hashesUnchangedFromValidation": true,
+    "files": [
+      {
+        "path": "force-app/main/default/lwc/p07InformeDedicacion/modelo.js",
+        "sha256": "a11fc5b7481cd1b0f279b18f7932b7fe9b72765ab67f5960b76f6e311663dec9",
+        "retrievedEqual": true
+      },
+      {
+        "path": "force-app/main/default/lwc/p07InformeDedicacion/p07InformeDedicacion.css",
+        "sha256": "43470f7887aa16784ba7c3985a5144aadf0318e088a5c1b745096826a4378996",
+        "retrievedEqual": true
+      },
+      {
+        "path": "force-app/main/default/lwc/p07InformeDedicacion/p07InformeDedicacion.html",
+        "sha256": "17d39808e0978a701f054261ff028679fe2686d064439566bbd0a27421a7257f",
+        "retrievedEqual": true
+      },
+      {
+        "path": "force-app/main/default/lwc/p07InformeDedicacion/p07InformeDedicacion.js",
+        "sha256": "b6d054acd4a11cdf1cbade5b4f611392ed8b6146d74aa878cf66e61b5ef2683b",
+        "retrievedEqual": true
+      },
+      {
+        "path": "force-app/main/default/lwc/p07InformeDedicacion/p07InformeDedicacion.js-meta.xml",
+        "sha256": "67ae1e5563c21e8acbf6d429a193109080478adb853d337bb959079e24477469",
+        "retrievedEqual": true
+      }
+    ],
+    "normalization": "CRLF/LF y salto final; sin diferencias adicionales ni normalización semántica XML.",
+    "installedBeforeMatchesBase": true
+  },
+  "preservation": {
+    "p07": {
+      "mode": "after",
+      "identityVerified": true,
+      "counts": {
+        "ProyectoDedicacion__c": {
+          "active": 3,
+          "deleted": 0
+        },
+        "SemanaDedicacion__c": {
+          "active": 3,
+          "deleted": 0
+        },
+        "DedicacionDiaria__c": {
+          "active": 4,
+          "deleted": 3
+        }
+      },
+      "loginAs": false,
+      "explicitAssignments": 9,
+      "runReports": false,
+      "differences": []
+    },
+    "p06": {
+      "counts": {
+        "Account": 11,
+        "IncidenciaRenovacion__c": 7,
+        "EjecucionRenovacion__c": 20,
+        "ContratoComercial__c": 198,
+        "SeguimientoRenovacion__c": 196
+      },
+      "manualShares": 4,
+      "differences": []
+    },
+    "p07HashesBefore": {
+      "ProyectoDedicacion__c": "209c0e3aa76353eb34c9876b0af3b35ee2d145d275bb11e4460ceb27d980f6fb",
+      "SemanaDedicacion__c": "4472d630231f4e9e78dac31e9083df384f0f5d7f1404f174168c1f36dabb4e21",
+      "DedicacionDiaria__c": "f599691e63ae84c2dab9931f5abf425670dbfdd4c3faf55a385f2ac002f9faf6",
+      "security": "8168ffbf8b804fbd032150912f8fb78ff8fe47355b2217597190ca4da6c39cdc",
+      "report": "ff87fb4a514c69d780d26e57a5c7173c5894f6f26f96c2d824088fd9d0b38b9c",
+      "folder": "703693eb57d3cad5af53804e8c6721df3fb232d7d8f4a8fbea18ab282d41d8f9",
+      "reportPermission": "acd009e8eb9fe38b39eeeb19f83bcc66189c597b61d5b658acb240a47249a0c1",
+      "p06Report": "12ed26ce2a3248dcc6c3bd2430a4270a1453933ff6efa5d9f30fc606fa98813e",
+      "p06Folder": "3a336993f6e85197ad224a809f93433220bebad6284a4fc86f8ffc6ae348f531",
+      "assignments": "2b3a238387cfd40278f7dcc25d35d74900ae02443683fd1e0f511aa46bda2021",
+      "newAssignments": "e272e0be1ba9b91e4fbc99089abf955e3c69e95d61459042364107f552e2d5c3",
+      "groups": "34f7148457612718979c8fb1ee3231711c6545ee4f130f864faf584d624f2a36",
+      "members": "3860e19bfe933d94f1d24aede90eaa35e35cb40f9e7a45679cc9cbccdb7766f3",
+      "queryPermission": "270dee444e86f958ac42116f0826142b945e4a0e2c5f6c549e550729a3f33338",
+      "profile": "0db7837132b809aa4ac2c5ffefbc71ba2377387923fdb0f21a220711baa5b851",
+      "users": "604084bda7832ab90711d3b232eb011491d29f42f8ebcbeb7093582fa195579a"
+    },
+    "p07HashesAfter": {
+      "ProyectoDedicacion__c": "209c0e3aa76353eb34c9876b0af3b35ee2d145d275bb11e4460ceb27d980f6fb",
+      "SemanaDedicacion__c": "4472d630231f4e9e78dac31e9083df384f0f5d7f1404f174168c1f36dabb4e21",
+      "DedicacionDiaria__c": "f599691e63ae84c2dab9931f5abf425670dbfdd4c3faf55a385f2ac002f9faf6",
+      "security": "8168ffbf8b804fbd032150912f8fb78ff8fe47355b2217597190ca4da6c39cdc",
+      "report": "ff87fb4a514c69d780d26e57a5c7173c5894f6f26f96c2d824088fd9d0b38b9c",
+      "folder": "703693eb57d3cad5af53804e8c6721df3fb232d7d8f4a8fbea18ab282d41d8f9",
+      "reportPermission": "acd009e8eb9fe38b39eeeb19f83bcc66189c597b61d5b658acb240a47249a0c1",
+      "p06Report": "12ed26ce2a3248dcc6c3bd2430a4270a1453933ff6efa5d9f30fc606fa98813e",
+      "p06Folder": "3a336993f6e85197ad224a809f93433220bebad6284a4fc86f8ffc6ae348f531",
+      "assignments": "2b3a238387cfd40278f7dcc25d35d74900ae02443683fd1e0f511aa46bda2021",
+      "newAssignments": "e272e0be1ba9b91e4fbc99089abf955e3c69e95d61459042364107f552e2d5c3",
+      "groups": "34f7148457612718979c8fb1ee3231711c6545ee4f130f864faf584d624f2a36",
+      "members": "3860e19bfe933d94f1d24aede90eaa35e35cb40f9e7a45679cc9cbccdb7766f3",
+      "queryPermission": "270dee444e86f958ac42116f0826142b945e4a0e2c5f6c549e550729a3f33338",
+      "profile": "0db7837132b809aa4ac2c5ffefbc71ba2377387923fdb0f21a220711baa5b851",
+      "users": "604084bda7832ab90711d3b232eb011491d29f42f8ebcbeb7093582fa195579a"
+    },
+    "p06HashesBefore": {
+      "Account": "be5c57ce2400654a887ecca38f9803e4f027241d7aabc4619fbc857b9d5b67f6",
+      "IncidenciaRenovacion__c": "8ae6490e4844c4cc3f027f0dcf34102a77b66827b5aa0f1e03b5e17fd99d8422",
+      "EjecucionRenovacion__c": "92b7925c3f2b9711aa7c8e6905f3030ccec9680290d6ee03ed7f3da71125527f",
+      "ContratoComercial__c": "216375dd84733f08a22df913636bbe056beb2c4565a685125389d849c0f8b479",
+      "SeguimientoRenovacion__c": "22303dbb325deb1f733d82c244c51c2b6f836fef249715b4b4ad428c76222989",
+      "manualShares": "ed8123672c7fc698e1dfbcf509b562f4d50f3dbdc1d47e8802829f36a5872f65",
+      "p06Groups": "4a63a19c4b75ad50aa7bafbd53dcbf0806a788efb53f58a5ac7b0647fb247471",
+      "p06Members": "c5911b1e198fbe555c1be95117885e355cde426b84f048571786a8e10b160079",
+      "p06Assignments": "6bf7999cb95d4213e4530a0cd1987c97184ab2e6b44f216b7d2848e9f54523c4",
+      "users": "7eea75160cd5de9cd50f2d917f340a9f728bd5b573683cfcad313ed073c011ec",
+      "objectsMetadata": "d21056414a9b565703a680036f7fa17827d9b27d7e0b81a31371a651caf700e0",
+      "permissionsMetadata": "7b793f885a42d7472d0d127afa462e71f40f291f99616e7dca7029b8fc431e3b",
+      "apexInventory": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "p06HashesAfter": {
+      "Account": "be5c57ce2400654a887ecca38f9803e4f027241d7aabc4619fbc857b9d5b67f6",
+      "IncidenciaRenovacion__c": "8ae6490e4844c4cc3f027f0dcf34102a77b66827b5aa0f1e03b5e17fd99d8422",
+      "EjecucionRenovacion__c": "92b7925c3f2b9711aa7c8e6905f3030ccec9680290d6ee03ed7f3da71125527f",
+      "ContratoComercial__c": "216375dd84733f08a22df913636bbe056beb2c4565a685125389d849c0f8b479",
+      "SeguimientoRenovacion__c": "22303dbb325deb1f733d82c244c51c2b6f836fef249715b4b4ad428c76222989",
+      "manualShares": "ed8123672c7fc698e1dfbcf509b562f4d50f3dbdc1d47e8802829f36a5872f65",
+      "p06Groups": "4a63a19c4b75ad50aa7bafbd53dcbf0806a788efb53f58a5ac7b0647fb247471",
+      "p06Members": "c5911b1e198fbe555c1be95117885e355cde426b84f048571786a8e10b160079",
+      "p06Assignments": "6bf7999cb95d4213e4530a0cd1987c97184ab2e6b44f216b7d2848e9f54523c4",
+      "users": "7eea75160cd5de9cd50f2d917f340a9f728bd5b573683cfcad313ed073c011ec",
+      "objectsMetadata": "d21056414a9b565703a680036f7fa17827d9b27d7e0b81a31371a651caf700e0",
+      "permissionsMetadata": "7b793f885a42d7472d0d127afa462e71f40f291f99616e7dca7029b8fc431e3b",
+      "apexInventory": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "readiness": {
+    "identityVerified": true,
+    "licenses": [
+      {
+        "name": "Salesforce",
+        "total": 4,
+        "used": 4
+      },
+      {
+        "name": "Salesforce Platform",
+        "total": 6,
+        "used": 3
+      }
+    ],
+    "p07Users": 3,
+    "active": true,
+    "withoutRole": 3,
+    "licenseNames": [
+      "Salesforce Platform"
+    ],
+    "existingP07Roles": []
+  },
+  "limits": {
+    "newFunctionalSessions": false,
+    "pendingExperimentsExecuted": false,
+    "loginAsExceptionReopened": false,
+    "phase4Closed": false,
+    "v1Closed": false,
+    "openCriteria": [
+      "AC-07",
+      "AC-22",
+      "AC-23",
+      "AC-24"
+    ]
+  },
+  "historicalEvidencePreserved": true,
+  "review": {
+    "trackedFiles": 120,
+    "totalFiles": 125,
+    "modifiedOrNewFiles": [
+      "AGENTS.md",
+      "README.md",
+      "docs/ACEPTACION.md",
+      "docs/ARQUITECTURA.md",
+      "docs/ENVIRONMENT.md",
+      "docs/PROJECT_BRIEF.md",
+      "docs/STATUS.md",
+      "force-app/main/default/lwc/p07InformeDedicacion/__tests__/p07InformeDedicacion.test.js",
+      "force-app/main/default/lwc/p07InformeDedicacion/p07InformeDedicacion.html",
+      "force-app/main/default/lwc/p07InformeDedicacion/p07InformeDedicacion.js",
+      "docs/BLOQUE-AC22.md",
+      "docs/ENSAYOS-PENDIENTES.md",
+      "docs/REVISION-F4C-01.md",
+      "docs/evidencias/REVISION-F4C-01.json",
+      "manifest/revision-f4c-01.xml"
+    ],
+    "editorialFindings": [],
+    "brokenLocalLinks": [],
+    "encodingFindings": [],
+    "matrixCriteria": 25,
+    "historicalFilesIntact": 10,
+    "acceptedSourceHashesUnchanged": true,
+    "stagedChanges": false
+  }
+}

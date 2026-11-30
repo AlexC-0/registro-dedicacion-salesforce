@@ -4,7 +4,7 @@
 
 El modelo declarativo instalado en fase 1B se conserva. La fase 2A añade P07_DedicacionService, los triggers P07_SemanaGuard y P07_DedicacionGuard, dos permisos personalizados, dos Permission Sets sin asignaciones y P07_DedicacionServiceTest. El manifiesto [fase-2a.xml](../manifest/fase-2a.xml) contiene únicamente esos ocho miembros; no reinstala objetos, reglas, grupos ni los permisos anteriores.
 
-Fase 3A incorpora p07DedicacionSemanal, su borrador y pruebas Jest. Quedan pendientes el informe y las sesiones funcionales. No hay Flow, Batch, programación ni integraciones. La única dependencia directa nueva es de desarrollo para las pruebas locales.
+Fase 3A incorpora p07DedicacionSemanal, su borrador y pruebas Jest. La consulta propia y las sesiones funcionales se completaron posteriormente en 4B/4C; los ensayos reales todavía abiertos se detallan en [ENSAYOS-PENDIENTES.md](ENSAYOS-PENDIENTES.md). No hay Flow, Batch, programación ni integraciones. La única dependencia directa nueva es de desarrollo para las pruebas locales.
 
 ## Contrato del servicio
 

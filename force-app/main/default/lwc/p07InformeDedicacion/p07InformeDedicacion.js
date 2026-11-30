@@ -16,6 +16,7 @@ export default class P07InformeDedicacion extends LightningElement {
     get intervalo() { return this.modo === 'intervalo'; }
     get pendiente() { return !this.resultado && !this.cargando && !this.error; }
     get vacio() { return this.resultado && this.resultado.numeroLineas === 0; }
+    get etiquetaLineas() { return this.resultado?.numeroLineas === 1 ? 'línea' : 'líneas'; }
     get semanas() { return this.resultado ? this.resultado.semanas : []; }
     get hastaAplicable() { return this.intervalo ? this.hasta : this.desde; }
 

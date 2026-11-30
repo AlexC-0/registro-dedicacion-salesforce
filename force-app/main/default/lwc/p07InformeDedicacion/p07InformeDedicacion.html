@@ -21,7 +21,7 @@
                 <div data-resumen tabindex="-1" class="resumen">
                     <h2>Resultado consultado</h2>
                     <p>Desde el lunes {resultado.desde} hasta la semana del lunes {resultado.hasta}.</p>
-                    <p><strong>Total: {resultado.totalMinutos} minutos</strong> · {resultado.numeroLineas} líneas. Resultado completo.</p>
+                    <p><strong>Total: {resultado.totalMinutos} minutos</strong> · {resultado.numeroLineas} {etiquetaLineas}. Resultado completo.</p>
                 </div>
                 <template lwc:if={vacio}><p>No hay dedicaciones accesibles en las semanas consultadas.</p></template>
                 <template for:each={semanas} for:item="semana">

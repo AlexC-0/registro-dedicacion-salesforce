@@ -4,7 +4,7 @@ Aplicación de demostración para registrar dedicación propia por proyecto y d�
 
 ## Estado
 
-Fase 4C: consulta comprobada en sesiones reales de A, B y coordinación, con detalle y totales ajustados a su ámbito. Histórico, semana vacía, filtros y teclado básico verificados. Los tres informes estándar ensayados no se ejecutan con ninguna de las tres identidades. Login As=false restaurado, sesión técnica recuperada y entorno conservado. Queda una incidencia menor de pluralización y los demás criterios abiertos de V1. [FASE-4C.md](docs/FASE-4C.md) detalla resultados y límites.
+Fase 4C: consulta comprobada en sesiones reales de A, B y coordinación, con detalle y totales ajustados a su ámbito. Histórico, semana vacía, filtros y teclado básico verificados. Los tres informes estándar ensayados no se ejecutan con ninguna de las tres identidades. Login As=false restaurado, sesión técnica recuperada y entorno conservado. La incidencia de pluralización está corregida y desplegada: 35/35 Jest de la consulta y un bundle contrastado. Permanecen abiertos los cuatro ensayos reales de creación concurrente, respuesta perdida tras commit, lectura concurrente y jerarquía. Véanse la [revisión F4C-01](docs/REVISION-F4C-01.md), la [matriz vigente](docs/ACEPTACION.md) y el [primer bloque preparado](docs/BLOQUE-AC22.md). [FASE-4C.md](docs/FASE-4C.md) detalla resultados y límites.
 
 ## Alcance V1
 
@@ -27,7 +27,8 @@ No incluye nóminas, facturación, control horario con validez laboral, aprobaci
 | `manifest/fase-3b.xml` | Aplicación, página, pestañas, layouts, vistas y perfil P07 |
 | `manifest/fase-4.xml` | Informe, carpeta, permiso de ejecución y navegación |
 | `manifest/fase-4b.xml` | Consulta Apex/LWC, pruebas, permiso, página, pestaña y navegación |
-| `manifest/revision-fase-4.xml` | Corrección acotada del bundle LWC |
+| `manifest/revision-fase-4.xml` | Corrección acotada de la cuadrícula LWC |
+| `manifest/revision-f4c-01.xml` | Corrección singular/plural de la consulta LWC |
 | `package.json`, `package-lock.json`, `jest.config.js` | Dependencias locales fijadas y pruebas Jest |
 | `sfdx-project.json` | Proyecto DX; API 65.0 |
 | `docs/PROJECT_BRIEF.md` | Objetivos, reglas y límites |

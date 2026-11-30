@@ -1,6 +1,14 @@
 # P07 — Registro semanal de dedicación
 
-## Estado vigente: recorrido funcional de fase 4C
+## Estado vigente — corrección F4C-01 y aceptación
+
+El 30/11/2026, sobre c454daa9418f69e4e46b47546ea9d98a4ea43709, se corrigió únicamente la etiqueta singular/plural de p07InformeDedicacion. Comprobados 0/1/3 en casos existentes; 35/35 Jest de la consulta. Validación 0Afg700000LqmdxCAB y despliegue 0Afg700000LqmpFCAR: Succeeded, 1/1 bundle, NoTestRun. Recuperación 09Sg700000cZVavEAG: cinco archivos coincidentes, mismas huellas aceptadas.
+
+Login As=false, RunReports=false, nueve asignaciones y datos P07/P06 conservados. Sin nuevas sesiones funcionales ni pruebas Apex. La matriz AC-01 a AC-25 está consolidada: pendientes reales AC-07, AC-22, AC-23 y parte jerárquica de AC-24. Teclado básico acreditado; lector de pantalla y auditoría completa no ejecutados, sin añadir requisitos de certificación.
+
+Los procedimientos de concurrencia, respuesta perdida y jerarquía están preparados, no ejecutados. Las autorizaciones temporales anteriores permanecen cerradas. No activar accesos, roles, trazas ni crear fixtures por continuidad. Fase 4 y V1 abiertas. Véanse docs/REVISION-F4C-01.md, docs/ACEPTACION.md, docs/ENSAYOS-PENDIENTES.md y docs/BLOQUE-AC22.md.
+
+## Antecedente: recorrido funcional de fase 4C
 
 Sobre 24f84c942ee178d3aa87a8489687be157c125a0d se comprobó la consulta en sesiones reales: A y coordinación obtienen tres líneas de A y 105 minutos; B una línea propia y 60. Histórico inactivo, semana vacía, intervalo, filtros inválidos, recuperación y teclado básico a 800 × 700 comprobados. Los nueve intentos de los tres informes estándar conocidos terminan sin ejecución ni datos, con error de acceso al objeto Report.
 

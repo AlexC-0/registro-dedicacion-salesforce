@@ -19,8 +19,17 @@ test('semana inicial y petición mínima, sin consulta automática', async () =>
     consultar.mockResolvedValueOnce(bien(resultado())); await click(e);
     expect(consultar).toHaveBeenCalledWith({peticionJson: JSON.stringify({desde: DIA, hasta: DIA})});
     expect(texto(e)).toContain('105 minutos'); expect(texto(e)).toContain('Proyecto inactivo');
+    expect(q(e, '[data-resumen]').textContent).toContain('3 líneas.');
     expect(e.shadowRoot.querySelectorAll('tbody tr')).toHaveLength(3);
     expect(e.shadowRoot.activeElement).toBe(q(e, '[data-resumen]'));
+    const una = resultado();
+    una.numeroLineas = 1; una.totalMinutos = 60;
+    una.semanas[0].totalMinutos = 60; una.semanas[0].miembros[0].totalMinutos = 60;
+    una.semanas[0].miembros[0].proyectos = [una.semanas[0].miembros[0].proyectos[0]];
+    consultar.mockResolvedValueOnce(bien(una)); await click(e);
+    expect(q(e, '[data-resumen]').textContent).toContain('1 línea.');
+    expect(texto(e)).toContain('60 minutos');
+    expect(e.shadowRoot.querySelectorAll('tbody tr')).toHaveLength(1);
 });
 test('intervalo explícito y filtro editado retira detalle y totales anteriores', async () => {
     const e = await montar(); consultar.mockResolvedValueOnce(bien(resultado())); await click(e);
@@ -47,6 +56,7 @@ test('carga bloquea duplicados, mantiene filtros y permite vaciar resultados', a
     expect(q(e, '[data-filtro="desde"]').disabled).not.toBe(true); expect(texto(e)).toContain('Consultando');
     d.resolve(bien(vacio())); await flush();
     expect(texto(e)).toContain('No hay dedicaciones accesibles'); expect(texto(e)).toContain('0 minutos');
+    expect(q(e, '[data-resumen]').textContent).toContain('0 líneas.');
     expect(q(e, 'lightning-button').disabled).toBe(false);
 });
 test.each(['rechazo', 'contrato'])('fallo %s elimina resultado anterior y permite recuperar', async tipo => {

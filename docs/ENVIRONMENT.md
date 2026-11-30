@@ -117,3 +117,9 @@ Jest local: 92/92; validación y despliegue: 26/26 pruebas Apex P07 en cada oper
 El 30/11/2026 se contrastaron organización y cuenta técnica del destino compartido, API 65.0, fuentes instaladas y nueve asignaciones explícitas P07. Se utilizaron las tres identidades ficticias existentes; sin instalaciones, cambios de código, nuevas ejecuciones Jest/Apex o modificaciones de herramientas globales.
 
 El ajuste enableAdminLoginAsAnyUser se activó temporalmente y se restauró a false mediante salida protegida. SecuritySettings coincide con la referencia inicial. Sesiones funcionales cerradas y cuenta técnica recuperada y verificada en Chrome; excepción cerrada. Datos, permisos y configuración P07/P06 conservados. Los detalles auxiliares de conexión no son requisitos de la aplicación. Véase [FASE-4C.md](FASE-4C.md).
+
+## Revisión F4C-01
+
+El 30/11/2026 se contrastaron de nuevo organización y cuenta técnica, API 65.0 y bundle instalado. Se validó y desplegó exclusivamente p07InformeDedicacion con NoTestRun; cinco archivos recuperados iguales tras normalizar finales de línea. Las dos suites Jest pertinentes pasaron 35/35; sin Apex nuevo ni sesiones funcionales. Login As=false, RunReports=false, nueve asignaciones y entorno conservados.
+
+Lectura actual de capacidad: Salesforce 4/4 usadas y Platform 3/6; A, B y coordinación activos, con licencia Platform y sin rol; cero roles con prefijo P07_. No se modifican herramientas, usuarios o autenticación. Esta capacidad no autoriza ni garantiza los accesos necesarios para los ensayos futuros. Véanse [REVISION-F4C-01.md](REVISION-F4C-01.md) y [necesidades agrupadas](ENSAYOS-PENDIENTES.md#necesidades-de-acceso-y-autorizaciones-futuras-agrupadas).
