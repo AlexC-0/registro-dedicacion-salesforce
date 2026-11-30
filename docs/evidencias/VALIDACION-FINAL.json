@@ -1,0 +1,2058 @@
+{
+  "date": "2026-11-30",
+  "base": "ebe9a62d8342f797fd249fb22dff5777632f2a05",
+  "target": {
+    "alias": "p06-renovaciones-dev",
+    "edition": "Developer Edition",
+    "api": "65.0",
+    "sharedWith": "P06",
+    "organizationAndTechnicalIdentityVerified": true
+  },
+  "installed": {
+    "retrieveId": "09Sg700000cay9REAQ",
+    "status": "Succeeded",
+    "files": [
+      {
+        "path": "force-app/main/default/classes/P07_DedicacionService.cls",
+        "sha256": "e9edb148f771a0016c115852d1c17b698327ec62950a836cf7dc0708e81a6640",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/classes/P07_DedicacionService.cls-meta.xml",
+        "sha256": "356db61093648679fc9b3a801e41d51c94fa51e993380eac65b0bb076a20b6b0",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/classes/P07_InformeService.cls",
+        "sha256": "a1a68f7610bfb5b5ec4042b4dded89a5bbf16265f854102cc6ce3583f7aaa6bb",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/classes/P07_InformeService.cls-meta.xml",
+        "sha256": "0347267b36e4cd542616bb80997ae7c7634cf64ed063b5bd68dd2493c8fca3ea",
+        "equal": true,
+        "extraNormalization": "Espacios de formato entre etiquetas XML"
+      },
+      {
+        "path": "force-app/main/default/lwc/p07DedicacionSemanal/modelo.js",
+        "sha256": "8b2241a9af6adb5c1f0acbfb431760adb1f1402598a84234e0fdc48a09d9f3d6",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/lwc/p07DedicacionSemanal/p07DedicacionSemanal.css",
+        "sha256": "f9b7dcc6684749c23506aa48d5a60b3f11cfecf3fb5349cf9ac98f2f92c2c44f",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/lwc/p07DedicacionSemanal/p07DedicacionSemanal.html",
+        "sha256": "b46bf7e3f662accd248b17ec25e58dd4c74fe115944b32396d29011e91eba178",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/lwc/p07DedicacionSemanal/p07DedicacionSemanal.js",
+        "sha256": "09ebe84dd93acaa1e496c9a6e2646ea578867d5c5f9674562eab002786d5deba",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/lwc/p07DedicacionSemanal/p07DedicacionSemanal.js-meta.xml",
+        "sha256": "f58cff096bc8f9a7367c4a799a1e22ea3e3ce01fa93897f5d83eda1af1ead2c0",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/lwc/p07InformeDedicacion/modelo.js",
+        "sha256": "a11fc5b7481cd1b0f279b18f7932b7fe9b72765ab67f5960b76f6e311663dec9",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/lwc/p07InformeDedicacion/p07InformeDedicacion.css",
+        "sha256": "43470f7887aa16784ba7c3985a5144aadf0318e088a5c1b745096826a4378996",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/lwc/p07InformeDedicacion/p07InformeDedicacion.html",
+        "sha256": "17d39808e0978a701f054261ff028679fe2686d064439566bbd0a27421a7257f",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/lwc/p07InformeDedicacion/p07InformeDedicacion.js",
+        "sha256": "b6d054acd4a11cdf1cbade5b4f611392ed8b6146d74aa878cf66e61b5ef2683b",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/lwc/p07InformeDedicacion/p07InformeDedicacion.js-meta.xml",
+        "sha256": "67ae1e5563c21e8acbf6d429a193109080478adb853d337bb959079e24477469",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/triggers/P07_DedicacionGuard.trigger",
+        "sha256": "9373ad897a4c82137b5fee59f8c4c52845c8e46794a219daa1b689b21c5c3e46",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/triggers/P07_DedicacionGuard.trigger-meta.xml",
+        "sha256": "adf36b535e9f1311b8362b5c35b9f62f0eee3e7511296d1e14bbf5a637255132",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/triggers/P07_SemanaGuard.trigger",
+        "sha256": "5b8fb8b4dcc73298a7356d75ff16ec87ee2a7c6d683cf34c3570a1bf846850c3",
+        "equal": true
+      },
+      {
+        "path": "force-app/main/default/triggers/P07_SemanaGuard.trigger-meta.xml",
+        "sha256": "adf36b535e9f1311b8362b5c35b9f62f0eee3e7511296d1e14bbf5a637255132",
+        "equal": true
+      }
+    ],
+    "normalization": "CRLF/LF y salto final"
+  },
+  "results": {
+    "AC07": {
+      "result": "INCONCLUSO",
+      "previousAttempts": 1,
+      "additionalAttempts": 0,
+      "totalAttempts": 1,
+      "maximumTotal": 3,
+      "maximumRemaining": 2,
+      "reason": "Puerta temporal insuficiente tras el observador ampliado; no se consumieron más intentos."
+    },
+    "AC23": {
+      "result": "BLOQUEADO_POR_OBSERVACION",
+      "attempts": 0,
+      "maximum": 3,
+      "reason": "No hay anclaje común fiable que acredite FOR UPDATE de guardado, espera de lectura y DML/revisión dentro de esa espera. No se crearon fixtures."
+    },
+    "AC24": {
+      "result": "DEMOSTRADO",
+      "hierarchyInitiallyDisabledInSetup": true,
+      "branch": {
+        "superiorId": "00Eg7000009dTRZEA2",
+        "superiorName": "P07_EnsayoSuperior",
+        "superiorParent": null,
+        "memberId": "00Eg7000009dTTBEA2",
+        "memberName": "P07_EnsayoMiembro",
+        "memberParent": "00Eg7000009dTRZEA2",
+        "assignedActors": {
+          "superior": "B",
+          "member": "A"
+        }
+      },
+      "preflight": {
+        "existingRoles": 20,
+        "sharingRuleObjectsReviewed": 213,
+        "nonemptyRuleObjects": [
+          "IncidenciaRenovacion__c",
+          "EjecucionRenovacion__c",
+          "SeguimientoRenovacion__c",
+          "ContratoComercial__c",
+          "SemanaDedicacion__c",
+          "ProyectoDedicacion__c"
+        ],
+        "abOriginalRoles": [
+          null,
+          null
+        ],
+        "permissionSetGroupsAssigned": 0,
+        "broadGlobalPermissions": 0,
+        "broadObjectPermissions": 0,
+        "p06RecordsOwnedByAB": {
+          "Account": 0,
+          "ContratoComercial__c": 0,
+          "SeguimientoRenovacion__c": 0,
+          "EjecucionRenovacion__c": 0,
+          "IncidenciaRenovacion__c": 0
+        },
+        "groupRulesUseExistingDirectMemberships": true,
+        "bDirectGroups": [
+          "P07_Participantes"
+        ],
+        "bOutsideScopeGroups": true
+      },
+      "functional": {
+        "bIdentityVerified": true,
+        "bOwnHeader": {
+          "recordId": "a06g700000P3Ka8AAF",
+          "name": "SEM-000002",
+          "visible": true
+        },
+        "bRoutes": [
+          {
+            "kind": "A-header",
+            "id": "a06g700000P3S4bAAF",
+            "identityVerified": true,
+            "recordNameVisible": false,
+            "denialMessage": "No hemos podido encontrar el registro al que está intentando acceder."
+          },
+          {
+            "kind": "A-line",
+            "id": "a04g7000005DPKJAA4",
+            "identityVerified": true,
+            "recordNameVisible": false,
+            "denialMessage": "No hemos podido encontrar el registro al que está intentando acceder."
+          },
+          {
+            "kind": "B-line",
+            "id": "a04g7000005DQ3RAAW",
+            "identityVerified": true,
+            "recordNameVisible": true,
+            "denialMessage": null
+          }
+        ],
+        "bQuery": {
+          "minutes": 60,
+          "lines": 1,
+          "containsOnlyB": true,
+          "editingControls": 0
+        },
+        "aOwn": [
+          {
+            "id": "a06g700000P3S4bAAF",
+            "name": "SEM-000000",
+            "visible": true,
+            "identityVerified": true
+          },
+          {
+            "id": "a04g7000005DPKJAA4",
+            "name": "DED-000002",
+            "visible": true,
+            "identityVerified": true
+          }
+        ]
+      },
+      "recordAccess": {
+        "before": {
+          "A": [
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPlhAAG"
+              },
+              "RecordId": "a04g7000005DPlhAAG",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005LEQ5AAO"
+              },
+              "RecordId": "a04g7000005LEQ5AAO",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPKKAA4"
+              },
+              "RecordId": "a04g7000005DPKKAA4",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DQ3RAAW"
+              },
+              "RecordId": "a04g7000005DQ3RAAW",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000PUo0zAAD"
+              },
+              "RecordId": "a06g700000PUo0zAAD",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "All"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPKJAA4"
+              },
+              "RecordId": "a04g7000005DPKJAA4",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005LM2fAAG"
+              },
+              "RecordId": "a04g7000005LM2fAAG",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3Ka8AAF"
+              },
+              "RecordId": "a06g700000P3Ka8AAF",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3SsbAAF"
+              },
+              "RecordId": "a06g700000P3SsbAAF",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "All"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3S4bAAF"
+              },
+              "RecordId": "a06g700000P3S4bAAF",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "All"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000PUypxAAD"
+              },
+              "RecordId": "a06g700000PUypxAAD",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "All"
+            }
+          ],
+          "B": [
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPlhAAG"
+              },
+              "RecordId": "a04g7000005DPlhAAG",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005LEQ5AAO"
+              },
+              "RecordId": "a04g7000005LEQ5AAO",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPKKAA4"
+              },
+              "RecordId": "a04g7000005DPKKAA4",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DQ3RAAW"
+              },
+              "RecordId": "a04g7000005DQ3RAAW",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000PUo0zAAD"
+              },
+              "RecordId": "a06g700000PUo0zAAD",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPKJAA4"
+              },
+              "RecordId": "a04g7000005DPKJAA4",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005LM2fAAG"
+              },
+              "RecordId": "a04g7000005LM2fAAG",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3Ka8AAF"
+              },
+              "RecordId": "a06g700000P3Ka8AAF",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "All"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3SsbAAF"
+              },
+              "RecordId": "a06g700000P3SsbAAF",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3S4bAAF"
+              },
+              "RecordId": "a06g700000P3S4bAAF",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000PUypxAAD"
+              },
+              "RecordId": "a06g700000PUypxAAD",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            }
+          ]
+        },
+        "assigned": {
+          "A": [
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPlhAAG"
+              },
+              "RecordId": "a04g7000005DPlhAAG",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005LEQ5AAO"
+              },
+              "RecordId": "a04g7000005LEQ5AAO",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPKKAA4"
+              },
+              "RecordId": "a04g7000005DPKKAA4",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DQ3RAAW"
+              },
+              "RecordId": "a04g7000005DQ3RAAW",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000PUo0zAAD"
+              },
+              "RecordId": "a06g700000PUo0zAAD",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "All"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPKJAA4"
+              },
+              "RecordId": "a04g7000005DPKJAA4",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005LM2fAAG"
+              },
+              "RecordId": "a04g7000005LM2fAAG",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3Ka8AAF"
+              },
+              "RecordId": "a06g700000P3Ka8AAF",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3SsbAAF"
+              },
+              "RecordId": "a06g700000P3SsbAAF",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "All"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3S4bAAF"
+              },
+              "RecordId": "a06g700000P3S4bAAF",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "All"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000PUypxAAD"
+              },
+              "RecordId": "a06g700000PUypxAAD",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "All"
+            }
+          ],
+          "B": [
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPlhAAG"
+              },
+              "RecordId": "a04g7000005DPlhAAG",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005LEQ5AAO"
+              },
+              "RecordId": "a04g7000005LEQ5AAO",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPKKAA4"
+              },
+              "RecordId": "a04g7000005DPKKAA4",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DQ3RAAW"
+              },
+              "RecordId": "a04g7000005DQ3RAAW",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000PUo0zAAD"
+              },
+              "RecordId": "a06g700000PUo0zAAD",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPKJAA4"
+              },
+              "RecordId": "a04g7000005DPKJAA4",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005LM2fAAG"
+              },
+              "RecordId": "a04g7000005LM2fAAG",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3Ka8AAF"
+              },
+              "RecordId": "a06g700000P3Ka8AAF",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "All"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3SsbAAF"
+              },
+              "RecordId": "a06g700000P3SsbAAF",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3S4bAAF"
+              },
+              "RecordId": "a06g700000P3S4bAAF",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000PUypxAAD"
+              },
+              "RecordId": "a06g700000PUypxAAD",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            }
+          ]
+        },
+        "stable": {
+          "A": [
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPlhAAG"
+              },
+              "RecordId": "a04g7000005DPlhAAG",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005LEQ5AAO"
+              },
+              "RecordId": "a04g7000005LEQ5AAO",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPKKAA4"
+              },
+              "RecordId": "a04g7000005DPKKAA4",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DQ3RAAW"
+              },
+              "RecordId": "a04g7000005DQ3RAAW",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000PUo0zAAD"
+              },
+              "RecordId": "a06g700000PUo0zAAD",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "All"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPKJAA4"
+              },
+              "RecordId": "a04g7000005DPKJAA4",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005LM2fAAG"
+              },
+              "RecordId": "a04g7000005LM2fAAG",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3Ka8AAF"
+              },
+              "RecordId": "a06g700000P3Ka8AAF",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3SsbAAF"
+              },
+              "RecordId": "a06g700000P3SsbAAF",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "All"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3S4bAAF"
+              },
+              "RecordId": "a06g700000P3S4bAAF",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "All"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000PUypxAAD"
+              },
+              "RecordId": "a06g700000PUypxAAD",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "All"
+            }
+          ],
+          "B": [
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPlhAAG"
+              },
+              "RecordId": "a04g7000005DPlhAAG",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005LEQ5AAO"
+              },
+              "RecordId": "a04g7000005LEQ5AAO",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPKKAA4"
+              },
+              "RecordId": "a04g7000005DPKKAA4",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DQ3RAAW"
+              },
+              "RecordId": "a04g7000005DQ3RAAW",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000PUo0zAAD"
+              },
+              "RecordId": "a06g700000PUo0zAAD",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPKJAA4"
+              },
+              "RecordId": "a04g7000005DPKJAA4",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005LM2fAAG"
+              },
+              "RecordId": "a04g7000005LM2fAAG",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3Ka8AAF"
+              },
+              "RecordId": "a06g700000P3Ka8AAF",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "All"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3SsbAAF"
+              },
+              "RecordId": "a06g700000P3SsbAAF",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3S4bAAF"
+              },
+              "RecordId": "a06g700000P3S4bAAF",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000PUypxAAD"
+              },
+              "RecordId": "a06g700000PUypxAAD",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            }
+          ]
+        },
+        "restored": {
+          "A": [
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPlhAAG"
+              },
+              "RecordId": "a04g7000005DPlhAAG",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005LEQ5AAO"
+              },
+              "RecordId": "a04g7000005LEQ5AAO",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPKKAA4"
+              },
+              "RecordId": "a04g7000005DPKKAA4",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DQ3RAAW"
+              },
+              "RecordId": "a04g7000005DQ3RAAW",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000PUo0zAAD"
+              },
+              "RecordId": "a06g700000PUo0zAAD",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "All"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPKJAA4"
+              },
+              "RecordId": "a04g7000005DPKJAA4",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005LM2fAAG"
+              },
+              "RecordId": "a04g7000005LM2fAAG",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3Ka8AAF"
+              },
+              "RecordId": "a06g700000P3Ka8AAF",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3SsbAAF"
+              },
+              "RecordId": "a06g700000P3SsbAAF",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "All"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3S4bAAF"
+              },
+              "RecordId": "a06g700000P3S4bAAF",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "All"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000PUypxAAD"
+              },
+              "RecordId": "a06g700000PUypxAAD",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "All"
+            }
+          ],
+          "B": [
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPlhAAG"
+              },
+              "RecordId": "a04g7000005DPlhAAG",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005LEQ5AAO"
+              },
+              "RecordId": "a04g7000005LEQ5AAO",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPKKAA4"
+              },
+              "RecordId": "a04g7000005DPKKAA4",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DQ3RAAW"
+              },
+              "RecordId": "a04g7000005DQ3RAAW",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "Read"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000PUo0zAAD"
+              },
+              "RecordId": "a06g700000PUo0zAAD",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005DPKJAA4"
+              },
+              "RecordId": "a04g7000005DPKJAA4",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a04g7000005LM2fAAG"
+              },
+              "RecordId": "a04g7000005LM2fAAG",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3Ka8AAF"
+              },
+              "RecordId": "a06g700000P3Ka8AAF",
+              "HasReadAccess": true,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "All"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3SsbAAF"
+              },
+              "RecordId": "a06g700000P3SsbAAF",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000P3S4bAAF"
+              },
+              "RecordId": "a06g700000P3S4bAAF",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            },
+            {
+              "attributes": {
+                "type": "UserRecordAccess",
+                "url": "/services/data/v65.0/sobjects/UserRecordAccess/a06g700000PUypxAAD"
+              },
+              "RecordId": "a06g700000PUypxAAD",
+              "HasReadAccess": false,
+              "HasEditAccess": false,
+              "HasDeleteAccess": false,
+              "MaxAccessLevel": "None"
+            }
+          ]
+        }
+      },
+      "shares": {
+        "before": {
+          "SemanaDedicacion__Share": [
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000meHLMAA2"
+              },
+              "Id": "02cg700000meHLMAA2",
+              "ParentId": "a06g700000P3S4bAAF",
+              "UserOrGroupId": "005g700000IGKLNAA5",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000mfKf8AAE"
+              },
+              "Id": "02cg700000mfKf8AAE",
+              "ParentId": "a06g700000P3SsbAAF",
+              "UserOrGroupId": "005g700000IGKLNAA5",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000mgDy7AAE"
+              },
+              "Id": "02cg700000mgDy7AAE",
+              "ParentId": "a06g700000P3Ka8AAF",
+              "UserOrGroupId": "005g700000IGKLOAA5",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000mgFa8AAE"
+              },
+              "Id": "02cg700000mgFa8AAE",
+              "ParentId": "a06g700000P3S4bAAF",
+              "UserOrGroupId": "00Gg700001jR2UjEAK",
+              "AccessLevel": "Read",
+              "RowCause": "Rule"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000mgFa9AAE"
+              },
+              "Id": "02cg700000mgFa9AAE",
+              "ParentId": "a06g700000P3SsbAAF",
+              "UserOrGroupId": "00Gg700001jR2UjEAK",
+              "AccessLevel": "Read",
+              "RowCause": "Rule"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000oQ18mAAC"
+              },
+              "Id": "02cg700000oQ18mAAC",
+              "ParentId": "a06g700000PUypxAAD",
+              "UserOrGroupId": "005g700000IGKLNAA5",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000oQ18nAAC"
+              },
+              "Id": "02cg700000oQ18nAAC",
+              "ParentId": "a06g700000PUypxAAD",
+              "UserOrGroupId": "00Gg700001jR2UjEAK",
+              "AccessLevel": "Read",
+              "RowCause": "Rule"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000oQRz6AAG"
+              },
+              "Id": "02cg700000oQRz6AAG",
+              "ParentId": "a06g700000PUo0zAAD",
+              "UserOrGroupId": "005g700000IGKLNAA5",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000oQRz7AAG"
+              },
+              "Id": "02cg700000oQRz7AAG",
+              "ParentId": "a06g700000PUo0zAAD",
+              "UserOrGroupId": "00Gg700001jR2UjEAK",
+              "AccessLevel": "Read",
+              "RowCause": "Rule"
+            }
+          ],
+          "ProyectoDedicacion__Share": [
+            {
+              "attributes": {
+                "type": "ProyectoDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/ProyectoDedicacion__Share/02cg700000mg4rbAAA"
+              },
+              "Id": "02cg700000mg4rbAAA",
+              "ParentId": "a05g700000IGL4XAAX",
+              "UserOrGroupId": "005g700000I9G9dAAF",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "ProyectoDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/ProyectoDedicacion__Share/02cg700000mg4rcAAA"
+              },
+              "Id": "02cg700000mg4rcAAA",
+              "ParentId": "a05g700000IGL4YAAX",
+              "UserOrGroupId": "005g700000I9G9dAAF",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "ProyectoDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/ProyectoDedicacion__Share/02cg700000mg4rdAAA"
+              },
+              "Id": "02cg700000mg4rdAAA",
+              "ParentId": "a05g700000IGL4ZAAX",
+              "UserOrGroupId": "005g700000I9G9dAAF",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "ProyectoDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/ProyectoDedicacion__Share/02cg700000mg4reAAA"
+              },
+              "Id": "02cg700000mg4reAAA",
+              "ParentId": "a05g700000IGL4XAAX",
+              "UserOrGroupId": "00Gg700001jR2UlEAK",
+              "AccessLevel": "Read",
+              "RowCause": "Rule"
+            },
+            {
+              "attributes": {
+                "type": "ProyectoDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/ProyectoDedicacion__Share/02cg700000mg4rfAAA"
+              },
+              "Id": "02cg700000mg4rfAAA",
+              "ParentId": "a05g700000IGL4YAAX",
+              "UserOrGroupId": "00Gg700001jR2UlEAK",
+              "AccessLevel": "Read",
+              "RowCause": "Rule"
+            },
+            {
+              "attributes": {
+                "type": "ProyectoDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/ProyectoDedicacion__Share/02cg700000mg4rgAAA"
+              },
+              "Id": "02cg700000mg4rgAAA",
+              "ParentId": "a05g700000IGL4ZAAX",
+              "UserOrGroupId": "00Gg700001jR2UlEAK",
+              "AccessLevel": "Read",
+              "RowCause": "Rule"
+            }
+          ]
+        },
+        "assigned": {
+          "SemanaDedicacion__Share": [
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000meHLMAA2"
+              },
+              "Id": "02cg700000meHLMAA2",
+              "ParentId": "a06g700000P3S4bAAF",
+              "UserOrGroupId": "005g700000IGKLNAA5",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000mfKf8AAE"
+              },
+              "Id": "02cg700000mfKf8AAE",
+              "ParentId": "a06g700000P3SsbAAF",
+              "UserOrGroupId": "005g700000IGKLNAA5",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000mgDy7AAE"
+              },
+              "Id": "02cg700000mgDy7AAE",
+              "ParentId": "a06g700000P3Ka8AAF",
+              "UserOrGroupId": "005g700000IGKLOAA5",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000mgFa8AAE"
+              },
+              "Id": "02cg700000mgFa8AAE",
+              "ParentId": "a06g700000P3S4bAAF",
+              "UserOrGroupId": "00Gg700001jR2UjEAK",
+              "AccessLevel": "Read",
+              "RowCause": "Rule"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000mgFa9AAE"
+              },
+              "Id": "02cg700000mgFa9AAE",
+              "ParentId": "a06g700000P3SsbAAF",
+              "UserOrGroupId": "00Gg700001jR2UjEAK",
+              "AccessLevel": "Read",
+              "RowCause": "Rule"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000oQ18mAAC"
+              },
+              "Id": "02cg700000oQ18mAAC",
+              "ParentId": "a06g700000PUypxAAD",
+              "UserOrGroupId": "005g700000IGKLNAA5",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000oQ18nAAC"
+              },
+              "Id": "02cg700000oQ18nAAC",
+              "ParentId": "a06g700000PUypxAAD",
+              "UserOrGroupId": "00Gg700001jR2UjEAK",
+              "AccessLevel": "Read",
+              "RowCause": "Rule"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000oQRz6AAG"
+              },
+              "Id": "02cg700000oQRz6AAG",
+              "ParentId": "a06g700000PUo0zAAD",
+              "UserOrGroupId": "005g700000IGKLNAA5",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000oQRz7AAG"
+              },
+              "Id": "02cg700000oQRz7AAG",
+              "ParentId": "a06g700000PUo0zAAD",
+              "UserOrGroupId": "00Gg700001jR2UjEAK",
+              "AccessLevel": "Read",
+              "RowCause": "Rule"
+            }
+          ],
+          "ProyectoDedicacion__Share": [
+            {
+              "attributes": {
+                "type": "ProyectoDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/ProyectoDedicacion__Share/02cg700000mg4rbAAA"
+              },
+              "Id": "02cg700000mg4rbAAA",
+              "ParentId": "a05g700000IGL4XAAX",
+              "UserOrGroupId": "005g700000I9G9dAAF",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "ProyectoDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/ProyectoDedicacion__Share/02cg700000mg4rcAAA"
+              },
+              "Id": "02cg700000mg4rcAAA",
+              "ParentId": "a05g700000IGL4YAAX",
+              "UserOrGroupId": "005g700000I9G9dAAF",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "ProyectoDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/ProyectoDedicacion__Share/02cg700000mg4rdAAA"
+              },
+              "Id": "02cg700000mg4rdAAA",
+              "ParentId": "a05g700000IGL4ZAAX",
+              "UserOrGroupId": "005g700000I9G9dAAF",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "ProyectoDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/ProyectoDedicacion__Share/02cg700000mg4reAAA"
+              },
+              "Id": "02cg700000mg4reAAA",
+              "ParentId": "a05g700000IGL4XAAX",
+              "UserOrGroupId": "00Gg700001jR2UlEAK",
+              "AccessLevel": "Read",
+              "RowCause": "Rule"
+            },
+            {
+              "attributes": {
+                "type": "ProyectoDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/ProyectoDedicacion__Share/02cg700000mg4rfAAA"
+              },
+              "Id": "02cg700000mg4rfAAA",
+              "ParentId": "a05g700000IGL4YAAX",
+              "UserOrGroupId": "00Gg700001jR2UlEAK",
+              "AccessLevel": "Read",
+              "RowCause": "Rule"
+            },
+            {
+              "attributes": {
+                "type": "ProyectoDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/ProyectoDedicacion__Share/02cg700000mg4rgAAA"
+              },
+              "Id": "02cg700000mg4rgAAA",
+              "ParentId": "a05g700000IGL4ZAAX",
+              "UserOrGroupId": "00Gg700001jR2UlEAK",
+              "AccessLevel": "Read",
+              "RowCause": "Rule"
+            }
+          ]
+        },
+        "restored": {
+          "SemanaDedicacion__Share": [
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000meHLMAA2"
+              },
+              "Id": "02cg700000meHLMAA2",
+              "ParentId": "a06g700000P3S4bAAF",
+              "UserOrGroupId": "005g700000IGKLNAA5",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000mfKf8AAE"
+              },
+              "Id": "02cg700000mfKf8AAE",
+              "ParentId": "a06g700000P3SsbAAF",
+              "UserOrGroupId": "005g700000IGKLNAA5",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000mgDy7AAE"
+              },
+              "Id": "02cg700000mgDy7AAE",
+              "ParentId": "a06g700000P3Ka8AAF",
+              "UserOrGroupId": "005g700000IGKLOAA5",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000mgFa8AAE"
+              },
+              "Id": "02cg700000mgFa8AAE",
+              "ParentId": "a06g700000P3S4bAAF",
+              "UserOrGroupId": "00Gg700001jR2UjEAK",
+              "AccessLevel": "Read",
+              "RowCause": "Rule"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000mgFa9AAE"
+              },
+              "Id": "02cg700000mgFa9AAE",
+              "ParentId": "a06g700000P3SsbAAF",
+              "UserOrGroupId": "00Gg700001jR2UjEAK",
+              "AccessLevel": "Read",
+              "RowCause": "Rule"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000oQ18mAAC"
+              },
+              "Id": "02cg700000oQ18mAAC",
+              "ParentId": "a06g700000PUypxAAD",
+              "UserOrGroupId": "005g700000IGKLNAA5",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000oQ18nAAC"
+              },
+              "Id": "02cg700000oQ18nAAC",
+              "ParentId": "a06g700000PUypxAAD",
+              "UserOrGroupId": "00Gg700001jR2UjEAK",
+              "AccessLevel": "Read",
+              "RowCause": "Rule"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000oQRz6AAG"
+              },
+              "Id": "02cg700000oQRz6AAG",
+              "ParentId": "a06g700000PUo0zAAD",
+              "UserOrGroupId": "005g700000IGKLNAA5",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "SemanaDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/SemanaDedicacion__Share/02cg700000oQRz7AAG"
+              },
+              "Id": "02cg700000oQRz7AAG",
+              "ParentId": "a06g700000PUo0zAAD",
+              "UserOrGroupId": "00Gg700001jR2UjEAK",
+              "AccessLevel": "Read",
+              "RowCause": "Rule"
+            }
+          ],
+          "ProyectoDedicacion__Share": [
+            {
+              "attributes": {
+                "type": "ProyectoDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/ProyectoDedicacion__Share/02cg700000mg4rbAAA"
+              },
+              "Id": "02cg700000mg4rbAAA",
+              "ParentId": "a05g700000IGL4XAAX",
+              "UserOrGroupId": "005g700000I9G9dAAF",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "ProyectoDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/ProyectoDedicacion__Share/02cg700000mg4rcAAA"
+              },
+              "Id": "02cg700000mg4rcAAA",
+              "ParentId": "a05g700000IGL4YAAX",
+              "UserOrGroupId": "005g700000I9G9dAAF",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "ProyectoDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/ProyectoDedicacion__Share/02cg700000mg4rdAAA"
+              },
+              "Id": "02cg700000mg4rdAAA",
+              "ParentId": "a05g700000IGL4ZAAX",
+              "UserOrGroupId": "005g700000I9G9dAAF",
+              "AccessLevel": "All",
+              "RowCause": "Owner"
+            },
+            {
+              "attributes": {
+                "type": "ProyectoDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/ProyectoDedicacion__Share/02cg700000mg4reAAA"
+              },
+              "Id": "02cg700000mg4reAAA",
+              "ParentId": "a05g700000IGL4XAAX",
+              "UserOrGroupId": "00Gg700001jR2UlEAK",
+              "AccessLevel": "Read",
+              "RowCause": "Rule"
+            },
+            {
+              "attributes": {
+                "type": "ProyectoDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/ProyectoDedicacion__Share/02cg700000mg4rfAAA"
+              },
+              "Id": "02cg700000mg4rfAAA",
+              "ParentId": "a05g700000IGL4YAAX",
+              "UserOrGroupId": "00Gg700001jR2UlEAK",
+              "AccessLevel": "Read",
+              "RowCause": "Rule"
+            },
+            {
+              "attributes": {
+                "type": "ProyectoDedicacion__Share",
+                "url": "/services/data/v65.0/sobjects/ProyectoDedicacion__Share/02cg700000mg4rgAAA"
+              },
+              "Id": "02cg700000mg4rgAAA",
+              "ParentId": "a05g700000IGL4ZAAX",
+              "UserOrGroupId": "00Gg700001jR2UlEAK",
+              "AccessLevel": "Read",
+              "RowCause": "Rule"
+            }
+          ]
+        }
+      },
+      "restoration": {
+        "restored": true,
+        "roles": 20,
+        "temporaryRolesRemaining": 0
+      },
+      "setupIssue": {
+        "message": "field integrity exception: unknown (Opportunity access level below organization default)",
+        "resolution": "El valor None del rol temporal estaba por debajo del valor global existente. Se usó Edit en Opportunity/Case del rol propio; no se cambió el valor global ni permisos funcionales.",
+        "productDefect": false
+      }
+    }
+  },
+  "observer": {
+    "week": "2026-10-26",
+    "controlledReadCounts": [
+      1,
+      1
+    ],
+    "saveCount": 0,
+    "clientClock": "Date.now del controlador (milisegundos, no monotónico); CDP timestamp monotónico independiente; timing.startTime época del navegador",
+    "transport": [
+      {
+        "tab": 2,
+        "capturedLocalMs": 1796059048315,
+        "continueInvokedLocalMs": 1796059048319,
+        "continueReturnedPromiseLocalMs": 1796059048320,
+        "continueResolvedLocalMs": 1796059048332
+      },
+      {
+        "tab": 1,
+        "capturedLocalMs": 1796059048319,
+        "continueInvokedLocalMs": 1796059048320,
+        "continueReturnedPromiseLocalMs": 1796059048320,
+        "continueResolvedLocalMs": 1796059048333
+      }
+    ],
+    "observations": [
+      {
+        "tab": 1,
+        "requestIdentifier": "TID:231921900007b769c0",
+        "logId": "07Lg700000FAFOYEA5",
+        "httpDate": "Mon, 30 Nov 2026 17:17:26 GMT",
+        "httpStatus": 200,
+        "clientTiming": {
+          "startTime": 1796059048326.051,
+          "domainLookupStart": -1,
+          "domainLookupEnd": -1,
+          "connectStart": -1,
+          "secureConnectionStart": -1,
+          "connectEnd": -1,
+          "requestStart": 6.956,
+          "responseStart": 383.035,
+          "responseEnd": 411.199
+        },
+        "serverStartTime": "2026-11-30T17:17:26.000+0000",
+        "serverDurationMs": 95,
+        "serverPrefixes": [
+          "18:17:26.1"
+        ],
+        "serverEvents": [
+          "18:17:26.1 (1682812)|EXECUTION_STARTED",
+          "18:17:26.1 (24814499)|SOQL_EXECUTE_BEGIN|[230]|Aggregations:0|SELECT Id FROM SemanaDedicacion__c WHERE Clave__c=:clave AND Usuario__c=:actor AND OwnerId=:actor LIMIT 1 FOR UPDATE",
+          "18:17:26.1 (46259206)|SOQL_EXECUTE_END|[230]|Rows:0",
+          "18:17:26.1 (57669293)|EXECUTION_FINISHED"
+        ],
+        "logSha256": "f29f0769a9489d39210d6b434c2e203326af97e0d2d526225c56628a82046fbb",
+        "ok": true,
+        "exists": false,
+        "revision": "0",
+        "totalMinutes": 0
+      },
+      {
+        "tab": 2,
+        "requestIdentifier": "TID:2037460000001f6fc5",
+        "logId": "07Lg700000FA5FWEA1",
+        "httpDate": "Mon, 30 Nov 2026 17:17:28 GMT",
+        "httpStatus": 200,
+        "clientTiming": {
+          "startTime": 1796059048325.35,
+          "domainLookupStart": -1,
+          "domainLookupEnd": -1,
+          "connectStart": -1,
+          "secureConnectionStart": -1,
+          "connectEnd": -1,
+          "requestStart": 2.52,
+          "responseStart": 1454.85,
+          "responseEnd": 1484.062
+        },
+        "serverStartTime": "2026-11-30T17:17:27.000+0000",
+        "serverDurationMs": 242,
+        "serverPrefixes": [
+          "18:17:27.2"
+        ],
+        "serverEvents": [
+          "18:17:27.2 (2665444)|EXECUTION_STARTED",
+          "18:17:27.2 (51433990)|SOQL_EXECUTE_BEGIN|[230]|Aggregations:0|SELECT Id FROM SemanaDedicacion__c WHERE Clave__c=:clave AND Usuario__c=:actor AND OwnerId=:actor LIMIT 1 FOR UPDATE",
+          "18:17:27.2 (100291666)|SOQL_EXECUTE_END|[230]|Rows:0",
+          "18:17:27.2 (129551645)|EXECUTION_FINISHED"
+        ],
+        "logSha256": "93bcb818e5b881d24c47810448b12f1eb24cc8cb8f2b8bcb781585932dd5174a",
+        "ok": true,
+        "exists": false,
+        "revision": "0",
+        "totalMinutes": 0
+      }
+    ],
+    "cdpTimingAvailable": false,
+    "cdpLimitation": "El contexto conectado deniega la sesión CDP necesaria; los tiempos request.timing sí están disponibles.",
+    "routesRemoved": true,
+    "serverCommonAnchorAvailable": false,
+    "clientOverlapIsNotApexOverlap": true,
+    "initialAuxiliaryError": "Reloj performance no disponible en el contexto; adaptado sin modificar aplicación."
+  },
+  "integrity": {
+    "baselineCounts": {
+      "ProyectoDedicacion__c": {
+        "active": 3,
+        "deleted": 0
+      },
+      "SemanaDedicacion__c": {
+        "active": 5,
+        "deleted": 0
+      },
+      "DedicacionDiaria__c": {
+        "active": 6,
+        "deleted": 3
+      }
+    },
+    "finalCounts": {
+      "ProyectoDedicacion__c": {
+        "active": 3,
+        "deleted": 0
+      },
+      "SemanaDedicacion__c": {
+        "active": 5,
+        "deleted": 0
+      },
+      "DedicacionDiaria__c": {
+        "active": 6,
+        "deleted": 3
+      }
+    },
+    "newBusinessRecords": 0,
+    "protectedRecords": [
+      "a06g700000PUypxAAD",
+      "a04g7000005LM2fAAG",
+      "a06g700000PUo0zAAD",
+      "a04g7000005LEQ5AAO"
+    ],
+    "previousP07Differences": [],
+    "p07HashesBefore": {
+      "ProyectoDedicacion__c": "209c0e3aa76353eb34c9876b0af3b35ee2d145d275bb11e4460ceb27d980f6fb",
+      "SemanaDedicacion__c": "3d004025949843cc571e04d9e4f6be276ffd4475815a173678ff7ee00bd36ba6",
+      "DedicacionDiaria__c": "461b2befa7b18b83c9ac5193972da49e3ea8b390a0cd9a010bd7b978fd1f353d",
+      "security": "8168ffbf8b804fbd032150912f8fb78ff8fe47355b2217597190ca4da6c39cdc",
+      "report": "ff87fb4a514c69d780d26e57a5c7173c5894f6f26f96c2d824088fd9d0b38b9c",
+      "folder": "703693eb57d3cad5af53804e8c6721df3fb232d7d8f4a8fbea18ab282d41d8f9",
+      "reportPermission": "acd009e8eb9fe38b39eeeb19f83bcc66189c597b61d5b658acb240a47249a0c1",
+      "p06Report": "12ed26ce2a3248dcc6c3bd2430a4270a1453933ff6efa5d9f30fc606fa98813e",
+      "p06Folder": "3a336993f6e85197ad224a809f93433220bebad6284a4fc86f8ffc6ae348f531",
+      "assignments": "2b3a238387cfd40278f7dcc25d35d74900ae02443683fd1e0f511aa46bda2021",
+      "newAssignments": "e272e0be1ba9b91e4fbc99089abf955e3c69e95d61459042364107f552e2d5c3",
+      "groups": "34f7148457612718979c8fb1ee3231711c6545ee4f130f864faf584d624f2a36",
+      "members": "3860e19bfe933d94f1d24aede90eaa35e35cb40f9e7a45679cc9cbccdb7766f3",
+      "queryPermission": "270dee444e86f958ac42116f0826142b945e4a0e2c5f6c549e550729a3f33338",
+      "profile": "0db7837132b809aa4ac2c5ffefbc71ba2377387923fdb0f21a220711baa5b851",
+      "users": "604084bda7832ab90711d3b232eb011491d29f42f8ebcbeb7093582fa195579a"
+    },
+    "p07HashesAfter": {
+      "ProyectoDedicacion__c": "209c0e3aa76353eb34c9876b0af3b35ee2d145d275bb11e4460ceb27d980f6fb",
+      "SemanaDedicacion__c": "3d004025949843cc571e04d9e4f6be276ffd4475815a173678ff7ee00bd36ba6",
+      "DedicacionDiaria__c": "461b2befa7b18b83c9ac5193972da49e3ea8b390a0cd9a010bd7b978fd1f353d",
+      "security": "8168ffbf8b804fbd032150912f8fb78ff8fe47355b2217597190ca4da6c39cdc",
+      "report": "ff87fb4a514c69d780d26e57a5c7173c5894f6f26f96c2d824088fd9d0b38b9c",
+      "folder": "703693eb57d3cad5af53804e8c6721df3fb232d7d8f4a8fbea18ab282d41d8f9",
+      "reportPermission": "acd009e8eb9fe38b39eeeb19f83bcc66189c597b61d5b658acb240a47249a0c1",
+      "p06Report": "12ed26ce2a3248dcc6c3bd2430a4270a1453933ff6efa5d9f30fc606fa98813e",
+      "p06Folder": "3a336993f6e85197ad224a809f93433220bebad6284a4fc86f8ffc6ae348f531",
+      "assignments": "2b3a238387cfd40278f7dcc25d35d74900ae02443683fd1e0f511aa46bda2021",
+      "newAssignments": "e272e0be1ba9b91e4fbc99089abf955e3c69e95d61459042364107f552e2d5c3",
+      "groups": "34f7148457612718979c8fb1ee3231711c6545ee4f130f864faf584d624f2a36",
+      "members": "3860e19bfe933d94f1d24aede90eaa35e35cb40f9e7a45679cc9cbccdb7766f3",
+      "queryPermission": "270dee444e86f958ac42116f0826142b945e4a0e2c5f6c549e550729a3f33338",
+      "profile": "0db7837132b809aa4ac2c5ffefbc71ba2377387923fdb0f21a220711baa5b851",
+      "users": "604084bda7832ab90711d3b232eb011491d29f42f8ebcbeb7093582fa195579a"
+    },
+    "p06": {
+      "records": 432,
+      "manualShares": 4,
+      "differences": [],
+      "hashesBefore": {
+        "Account": "be5c57ce2400654a887ecca38f9803e4f027241d7aabc4619fbc857b9d5b67f6",
+        "IncidenciaRenovacion__c": "8ae6490e4844c4cc3f027f0dcf34102a77b66827b5aa0f1e03b5e17fd99d8422",
+        "EjecucionRenovacion__c": "92b7925c3f2b9711aa7c8e6905f3030ccec9680290d6ee03ed7f3da71125527f",
+        "ContratoComercial__c": "216375dd84733f08a22df913636bbe056beb2c4565a685125389d849c0f8b479",
+        "SeguimientoRenovacion__c": "22303dbb325deb1f733d82c244c51c2b6f836fef249715b4b4ad428c76222989",
+        "manualShares": "ed8123672c7fc698e1dfbcf509b562f4d50f3dbdc1d47e8802829f36a5872f65",
+        "p06Groups": "4a63a19c4b75ad50aa7bafbd53dcbf0806a788efb53f58a5ac7b0647fb247471",
+        "p06Members": "c5911b1e198fbe555c1be95117885e355cde426b84f048571786a8e10b160079",
+        "p06Assignments": "6bf7999cb95d4213e4530a0cd1987c97184ab2e6b44f216b7d2848e9f54523c4",
+        "users": "7eea75160cd5de9cd50f2d917f340a9f728bd5b573683cfcad313ed073c011ec",
+        "objectsMetadata": "d21056414a9b565703a680036f7fa17827d9b27d7e0b81a31371a651caf700e0",
+        "permissionsMetadata": "7b793f885a42d7472d0d127afa462e71f40f291f99616e7dca7029b8fc431e3b",
+        "apexInventory": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "hashesAfter": {
+        "Account": "be5c57ce2400654a887ecca38f9803e4f027241d7aabc4619fbc857b9d5b67f6",
+        "IncidenciaRenovacion__c": "8ae6490e4844c4cc3f027f0dcf34102a77b66827b5aa0f1e03b5e17fd99d8422",
+        "EjecucionRenovacion__c": "92b7925c3f2b9711aa7c8e6905f3030ccec9680290d6ee03ed7f3da71125527f",
+        "ContratoComercial__c": "216375dd84733f08a22df913636bbe056beb2c4565a685125389d849c0f8b479",
+        "SeguimientoRenovacion__c": "22303dbb325deb1f733d82c244c51c2b6f836fef249715b4b4ad428c76222989",
+        "manualShares": "ed8123672c7fc698e1dfbcf509b562f4d50f3dbdc1d47e8802829f36a5872f65",
+        "p06Groups": "4a63a19c4b75ad50aa7bafbd53dcbf0806a788efb53f58a5ac7b0647fb247471",
+        "p06Members": "c5911b1e198fbe555c1be95117885e355cde426b84f048571786a8e10b160079",
+        "p06Assignments": "6bf7999cb95d4213e4530a0cd1987c97184ab2e6b44f216b7d2848e9f54523c4",
+        "users": "7eea75160cd5de9cd50f2d917f340a9f728bd5b573683cfcad313ed073c011ec",
+        "objectsMetadata": "d21056414a9b565703a680036f7fa17827d9b27d7e0b81a31371a651caf700e0",
+        "permissionsMetadata": "7b793f885a42d7472d0d127afa462e71f40f291f99616e7dca7029b8fc431e3b",
+        "apexInventory": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    },
+    "explicitAssignments": 9,
+    "runReports": false,
+    "reportUnchanged": true,
+    "accessRestoration": {
+      "allGroupsRestored": true,
+      "allMembersRestored": true,
+      "rolesRestored": true,
+      "accessAUnchanged": true,
+      "accessBUnchanged": true,
+      "p07SharesUnchanged": true
+    },
+    "licenses": [
+      {
+        "Name": "Salesforce",
+        "TotalLicenses": 4,
+        "UsedLicenses": 4
+      },
+      {
+        "Name": "Salesforce Platform",
+        "TotalLicenses": 6,
+        "UsedLicenses": 3
+      }
+    ]
+  },
+  "restoration": {
+    "ownInterceptorsRemoved": true,
+    "loginAs": false,
+    "securityMatchesBaseline": true,
+    "technicalSessionVerified": true,
+    "diagnosticsRestored": true,
+    "ownTraceRemoved": true,
+    "ownLevelRemoved": true,
+    "previousUnchanged": true,
+    "restored": true,
+    "roles": 20,
+    "temporaryRolesRemaining": 0,
+    "finalSaveCount": 0,
+    "privateControllerRemoved": true
+  },
+  "verification": {
+    "newJestRuns": 0,
+    "newApexTestRuns": 0,
+    "deployments": 0,
+    "applicationChanges": 0,
+    "defectsObserved": 0,
+    "localPackageConversion": true,
+    "cleanInstallationExecuted": false,
+    "documentReview": {
+      "changedFiles": [
+        "AGENTS.md",
+        "README.md",
+        "docs/ACCESO.md",
+        "docs/ACEPTACION.md",
+        "docs/ENSAYOS-PENDIENTES.md",
+        "docs/ENVIRONMENT.md",
+        "docs/INSTALACION.md",
+        "docs/STATUS.md",
+        "docs/ENTREGA-V1.md",
+        "docs/evidencias/VALIDACION-FINAL.json"
+      ],
+      "editorialFindings": [],
+      "encodingFindings": [],
+      "brokenLinks": [],
+      "secretPatternFindings": [],
+      "historicalFilesIntact": 17,
+      "sourceHashesUnchanged": 18,
+      "matrixCriteria": 25
+    },
+    "localPackage": {
+      "members": 64,
+      "types": [
+        "ApexClass",
+        "ApexTrigger",
+        "CustomApplication",
+        "CustomField",
+        "CustomObject",
+        "CustomPermission",
+        "CustomTab",
+        "FlexiPage",
+        "Group",
+        "Layout",
+        "LightningComponentBundle",
+        "ListView",
+        "PermissionSet",
+        "Profile",
+        "Report",
+        "SharingCriteriaRule",
+        "SharingOwnerRule",
+        "SharingRules",
+        "ValidationRule"
+      ],
+      "temporaryConfigurationIncluded": false,
+      "p06ComponentsIncluded": false,
+      "conversionOnly": true
+    }
+  },
+  "acceptance": {
+    "criteriaTotal": 25,
+    "criteriaWithOpenRequiredEvidence": [
+      "AC-07",
+      "AC-23"
+    ],
+    "phase4": "ABIERTA",
+    "v1": "ENTREGA_REVISABLE_CON_ACEPTACION_ABIERTA",
+    "closed": false
+  }
+}

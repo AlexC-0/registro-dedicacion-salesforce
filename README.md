@@ -4,7 +4,9 @@ Aplicación de demostración para registrar dedicación propia por proyecto y d�
 
 ## Estado
 
-Fase 4C: consulta comprobada en sesiones reales de A, B y coordinación, con detalle y totales ajustados a su ámbito. Histórico, semana vacía, filtros y teclado básico verificados. Los tres informes estándar ensayados no se ejecutan con ninguna de las tres identidades. Login As=false restaurado, sesión técnica recuperada y entorno conservado. La incidencia de pluralización está corregida y desplegada: 35/35 Jest de la consulta y un bundle contrastado. AC-22 está demostrado: un guardado confirmado, respuesta perdida y reconciliación sin repetir la escritura; acceso temporal restaurado. Se conservan una cabecera y una línea nuevas de 15 minutos. El primer intento de [creación concurrente](docs/AC-07.md) resultó inconcluso: la segunda consulta encontró la cabecera y no se acreditó solapamiento. Se conservan otra cabecera y una línea de 30 minutos, con acceso y trazas restaurados. Permanecen abiertos creación concurrente, lectura concurrente y jerarquía. Véanse la [revisión F4C-01](docs/REVISION-F4C-01.md), la [matriz vigente](docs/ACEPTACION.md) y el [resultado de AC-22](docs/AC-22.md). [FASE-4C.md](docs/FASE-4C.md) detalla resultados y límites.
+Entrega preparada para revisión, con **aceptación abierta**. Modelo, guardado, cuadrícula y consulta están instalados. AC-22 demuestra recuperación tras pérdida de respuesta y AC-24 demuestra aislamiento de un superior jerárquico fuera del ámbito. AC-07 sigue inconcluso y AC-23 bloqueado por falta de evidencia temporal suficiente; fase 4 y V1 no están cerradas.
+
+La validación final conservó datos, permisos y P06; roles, trazas y Login As restaurados. Sin cambios de producto ni guardados nuevos. Véanse la [entrega y demostración](docs/ENTREGA-V1.md), la [matriz de 25 criterios](docs/ACEPTACION.md), el [estado](docs/STATUS.md) y la [evidencia final](docs/evidencias/VALIDACION-FINAL.json).
 
 ## Alcance V1
 
@@ -15,6 +17,15 @@ Fase 4C: consulta comprobada en sesiones reales de A, B y coordinación, con det
 - Permisos proporcionados y comprobaciones automatizadas y funcionales.
 
 No incluye nóminas, facturación, control horario con validez laboral, aprobaciones, cierres, capacidad prevista, cronómetros, fichajes, integraciones, procesos programados, funcionamiento sin conexión, producción ni datos reales.
+
+## Uso
+
+1. Abrir P07 Dedicación con una identidad autorizada y elegir una semana en Mi dedicación.
+2. Incorporar un proyecto activo y editar horas en incrementos de 0,25. Los importes pendientes son provisionales hasta guardar; 0 o vacío retiran una dedicación al confirmar.
+3. Guardar el conjunto y comprobar el total confirmado. Ante conflicto o respuesta desconocida, consultar el estado actual y decidir qué conservar; no reenviar a ciegas.
+4. Abrir Consulta de dedicación para una semana o intervalo. El miembro consulta lo propio y coordinación únicamente su ámbito; la consulta no edita datos.
+
+El borrador no es persistente al cerrar el navegador. No se admite dedicación futura ni editar histórico de un proyecto inactivo. La consulta exige acotar si se superan 1.000 líneas. El informe estándar sigue instalado sin habilitación; la operación utiliza la consulta propia. [Instalación y permisos](docs/INSTALACION.md); [guion, portfolio y entrevista](docs/ENTREGA-V1.md#demostración-breve).
 
 ## Estructura
 

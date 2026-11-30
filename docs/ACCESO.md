@@ -15,7 +15,7 @@ Se define un único ámbito explícito de coordinación para V1 mediante grupos 
 | Semana: P07_LecturaAmbito | Read desde propietarios de P07_MiembrosAmbito hacia P07_CoordinacionAmbito |
 | Proyecto: P07_CatalogoParticipantes | Read hacia P07_Participantes para Activo=true OR Activo=false |
 
-Los tres grupos tienen doesIncludeBosses=false. No contienen usuarios, roles ni grupos anidados. Las pertenencias no se trasladan al desplegar el tipo Group: deberán configurarse y comprobarse en el destino P07.
+Los tres grupos tienen doesIncludeBosses=false. Las definiciones versionadas no incluyen pertenencias. El destino actual contiene cinco pertenencias directas de las tres identidades P07, sin roles ni grupos anidados; las pertenencias no se trasladan al desplegar el tipo Group.
 
 La regla del catálogo incluye activos e inactivos de cualquier propietario para conservar su lectura histórica. La regla semanal no comparte entre miembros: solo con coordinación. Un miembro fuera del ámbito podrá pertenecer a P07_Participantes para consultar el catálogo sin que sus semanas entren en el ámbito.
 
@@ -144,3 +144,9 @@ El 30/11/2026 se verificó en sesiones efectivas el acceso a P07_InformeService 
 RunReports=false durante los recorridos y al finalizar. Las rutas conocidas de los informes estándar P07, P06 y de orquestación pública terminan para las tres identidades en «sObject type 'Report' is not supported.», sin ejecución ni datos, aunque carga el contenedor de Análisis. La comprobación se limita a esas rutas.
 
 Login As se habilitó durante este recorrido y se restauró a false, con SecuritySettings idéntico al previo y sesión técnica verificada. La excepción está cerrada. Nueve asignaciones explícitas, perfiles, grupos, pertenencias, informes y carpetas sin cambios. No se crearon identidades o credenciales. Detalle en [FASE-4C.md](FASE-4C.md).
+
+## Comprobación jerárquica final
+
+AC-24 demostrado: B fue superior de A en una rama temporal aislada, sin cambiar perfil, permisos o pertenencias. Las URLs de cabecera y detalle de A no mostraron sus registros a B; sus controles propios y consulta de 60 minutos sí funcionaron. A conservó lectura. UserRecordAccess y comparticiones coincidieron con esos resultados. Roles originales restaurados, dos roles temporales retirados, Login As=false y sesión técnica recuperada. Véanse [entrega](ENTREGA-V1.md) y [evidencia final](evidencias/VALIDACION-FINAL.json).
+
+Se mantienen nueve asignaciones explícitas, cinco pertenencias P07 y RunReports=false. La retirada de grupo de fase 3B sigue siendo evidencia histórica válida y no se repitió. La configuración aislada ensayada no acredita otras jerarquías, privilegios o ámbitos no probados.

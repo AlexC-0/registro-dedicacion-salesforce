@@ -135,3 +135,9 @@ Login As se habilitó exclusivamente durante este bloque y terminó en false, co
 El 30/11/2026 se contrastaron organización/cuenta técnica, API 65.0 y once archivos instalados sobre 3c96fc2f49538b2ece5e94f570df9499988e79cc. Dos pestañas de A enviaron una acción cada una; la segunda consulta encontró la cabecera. AC-07 inconcluso, sin cambios de producto o herramientas. StartTime solo aportó segundos y los contadores relativos de los logs tienen orígenes independientes: no se acreditó solapamiento con margen superior a la incertidumbre.
 
 TraceFlag USER_DEBUG de A y DebugLevel propios retirados; traza y nivel anteriores conservados. Login As=false, SecuritySettings original, sesión técnica recuperada y auxiliares retirados. Nueve asignaciones, RunReports=false, grupos, roles y P06 sin diferencias. Estado P07: tres proyectos, cinco cabeceras, seis líneas activas y tres eliminadas; se conservan los dos registros nuevos del ensayo. Véase [AC-07.md](AC-07.md). La excepción temporal está cerrada.
+
+## Validación final para entrega
+
+El 30/11/2026 se contrastaron destino y cuenta técnica, API 65.0 y dieciocho fuentes relevantes. AC-24 se comprobó en sesiones reales de A/B y una rama temporal aislada, retirada al terminar. El observador obtuvo tiempos de transporte y logs correlacionados, pero no un anclaje común de servidor suficiente para AC-07/23. Son limitaciones de la comprobación; no se modificó la aplicación.
+
+Estado final: roles y grupos originales, Login As=false, SecuritySettings original, diagnóstico ajeno conservado y sesión técnica verificada. Salesforce 4/4 y Platform 3/6 utilizadas. Sin nuevas herramientas, usuarios, licencias o registros de negocio. Conversión local del paquete completa; instalación limpia y validación/despliegue del paquete completo no ejecutados en esta entrega. Detalle en [ENTREGA-V1.md](ENTREGA-V1.md).

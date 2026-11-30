@@ -1,6 +1,16 @@
 # Estado del proyecto
 
-## Estado vigente — AC-07 inconcluso
+## Estado vigente — entrega revisable con aceptación abierta
+
+El 30/11/2026, sobre ebe9a62d8342f797fd249fb22dff5777632f2a05, se completó AC-24 con B como superior temporal de A: cabecera y detalle de A denegados por URL, controles propios de B visibles y consulta de 60 minutos; A conservó acceso. UserRecordAccess y comparticiones concordantes. Los roles originales están restaurados y los dos roles temporales retirados.
+
+El observador local ampliado ejecutó un par de lecturas inocuas, con tiempos de transporte y correlación exacta, pero no obtuvo anclaje temporal común suficiente. AC-07 sigue inconcluso: un intento total de tres, cero nuevos y máximo dos restantes. AC-23 queda bloqueado antes de crear fixtures: cero intentos de tres. No atribuir el cruce HTTP a concurrencia Apex ni reiniciar contadores.
+
+Dieciocho fuentes recuperadas coincidentes y paquete convertido localmente. Sin defectos nuevos de producto, cambios funcionales, despliegues o nuevas suites Jest/Apex. Cero registros de negocio nuevos; se conservan tres proyectos, cinco cabeceras, seis líneas activas, tres eliminadas y todo el histórico. P06 conserva 432 registros y cuatro comparticiones manuales sin diferencias. Nueve asignaciones P07, RunReports=false e informe sin cambios.
+
+Roles, grupos, pertenencias, SecuritySettings y diagnóstico previo restaurados; Login As=false, sesión técnica verificada e interceptores/sesiones delegadas retirados. Excepciones temporales cerradas. La entrega, instalación, demostración y material de presentación están preparados para revisión; fase 4 y V1 siguen abiertas por AC-07/23. Véanse [ENTREGA-V1.md](ENTREGA-V1.md), [evidencia final](evidencias/VALIDACION-FINAL.json) y [ACEPTACION.md](ACEPTACION.md).
+
+## Antecedente — primer intento AC-07 inconcluso
 
 El 30/11/2026, sobre 3c96fc2f49538b2ece5e94f570df9499988e79cc, se ejecutó un intento con dos pestañas reales de A para el 02/11: un guardado por pestaña, 15 y 30 minutos en proyectos distintos. La pestaña 2 confirmó revisión "1" y 30 minutos; la pestaña 1 encontró una cabecera, recibió REVISION_DESACTUALIZADA y conservó texto/borrador sin reenvío. No se acreditan las dos consultas vacías ni el solapamiento requerido. Parada tras un intento por falta de evidencia temporal fiable; sin defecto observado de producto.
 

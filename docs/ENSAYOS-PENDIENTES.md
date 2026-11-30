@@ -1,6 +1,6 @@
 # Ensayos pendientes de aceptación
 
-Preparación del 30/11/2026 sobre c454daa9418f69e4e46b47546ea9d98a4ea43709 y la corrección F4C-01. **Procedimiento B ejecutado posteriormente y AC-22 demostrado:** [resultado](AC-22.md) y [evidencia](evidencias/AC-22.json). El procedimiento A tiene un intento real inconcluso, con acceso y trazas restaurados: [AC-07](AC-07.md). C y D siguen sin ejecutar. La autorización temporal de B está cerrada; sus pasos se conservan como preparación histórica, sin habilitar una repetición. No autorizan por sí mismos datos nuevos, accesos temporales, trazas ni cambios de roles. La [matriz vigente](ACEPTACION.md) identifica los tres resultados todavía sin demostración real; no se añade una batería de funcionalidades.
+Preparación del 30/11/2026 sobre c454daa9418f69e4e46b47546ea9d98a4ea43709 y la corrección F4C-01. **Procedimiento B ejecutado posteriormente y AC-22 demostrado:** [resultado](AC-22.md) y [evidencia](evidencias/AC-22.json). El procedimiento A tiene un intento real inconcluso, con acceso y trazas restaurados: [AC-07](AC-07.md). C sigue sin ejecutar por falta de observación suficiente; D se ejecutó y quedó demostrado/restaurado en la [entrega final](ENTREGA-V1.md). La autorización temporal de B está cerrada; sus pasos se conservan como preparación histórica, sin habilitar una repetición. No autorizan por sí mismos datos nuevos, accesos temporales, trazas ni cambios de roles. La [matriz vigente](ACEPTACION.md) identifica los tres resultados todavía sin demostración real; no se añade una batería de funcionalidades.
 
 ## Mecanismos revisados y precondiciones comunes
 
@@ -39,7 +39,7 @@ Referencia del formato: [Debug Logs, Apex Developer Guide](https://resources.doc
 
 ## A. AC-07 — Creación concurrente de una semana
 
-Intento del 30/11/2026 inconcluso: una consulta inicial encontró cabecera y no se obtuvo un anclaje temporal común con precisión suficiente. La [evidencia](AC-07.md) conserva el resultado y la restauración. Antes de una nueva ejecución debe resolverse la observabilidad; no reutilizar el 02/11 ni reactivar la excepción cerrada por continuidad. El procedimiento siguiente conserva sus criterios de éxito. El [diagnóstico local posterior](AC-07-DIAGNOSTICO.md) precisa la evidencia y propone únicamente una comprobación de observación con lecturas, aún sin ejecutar. No hay método temporal común validado. El contador permanece en uno de tres intentos consumidos; una continuación no lo reinicia.
+Intento del 30/11/2026 inconcluso: una consulta inicial encontró cabecera y no se obtuvo un anclaje temporal común con precisión suficiente. La [evidencia](AC-07.md) conserva el resultado y la restauración. Antes de una nueva ejecución debe resolverse la observabilidad; no reutilizar el 02/11 ni reactivar la excepción cerrada por continuidad. El procedimiento siguiente conserva sus criterios de éxito. El [diagnóstico local posterior](AC-07-DIAGNOSTICO.md) precisa la evidencia y propone únicamente una comprobación de observación con lecturas, aún sin ejecutar. No hay método temporal común validado. El contador permanece en uno de tres intentos consumidos; una continuación no lo reinicia. La comprobación posterior del observador se ejecutó en la [entrega final](ENTREGA-V1.md) y no resolvió el anclaje de servidor: no se consumieron más intentos.
 
 1. Con acceso autorizado a A y trazas acotadas, reservar un lunes nuevo S. Leerlo desde ambas páginas: revisión "0", inexistente. Conservar solicitudes y respuestas sanitizadas.
 2. Preparar página 1 con 0,25 h en proyecto activo P1 el lunes S y página 2 con 0,50 h en proyecto activo P2 el mismo día. P1 y P2 deben ser distintos y accesibles para evitar que el mismo bloqueo de proyecto serialice innecesariamente el caso; si falta un segundo proyecto, parar, no crear catálogo por iniciativa propia.
@@ -71,6 +71,8 @@ Evidencia concluyente: petición enviada una vez; respuesta real retenida y cont
 
 ## C. AC-23 — Lectura durante guardado
 
+Estado tras la validación final: observador ampliado comprobado con lecturas, sin anclaje común suficiente para el orden exigido. Cero intentos y cero fixtures; máximo tres. No sustituir este criterio por ventanas HTTP. Véase [ENTREGA-V1.md](ENTREGA-V1.md#puerta-de-concurrencia-y-bloqueos-restantes).
+
 1. Reservar S nuevo. Como A, preparar mediante el flujo normal hasta catorce celdas: dos proyectos activos × siete días pasados, 0,25 h por celda. Si son catorce, estado inicial revisión "1", 210 minutos. Confirmar ese estado completo desde dos páginas y conservar vectores de líneas, totales por día y total semanal.
 2. Preparar página 1 con esas mismas celdas a 0,50 h: resultado esperado revisión "2", 420 minutos. Página 2 permanece sin borrador y ejecutará Actualizar/leerSemana. El tamaño es un conjunto funcional acotado, no un artificio para agotar CPU.
 3. Con trazas activas y una barrera local, liberar Guardar y Actualizar sin esperar una respuesta. Si no se observa la intersección requerida, hasta dos intentos adicionales en semanas nuevas, sin repetir sobre datos históricos.
@@ -82,6 +84,8 @@ Evidencia concluyente: petición enviada una vez; respuesta real retenida y cont
 La consulta de informe calcula sus totales de las mismas líneas y no devuelve revisión de cabecera; no sirve como sustituto de leerSemana para AC-23. Se conserva la limitación de ausencia de instantánea global del catálogo.
 
 ## D. AC-24 — Superior jerárquico fuera del ámbito
+
+Ejecutado y demostrado el 30/11/2026, con roles y entorno restaurados: [resultado y límites](ENTREGA-V1.md#ac-24-superior-jerárquico-fuera-del-ámbito). El procedimiento se conserva como referencia; la excepción temporal está cerrada y no debe repetirse por continuidad.
 
 Usar A como propietario y B como superior temporal. No hacen falta una cuarta identidad ni licencias nuevas. B ya puede leer catálogo por P07_Participantes y su propia semana; esa lectura es esperada y no invalida la ausencia de acceso a la semana de A.
 

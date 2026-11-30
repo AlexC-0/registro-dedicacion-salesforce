@@ -1,6 +1,63 @@
 # Validación e instalación
 
-## Estado del procedimiento
+## Procedimiento vigente de entrega
+
+La organización compartida ya está instalada; no necesita reinstalación para usar la aplicación. Este apartado reúne el procedimiento reproducible para un destino autorizado y los pasos de actualización. Los apartados posteriores conservan los resultados históricos por fase y sus errores; sus asignaciones temporales no son pasos vigentes. Estado de aceptación y límites en [ENTREGA-V1.md](ENTREGA-V1.md).
+
+### Prerrequisitos y permisos
+
+- Organización de desarrollo autorizada, API 65.0 y cuenta técnica contrastada por identidad, edición y registro privado; alias explícito en cada operación remota. No usar una organización de producción ni asumir exclusividad por el nombre del alias.
+- CLI Salesforce instalada y autenticación técnica local. Para modificar metadatos se requieren los permisos de API y modificación de metadatos existentes; la configuración de perfil/identidades y asignaciones requiere los permisos administrativos correspondientes. No concederlos a miembros ni coordinación.
+- Node >=22 y dependencias locales fijadas para Jest. Usar npm ci en una instalación local nueva; no actualizar herramientas globales como parte del despliegue.
+- Perfil propio P07_AccesoMinimo asociado a Salesforce Platform e identidades ficticias autorizadas. En un destino nuevo, comprobar primero capacidad y crear ese perfil mínimo como se describe en Habilitación funcional de fase 3B; no clonar perfiles amplios. El paquete de metadatos no crea usuarios, asignaciones o pertenencias. En el destino actual existen tres identidades y no hay que recrearlas.
+- Para desarrollo y comprobaciones ordinarias no se necesitan roles temporales, trazas ni Login As. El acceso legítimo a cada identidad se prepara por separado; las excepciones de ensayos anteriores están cerradas.
+
+### Paquete y despliegue
+
+Las fuentes actuales de force-app/main/default contienen conjuntamente modelo, defensas, servicios, pruebas Apex, cuadrícula, consulta, navegación, perfil, permisos y el informe estándar conservado. El despliegue completo resuelve conjuntamente las referencias entre esas piezas; no encadenar manifiestos históricos parciales sin revisar sus dependencias actuales. Los manifiestos de fase siguen siendo útiles para actualizaciones acotadas de componentes comprendidos.
+
+En un destino nuevo o para revisar el empaquetado completo, convertir localmente a un directorio nuevo:
+
+~~~powershell
+sf project convert source --root-dir force-app/main/default --output-dir tmp/paquete-v1-NUEVO --api-version 65.0 --json
+~~~
+
+Esta conversión se comprobó en la entrega final. No compila Apex en Salesforce, no prueba permisos y no demuestra instalación limpia.
+
+Antes de escribir, recuperar los componentes existentes a otra carpeta y comparar diferencias. Resolver colisiones o modificaciones remotas antes de continuar. Sustituir DESTINO_VERIFICADO por el alias cuya identidad se haya contrastado y ejecutar las pruebas locales pertinentes a los cambios:
+
+~~~powershell
+npm run test:unit
+sf project deploy start --source-dir force-app/main/default --target-org DESTINO_VERIFICADO --api-version 65.0 --dry-run --test-level RunSpecifiedTests --tests P07_DedicacionServiceTest --tests P07_InformeServiceTest --wait 1 --json
+~~~
+
+Si el trabajo sigue activo, consultar su identificador con project deploy report y el mismo destino hasta el resultado final. Exigir Succeeded, success=true y checkOnly=true; no ignorar errores ni confundir una respuesta asíncrona con finalización. Solo tras validación satisfactoria, desplegar las mismas fuentes sin modificarlas:
+
+~~~powershell
+sf project deploy start --source-dir force-app/main/default --target-org DESTINO_VERIFICADO --api-version 65.0 --test-level RunSpecifiedTests --tests P07_DedicacionServiceTest --tests P07_InformeServiceTest --wait 1 --json
+sf project deploy report --job-id ID_DESPLIEGUE --target-org DESTINO_VERIFICADO --api-version 65.0 --json
+sf project retrieve start --source-dir force-app/main/default --target-org DESTINO_VERIFICADO --api-version 65.0 --output-dir tmp/contraste-v1-NUEVO --wait 1 --json
+~~~
+
+Esperar éxito final del despliegue y recuperación. Contrastar fuentes y documentar únicamente las normalizaciones de formato identificadas. Para una corrección parcial, sustituir source-dir por el manifiesto acotado apropiado y ejecutar las pruebas afectadas. **La entrega final no ejecutó estos despliegues ni una instalación limpia**: el destino ya estaba instalado y no hubo cambios de producto.
+
+### Habilitación funcional vigente
+
+1. En Setup, mantener Private interno/externo para ProyectoDedicacion__c y SemanaDedicacion__c, y ControlledByParent para DedicacionDiaria__c. Desactivar y comprobar visualmente la concesión de acceso por jerarquía en proyecto y semana; este ajuste no se representa con un atributo XML inventado. Los tres grupos P07 mantienen doesIncludeBosses=false.
+2. Verificar perfil mínimo, aplicación P07 Dedicación, pestañas y layouts. No sustituir aplicaciones o páginas globales ajenas. Los miembros y coordinación no reciben Create/Edit/Delete directos en los objetos; el servicio aplica las escrituras autorizadas bajo sus defensas.
+3. Asignar únicamente los conjuntos de la función:
+
+| Función | Conjuntos explícitos |
+|---|---|
+| A y B | P07_MiembroLectura, P07_GuardadoPropio, P07_ConsultaInforme |
+| Coordinación | P07_CoordinacionLectura, P07_ServicioLectura, P07_ConsultaInforme |
+
+4. Configurar las pertenencias directas: A/B/coordinación en P07_Participantes; A en P07_MiembrosAmbito; coordinación en P07_CoordinacionAmbito. B queda fuera de titulares y receptor del ámbito. Son cinco pertenencias y nueve asignaciones explícitas en esta demostración. Mantener los roles ordinarios originales, nulos en estas tres identidades.
+5. No asignar P07_InformesLectura ni habilitar RunReports. El Report estándar puede permanecer instalado, pero la función operativa es Consulta de dedicación. Verificar permisos efectivos, incluido el perfil y cualquier grupo de permisos, además de las asignaciones nominales.
+6. Preparar solo el catálogo ficticio autorizado mediante permisos técnicos acotados; no conceder su administración a funciones ordinarias. Introducir dedicaciones mediante la aplicación, nunca con claves canónicas manuales. No modificar el catálogo o histórico existente para fabricar una demostración.
+7. Verificar acceso propio/ajeno, consulta y totales en sesiones legítimas, conservación del destino compartido y estado final de auxiliares. Usar el [guion de demostración](ENTREGA-V1.md#demostración-breve). Una instalación o compilación satisfactoria no cierra los criterios concurrentes pendientes.
+
+## Estado histórico del procedimiento
 
 Fase 1B técnica completada el 24/11/2026 en la Developer Edition compartida con P06, utilizando API 65.0 y destino explícito p06-renovaciones-dev. Se partió de 50354b06ffd6c9d11fb8ec1afebb10b49df47214 y se corrigieron localmente dos literales de la regla de catálogo. [STATUS.md](STATUS.md) y la [evidencia de fase 1B](evidencias/FASE-1B.json) registran los trabajos terminados, los rechazos previos y las huellas exactas del paquete aceptado.
 
