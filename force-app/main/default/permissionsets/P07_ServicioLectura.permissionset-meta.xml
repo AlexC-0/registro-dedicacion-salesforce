@@ -4,5 +4,5 @@
     <customPermissions><enabled>true</enabled><name>P07_Consultar</name></customPermissions>
     <description>Combinar con el permiso de lectura de la función. No habilita escritura directa sobre objetos o campos.</description>
     <hasActivationRequired>false</hasActivationRequired>
-    <label>P07 Acceso al servicio de lectura</label>
+    <label>Acceso al servicio de lectura</label>
 </PermissionSet>

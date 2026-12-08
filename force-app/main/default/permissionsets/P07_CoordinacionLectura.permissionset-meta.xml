@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
-    <description>Permisos provisionales de solo lectura. El ámbito lo determina la pertenencia al grupo de coordinación, no este permiso.</description>
+    <description>Lectura de dedicación para coordinación. El ámbito lo determina la pertenencia al grupo de coordinación, no este permiso.</description>
     <fieldPermissions>
         <editable>false</editable>
         <field>ProyectoDedicacion__c.Activo__c</field>
@@ -17,7 +17,7 @@
         <readable>true</readable>
     </fieldPermissions>
     <hasActivationRequired>false</hasActivationRequired>
-    <label>P07 Coordinación - lectura</label>
+    <label>Coordinación de dedicación: lectura</label>
     <objectPermissions>
         <allowCreate>false</allowCreate>
         <allowDelete>false</allowDelete>

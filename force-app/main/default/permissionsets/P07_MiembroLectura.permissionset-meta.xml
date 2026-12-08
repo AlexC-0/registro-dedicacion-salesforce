@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
-    <description>Permisos provisionales de solo lectura. La visibilidad propia depende de propiedad y compartición; no habilita guardado.</description>
+    <description>Lectura de dedicación para miembros. La visibilidad depende de propiedad y compartición; no habilita guardado.</description>
     <fieldPermissions>
         <editable>false</editable>
         <field>ProyectoDedicacion__c.Activo__c</field>
@@ -17,7 +17,7 @@
         <readable>true</readable>
     </fieldPermissions>
     <hasActivationRequired>false</hasActivationRequired>
-    <label>P07 Miembro - lectura</label>
+    <label>Miembro de dedicación: lectura</label>
     <objectPermissions>
         <allowCreate>false</allowCreate>
         <allowDelete>false</allowDelete>

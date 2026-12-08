@@ -7,6 +7,6 @@
     <columns>Fecha__c</columns>
     <columns>Minutos__c</columns>
     <filterScope>Everything</filterScope>
-    <label>P07 Dedicaciones accesibles</label>
+    <label>Dedicaciones accesibles</label>
     <sharedTo><group>P07_Participantes</group></sharedTo>
 </ListView>

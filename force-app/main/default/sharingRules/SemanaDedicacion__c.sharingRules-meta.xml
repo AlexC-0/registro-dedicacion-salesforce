@@ -4,7 +4,7 @@
         <fullName>P07_LecturaAmbito</fullName>
         <accessLevel>Read</accessLevel>
         <description>Comparte semanas de titulares del ámbito exclusivamente en lectura con su coordinación.</description>
-        <label>P07 Lectura del ámbito</label>
+        <label>Lectura del ámbito</label>
         <sharedFrom>
             <group>P07_MiembrosAmbito</group>
         </sharedFrom>

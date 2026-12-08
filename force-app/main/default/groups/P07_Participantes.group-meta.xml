@@ -3,5 +3,5 @@
     <fullName>P07_Participantes</fullName>
     <description>Participantes autorizados para leer todo el catálogo, activo e inactivo. Sin miembros incluidos.</description>
     <doesIncludeBosses>false</doesIncludeBosses>
-    <name>P07 Participantes</name>
+    <name>Participantes de dedicación</name>
 </Group>

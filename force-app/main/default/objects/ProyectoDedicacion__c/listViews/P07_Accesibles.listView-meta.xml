@@ -5,6 +5,6 @@
     <columns>Codigo__c</columns>
     <columns>Activo__c</columns>
     <filterScope>Everything</filterScope>
-    <label>P07 Proyectos accesibles</label>
+    <label>Proyectos accesibles</label>
     <sharedTo><group>P07_Participantes</group></sharedTo>
 </ListView>

@@ -15,7 +15,7 @@
             <value>Falso</value>
         </criteriaItems>
         <description>Comparte proyectos activos e inactivos en lectura con participantes autorizados.</description>
-        <label>P07 Catálogo para participantes</label>
+        <label>Catálogo para participantes</label>
         <sharedTo>
             <group>P07_Participantes</group>
         </sharedTo>

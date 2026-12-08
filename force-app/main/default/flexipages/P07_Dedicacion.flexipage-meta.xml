@@ -4,7 +4,7 @@
         <itemInstances><componentInstance><componentName>p07DedicacionSemanal</componentName><identifier>p07DedicacionSemanal</identifier></componentInstance></itemInstances>
         <name>main</name><type>Region</type>
     </flexiPageRegions>
-    <masterLabel>P07 Dedicación semanal</masterLabel>
+    <masterLabel>Dedicación semanal</masterLabel>
     <template><name>flexipage:defaultAppHomeTemplate</name></template>
     <type>AppPage</type>
 </FlexiPage>

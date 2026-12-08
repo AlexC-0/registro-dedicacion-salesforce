@@ -7,6 +7,6 @@
     <columns>TotalMinutos__c</columns>
     <columns>Revision__c</columns>
     <filterScope>Everything</filterScope>
-    <label>P07 Semanas accesibles</label>
+    <label>Semanas accesibles</label>
     <sharedTo><group>P07_Participantes</group></sharedTo>
 </ListView>

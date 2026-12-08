@@ -5,15 +5,15 @@ private class P07_InformeServiceTest {
         List<User> usuarios = new List<User>();
         for (String rol : new List<String>{'a','b','coord','sincrud','sinfls','sinperm'}) {
             String unico = UserInfo.getOrganizationId()+'.'+DateTime.now().getTime()+'.'+rol;
-            usuarios.add(new User(Username='p07inf.'+unico+'@example.invalid',Email='p07@example.invalid',
-                LastName='P07Informe_'+rol,Alias=('inf'+rol).left(8),TimeZoneSidKey='Europe/Madrid',
+            usuarios.add(new User(Username='consulta.'+unico+'@example.invalid',Email='consulta@example.invalid',
+                LastName='Consulta_'+rol,Alias=('con'+rol).left(8),TimeZoneSidKey='Europe/Madrid',
                 LocaleSidKey='es_ES',EmailEncodingKey='UTF-8',LanguageLocaleKey='es',ProfileId=perfil.Id,UserPermissionsSFContentUser=false));
         }
         insert usuarios;
         Map<String,Id> permisos = new Map<String,Id>();
         for (PermissionSet p : [SELECT Id,Name FROM PermissionSet WHERE Name IN
             ('P07_MiembroLectura','P07_CoordinacionLectura','P07_GuardadoPropio','P07_ServicioLectura','P07_ConsultaInforme')]) permisos.put(p.Name,p.Id);
-        PermissionSet objetos = new PermissionSet(Name='P07_InformePruebaObjetos',Label='Objetos sin campos para prueba');
+        PermissionSet objetos = new PermissionSet(Name='Consulta_PruebaObjetos',Label='Objetos sin campos para prueba');
         insert objetos;
         List<ObjectPermissions> lecturas = new List<ObjectPermissions>();
         for (String nombre : new List<String>{'ProyectoDedicacion__c','SemanaDedicacion__c','DedicacionDiaria__c'})
@@ -22,12 +22,12 @@ private class P07_InformeServiceTest {
         List<PermissionSetAssignment> asignaciones = new List<PermissionSetAssignment>();
         for (User u : usuarios) {
             List<Id> ids = new List<Id>();
-            if (u.LastName=='P07Informe_a' || u.LastName=='P07Informe_b') ids.addAll(new List<Id>{permisos.get('P07_MiembroLectura'),permisos.get('P07_GuardadoPropio')});
-            else if (u.LastName=='P07Informe_coord') ids.addAll(new List<Id>{permisos.get('P07_CoordinacionLectura'),permisos.get('P07_ServicioLectura')});
-            else if (u.LastName=='P07Informe_sincrud') ids.add(permisos.get('P07_ServicioLectura'));
-            else if (u.LastName=='P07Informe_sinfls') ids.addAll(new List<Id>{objetos.Id,permisos.get('P07_ServicioLectura')});
+            if (u.LastName=='Consulta_a' || u.LastName=='Consulta_b') ids.addAll(new List<Id>{permisos.get('P07_MiembroLectura'),permisos.get('P07_GuardadoPropio')});
+            else if (u.LastName=='Consulta_coord') ids.addAll(new List<Id>{permisos.get('P07_CoordinacionLectura'),permisos.get('P07_ServicioLectura')});
+            else if (u.LastName=='Consulta_sincrud') ids.add(permisos.get('P07_ServicioLectura'));
+            else if (u.LastName=='Consulta_sinfls') ids.addAll(new List<Id>{objetos.Id,permisos.get('P07_ServicioLectura')});
             else ids.add(permisos.get('P07_MiembroLectura'));
-            if (u.LastName!='P07Informe_b') ids.add(permisos.get('P07_ConsultaInforme'));
+            if (u.LastName!='Consulta_b') ids.add(permisos.get('P07_ConsultaInforme'));
             for (Id p : ids) asignaciones.add(new PermissionSetAssignment(AssigneeId=u.Id,PermissionSetId=p));
         }
         insert asignaciones;
@@ -43,7 +43,7 @@ private class P07_InformeServiceTest {
             insert shares;
         }
     }
-    private static User actor(String rol) { return [SELECT Id FROM User WHERE LastName=:('P07Informe_'+rol) LIMIT 1]; }
+    private static User actor(String rol) { return [SELECT Id FROM User WHERE LastName=:('Consulta_'+rol) LIMIT 1]; }
     private static Id proyecto(String codigo) { return [SELECT Id FROM ProyectoDedicacion__c WHERE Codigo__c=:codigo LIMIT 1].Id; }
     private static Date lunes() {
         Date d=Date.today().addDays(-21);
