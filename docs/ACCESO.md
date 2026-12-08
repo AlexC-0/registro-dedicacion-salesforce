@@ -22,11 +22,11 @@ Los permisos de lectura conceden Read y FLS necesarios. `P07_ServicioLectura` da
 
 ## Superficies
 
-**Registro de dedicación** es la aplicación del perfil. **Mi dedicación** abre la cuadrícula propia; **Consulta de dedicación**, la lectura operativa. Las vistas **Proyectos accesibles**, **Semanas accesibles** y **Dedicaciones accesibles** se comparten con participantes; `filterScope=Everything` no amplía acceso a registros.
+En el paquete actual, **Registro de dedicación** es la aplicación del perfil. **Mi dedicación** abre la cuadrícula propia; **Consulta de dedicación**, la lectura operativa. Las vistas **Proyectos accesibles**, **Semanas accesibles** y **Dedicaciones accesibles** se comparten con participantes; `filterScope=Everything` no amplía acceso a registros.
 
 El miembro registra y consulta únicamente lo propio aunque reciba otra semana compartida. Coordinación puede leer semanas de A, no B, y no editar dedicación ajena. Apex combina `with sharing`, permisos de operación, comprobaciones de esquema y `USER_MODE`. Una llamada directa en `runAs` no prueba la autorización de clase Lightning.
 
-El informe estándar **Dedicación semanal en minutos** y la carpeta **Registro de dedicación** permanecen instalados; la carpeta conserva View para participantes. La concesión general de informes se retiró al permitir abrir un informe público ajeno. La operación utiliza LWC/Apex sin `RunReports`.
+El paquete local comprobado el 08/12/2026 denomina **Registro de dedicación** a la aplicación y a la carpeta del informe estándar **Dedicación semanal en minutos**. En el estado acreditado en Salesforce el 30/11/2026, el informe y su carpeta estaban instalados; la carpeta conservaba View para participantes, `P07_InformesLectura` seguía sin asignar y `RunReports=false`. Esa evidencia no acredita las etiquetas nuevas en la org. La concesión general de informes se retiró al permitir abrir un informe público ajeno. La operación utiliza LWC/Apex sin `RunReports`.
 
 ## Evidencia y conservación
 

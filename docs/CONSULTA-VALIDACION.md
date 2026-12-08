@@ -1,6 +1,6 @@
 # Validación funcional de la consulta
 
-Resultado histórico del 30/11/2026 sobre `24f84c942ee178d3aa87a8489687be157c125a0d`. Tres sesiones ordinarias en **Registro de dedicación → Consulta de dedicación**, con identidad contrastada. Trece fuentes recuperadas coincidentes; sin despliegue ni nuevas suites Jest/Apex.
+Resultado histórico del 30/11/2026 sobre `24f84c942ee178d3aa87a8489687be157c125a0d`. Las tres identidades abrieron la pestaña **Consulta de dedicación** desde la navegación de la aplicación. La identidad efectiva se contrastó en cada sesión. Trece fuentes recuperadas coincidentes; sin despliegue ni nuevas suites Jest/Apex.
 
 | Selección | Resultado |
 |---|---|

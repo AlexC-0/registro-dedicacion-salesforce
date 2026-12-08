@@ -14,7 +14,7 @@ El miembro consulta únicamente lo propio; coordinación, las semanas accesibles
 
 ## Informe estándar conservado
 
-**Dedicación semanal en minutos**, en la carpeta **Registro de dedicación**, conserva el nombre API `P07_Dedicacion/DedicacionSemanal`. Está instalado sin habilitación; `P07_InformesLectura` no está asignado y `RunReports=false` efectivo, incluido el perfil.
+El paquete local comprobado el 08/12/2026 denomina **Registro de dedicación** a la aplicación y a la carpeta del informe **Dedicación semanal en minutos**; conserva el nombre API `P07_Dedicacion/DedicacionSemanal`. En el estado acreditado en Salesforce el 30/11/2026, el informe y su carpeta estaban instalados, `P07_InformesLectura` seguía sin asignar y `RunReports=false` era efectivo, incluido el perfil. Esa evidencia no acredita las etiquetas nuevas en la org.
 
 La concesión histórica de ejecución permitió abrir un informe público de orquestación ajeno, aunque vacío; se retiró porque no respetaba la exclusividad requerida. No se modificaron carpetas ajenas. La navegación a LWC facilita el uso; ocultar una pestaña no constituye autorización.
 

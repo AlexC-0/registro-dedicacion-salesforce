@@ -13,7 +13,9 @@ V1 aceptada como demostración el **30/11/2026**, con 25 criterios y dos excepci
 3. Guardar el conjunto y comprobar el total confirmado. Ante conflicto o respuesta desconocida, consultar el estado actual y decidir qué conservar antes de otro guardado.
 4. Abrir **Consulta de dedicación**. El miembro consulta lo propio y coordinación solo su ámbito. La consulta no edita registros y admite hasta 1.000 líneas completas; el exceso exige acotar.
 
-No se admite dedicación futura ni editar histórico inactivo. Cerrar o recargar el navegador puede perder el borrador. El informe **Dedicación semanal en minutos** permanece instalado en la carpeta **Registro de dedicación**, sin habilitación: `RunReports=false`. La consulta operativa utiliza LWC y Apex.
+No se admite dedicación futura ni editar histórico inactivo. Cerrar o recargar el navegador puede perder el borrador.
+
+El paquete local comprobado el 08/12/2026 denomina **Registro de dedicación** a la aplicación y a la carpeta del informe **Dedicación semanal en minutos**. En el estado acreditado en Salesforce el 30/11/2026, el informe y su carpeta estaban instalados, el permiso de ejecución seguía sin asignar y `RunReports=false`; esa evidencia no acredita las etiquetas nuevas en la org. La consulta operativa utiliza LWC y Apex.
 
 ## Comprobación local
 
